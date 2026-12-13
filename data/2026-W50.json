@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "count": 5443,
+  "count": 5460,
   "articles": {
     "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss": {
       "source": "BBC World",
@@ -2880,7 +2880,7 @@
       "author": "Eli Tan, Christina Shaman, Chris Whitworth, David Jouppi and Rylan Scherer",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:02:19.255592+00:00"
+      "retrieved_at": "2026-12-13T10:27:21.043365+00:00"
     },
     "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html": {
       "source": "NYT Tech",
@@ -2910,7 +2910,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:02:23.420245+00:00"
+      "retrieved_at": "2026-12-13T10:27:25.680553+00:00"
     },
     "https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang/heres-the-latest": {
       "source": "NYT Tech",
@@ -6510,7 +6510,7 @@
       "author": "Martin Rowson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:03:13.247952+00:00"
+      "retrieved_at": "2026-12-13T10:28:42.823609+00:00"
     },
     "https://www.theguardian.com/us-news/2026/dec/08/what-counts-as-a-measles-death-us-group-says-state-officials-should-make-the-call": {
       "source": "Guardian Health",
@@ -7040,7 +7040,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:03:56.012786+00:00"
+      "retrieved_at": "2026-12-13T10:28:54.778191+00:00"
     },
     "https://cnn.it/411KYN7": {
       "source": "CNN World",
@@ -7080,7 +7080,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:04:01.254598+00:00"
+      "retrieved_at": "2026-12-13T10:28:59.362850+00:00"
     },
     "https://www.cnn.com/2023/04/03/politics/chinese-spy-balloon/index.html": {
       "source": "CNN World",
@@ -7930,7 +7930,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:04:07.453959+00:00"
+      "retrieved_at": "2026-12-13T10:29:05.174756+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/apple-wireless-charging/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7940,7 +7940,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:04:12.275540+00:00"
+      "retrieved_at": "2026-12-13T10:29:09.917491+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/india-h1b-visa-trump-nandan-nilekani/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7950,7 +7950,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:04:16.391874+00:00"
+      "retrieved_at": "2026-12-13T10:29:14.148998+00:00"
     },
     "http://money.cnn.com/2017/02/13/pf/taxes/switzerland-tax-referendum-vote/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7960,7 +7960,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:04:20.578499+00:00"
+      "retrieved_at": "2026-12-13T10:29:18.249142+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/stocks-all-time-highs-donald-trump-janet-yellen-fed/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7970,7 +7970,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:04:24.769031+00:00"
+      "retrieved_at": "2026-12-13T10:29:22.434272+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/apple-stock-record/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7980,7 +7980,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:04:28.874153+00:00"
+      "retrieved_at": "2026-12-13T10:29:26.807706+00:00"
     },
     "http://money.cnn.com/2017/02/13/news/economy/nafta-canada-trudeau-trump-mexico/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7990,7 +7990,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:04:33.146151+00:00"
+      "retrieved_at": "2026-12-13T10:29:31.172145+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/verizon-stock-unlimited-data-plan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8000,7 +8000,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:04:37.347520+00:00"
+      "retrieved_at": "2026-12-13T10:29:35.414899+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/oil-prices-opec-deal/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8010,7 +8010,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:04:41.582654+00:00"
+      "retrieved_at": "2026-12-13T10:29:39.588901+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/tesla-uae-elon-musk/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8020,7 +8020,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:04:45.726679+00:00"
+      "retrieved_at": "2026-12-13T10:29:43.911894+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/uber-ola-india-pranay-jivrajka/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8030,7 +8030,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:04:49.983606+00:00"
+      "retrieved_at": "2026-12-13T10:29:48.042950+00:00"
     },
     "http://money.cnn.com/2017/02/11/media/fake-news-apple-ceo-tim-cook/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8040,7 +8040,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:04:54.110752+00:00"
+      "retrieved_at": "2026-12-13T10:29:52.282956+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/companies/trump-brand-sears-kmart/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8050,7 +8050,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:04:58.354141+00:00"
+      "retrieved_at": "2026-12-13T10:29:56.628433+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/thailand-bamboo-cassava-packaging-universal-biopack/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8060,7 +8060,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:05:02.621057+00:00"
+      "retrieved_at": "2026-12-13T10:30:00.788847+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/companies/nike-equality-lebron-serena/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8070,7 +8070,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:05:06.857553+00:00"
+      "retrieved_at": "2026-12-13T10:30:04.947084+00:00"
     },
     "http://money.cnn.com/2017/02/12/media/lego-batman-movie-steven-mnuchin/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8080,7 +8080,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:05:11.137782+00:00"
+      "retrieved_at": "2026-12-13T10:30:09.165022+00:00"
     },
     "http://money.cnn.com/2017/02/08/news/economy/greece-imf-bailout-eurozone/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8090,7 +8090,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:05:15.431424+00:00"
+      "retrieved_at": "2026-12-13T10:30:13.332103+00:00"
     },
     "http://money.cnn.com/2017/02/12/technology/verizon-unlimited-data-plan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8100,7 +8100,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:05:19.547457+00:00"
+      "retrieved_at": "2026-12-13T10:30:17.979472+00:00"
     },
     "http://money.cnn.com/2017/02/10/news/economy/visa-ban-rural-doctor-shortage/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8110,7 +8110,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:05:23.753503+00:00"
+      "retrieved_at": "2026-12-13T10:30:22.234457+00:00"
     },
     "http://money.cnn.com/2017/02/10/investing/stocks-united-states-trump-europe-china-japan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8120,7 +8120,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:05:28.051034+00:00"
+      "retrieved_at": "2026-12-13T10:30:26.594436+00:00"
     },
     "http://edition.cnn.com/2008/TECH/space/12/04/nasa.mars.delay/index.html?eref=edition_space": {
       "source": "CNN Space",
@@ -8150,7 +8150,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:05:32.955535+00:00"
+      "retrieved_at": "2026-12-13T10:30:31.370078+00:00"
     },
     "http://edition.cnn.com/2008/TECH/space/11/26/aliens.tarter/index.html?eref=edition_space": {
       "source": "CNN Space",
@@ -8510,7 +8510,7 @@
       "author": "Chris Alcantara, Eric Lau, Nick Mourtoupalas",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:25.353117+00:00"
+      "retrieved_at": "2026-12-13T10:32:23.293830+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/07/schumer-goes-out-top-unlike-many-aging-leaders/": {
       "source": "WashPost Politics",
@@ -12940,7 +12940,7 @@
       "author": "Craft Prospect",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:10:25.415992+00:00"
+      "retrieved_at": "2026-12-13T10:34:42.111055+00:00"
     },
     "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/": {
       "source": "Space News",
@@ -12950,7 +12950,7 @@
       "author": "AdaCore",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:10:29.481437+00:00"
+      "retrieved_at": "2026-12-13T10:34:46.130221+00:00"
     },
     "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/": {
       "source": "Space News",
@@ -12960,7 +12960,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:10:33.413426+00:00"
+      "retrieved_at": "2026-12-13T10:34:50.107627+00:00"
     },
     "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/": {
       "source": "Space News",
@@ -12970,7 +12970,7 @@
       "author": "Terran Orbital",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:10:37.432753+00:00"
+      "retrieved_at": "2026-12-13T10:34:54.068268+00:00"
     },
     "https://spacenews.com/basalt-space-why-were-here/": {
       "source": "Space News",
@@ -12980,7 +12980,7 @@
       "author": "Basalt Space",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:10:41.408205+00:00"
+      "retrieved_at": "2026-12-13T10:34:58.109057+00:00"
     },
     "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/": {
       "source": "Space News",
@@ -12990,7 +12990,7 @@
       "author": "Terran Orbital",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:10:45.439027+00:00"
+      "retrieved_at": "2026-12-13T10:35:02.078437+00:00"
     },
     "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/": {
       "source": "Space News",
@@ -13000,7 +13000,7 @@
       "author": "Osom Studio",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:10:49.387945+00:00"
+      "retrieved_at": "2026-12-13T10:35:06.021211+00:00"
     },
     "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/": {
       "source": "Space News",
@@ -28170,7 +28170,7 @@
       "author": "Amy Harmon",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:02:32.851973+00:00"
+      "retrieved_at": "2026-12-13T10:27:40.534207+00:00"
     },
     "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html": {
       "source": "NYT Business",
@@ -31250,7 +31250,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:10:17.191154+00:00"
+      "retrieved_at": "2026-12-13T10:34:34.153455+00:00"
     },
     "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/": {
       "source": "Space News",
@@ -31260,7 +31260,7 @@
       "author": "AnySignal",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:10:21.301512+00:00"
+      "retrieved_at": "2026-12-13T10:34:38.136085+00:00"
     },
     "https://www.space.com/entertainment/space-movies-shows/spacegodzilla-strikes-earth-in-bombastic-first-trailer-for-godzilla-x-kong-supernova-video": {
       "source": "Space.com",
@@ -43398,9 +43398,9 @@
       "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
       "date": "Sat, 12 Dec 2026 19:41:31 +0000",
       "author": "Andrew Higgins and Alisa Dogramadzieva",
-      "text": "",
-      "summary": null,
-      "retrieved_at": "2026-12-13T10:01:50.781262+00:00"
+      "text": "Blasts at Serbian Explosives Plant\n\nIt was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.\n\nBy Andrew Higgins and Alisa Dogramadzieva\n\nAndrew Higgins reported from Warsaw, Poland, and Alisa Dogramadzieva from Belgrade, Serbia.\n\nHuge blasts tore through an explosives factory early Saturday near Belgrade, the capital of Serbia, killing at least 11 people and injuring more than 1,600, according to officials.\n\nLuka Causic, the head of the interior ministry’s emergency management unit, said the explosions had destroyed homes around the factory in Baric, a suburb about 15 miles southwest of the capital. About 120 people were hospitalized.\n\nThe cause of the blasts, which began around 3:30 a.m., was not immediately clear. Serbia’s defense minister, Bratislav Gasic, said on Saturday that investigators would look into all potential causes, “including the possibility that this was an act of sabotage,” although he did not point to any evidence so far that the explosions were intentional.\n\nMr. Causic said at least one firefighter had died as emergency services struggled to rescue injured residents and control a fire caused by the blasts, which engulfed a large portion of the state-owned Prva Iskra, or First Spark, plant. The explosions affected the local supply of drinking water, leaving it unsafe to consume, he said. The authorities ordered thousands of residents in Baric to evacuate over fears of further explosions.\n\nThe Serbian government declared that three days of official mourning would begin on Sunday.\n\n“The consequences are severe, in terms of destruction to houses and damage throughout this residential area,” Mr. Causic said. “Sadly, this is an enormous tragedy for us.”\n\nResidents described scenes of terror as the blasts ripped through the plant.\n\nNenad Nikolic said he was awakened by two explosions and then knocked off his feet by a third as he tried to reach the nearby home of his parents. Their front door, he said, had been blown off its hinges. With his father “in complete shock,” Mr. Nikolic said, “we took a chair and somehow managed to carry him to the car” to evacuate.\n\nAleksandar Zivoinovic went outside to take a look after the first explosions and described the mayhem as “straight out of an American movie.”\n\nThen there was another blast, and he heard children screaming. “At that moment, you simply don’t know how to react,” he said. “I told the children to lie under the bed and stay away from the broken glass.”\n\nSerbia has a large weapons industry left over from Yugoslavia, the multiethnic state that it belonged to until the Balkan wars of the 1990s. The country exports ammunition and guns around the world, and its factories also produce explosives for use in mining and other civilian activities. Serbia became an important source of artillery shells for Ukraine, which purchased Serbian munitions through intermediaries to skirt a government ban on such sales.\n\nPrva Iskra has been producing the chemical explosive TNT since 1946. The factory was heavily damaged during a 1999 NATO bombing campaign and was rebuilt. In 2006, an explosion there killed three workers.\n\nThough no evidence of sabotage has emerged so far, the explosions at the Serbian factory followed a wave of arson attacks across Europe that officials have blamed on the Kremlin. Russian officials have denied any involvement in the incidents.\n\nSerbia, which has historically had close ties with Russia, has refused to join European Union sanctions imposed over the war in Ukraine. But it has angered Moscow by turning a blind eye to the sale to Ukraine of artillery shells and other weapons made by its own sprawling and largely state-owned defense sector.\n\nAdding to speculation about sabotage, a separate fire broke out Saturday morning in a factory that produces armed vehicles in the central Serbian city of Kragujevac. RTS, the state broadcaster, reported that the fire started in the paint shop of Zastava TERVO, a state-owned company, and spread to other parts of the plant before being extinguished by firefighters.\n\nProof of sabotage can sometimes take years to establish. Several mysterious explosions in 2014 at a Czech ammunition depot were long explained as an accident, until the Czech government announced in 2021 that they had been caused by an elite unit of Russia’s military intelligence service.\n\nThe disaster also poses a difficult test for Serbia’s victorious student movement. It defeated the party led by the country’s longtime strongman leader, Aleksandar Vucic, in an October election, but has yet to decide on the makeup of a new government. For now, Serbia is being run by a caretaker administration made up of people appointed under Mr. Vucic.\n\nJonathan Wolfe contributed reporting.\n\nAndrew Higgins is the East and Central Europe bureau chief for The Times based in Warsaw.\n\n$1/week for your first six months year.",
+      "summary": "Blasts at Serbian Explosives Plant killed 11 people and injured more than 1,600, officials say. It is not immediately clear what caused the blasts at the TNT plant near Belgrade. The cause of the blasts, which began around 3:30 a.m.",
+      "retrieved_at": "2026-12-13T10:26:32.062898+00:00"
     },
     "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html": {
       "source": "NYT World",
@@ -43953,14 +43953,14 @@
       "retrieved_at": "2026-12-13T07:26:25.163728+00:00"
     },
     "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html": {
-      "source": "NYT Politics",
+      "source": "NYT US",
       "link": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
       "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
       "date": "Sun, 13 Dec 2026 06:02:02 +0000",
       "author": "Zach Montague",
-      "text": "",
-      "summary": null,
-      "retrieved_at": "2026-12-13T10:02:10.153525+00:00"
+      "text": "Trump Remakes Washington\n\nThe decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.\n\nReporting from Washington\n\nA federal judge late on Saturday indefinitely blocked the Trump administration from closing East Potomac Park in Washington, where President Trump has sought to build a championship-level golf course.\n\nIn a blistering 68-page opinion, Judge Ana C. Reyes of the Federal District Court in Washington wrote that the Trump administration’s push to shutter the park appeared to be the latest tactic in a cat-and-mouse game with the court, aimed at circumventing her ability to review the legality of its plans to rehabilitate the park, which includes a golf course, picnic spaces and recreational trails.\n\nJudge Reyes ordered the administration to continue operating the golf course and to return the park to the state it was in before the Trump administration moved to close the site, which had deteriorated without maintenance. She ordered the existing course be in playable condition no later than Jan. 15.\n\nThe decision was a setback to Mr. Trump’s efforts to remake parts of the capital, and amounted to the most direct acknowledgment yet by Judge Reyes that the administration had tried to speed past judicial review in prepping the site for the golf course the president had envisioned.\n\nWhile the Interior Department has argued that long-delayed repairs at the site have become a public safety issue that requires closing the park, Judge Reyes ordered that the government maintain the course to the same “historical seasonal standards” it had before the dispute.\n\nIn her opinion, she traced the history of Mr. Trump’s interest in the course, citing the more than 20 times the president had posted on social media about it, and the various occasions when the government had appeared to scramble to meet Mr. Trump’s demands.\n\nSubscribe to The Times to read as many articles as you like.\n\nZach Montague is a Times reporter covering the federal courts, including the legal disputes over the Trump administration’s agenda.",
+      "summary": " A federal judge indefinitely blocked the Trump administration from closing East Potomac Park in Washington. The decision was part of a larger confrontation over the future of East Potumac Park, where President Trump wants to build a championship-level golf course.",
+      "retrieved_at": "2026-12-13T10:27:11.585734+00:00"
     },
     "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html": {
       "source": "NYT US",
@@ -44260,7 +44260,7 @@
       "author": "Emmy Martin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:02:14.917735+00:00"
+      "retrieved_at": "2026-12-13T10:27:16.937076+00:00"
     },
     "https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html": {
       "source": "NYT Tech",
@@ -44310,7 +44310,7 @@
       "author": "Marina Koren",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:02:28.052082+00:00"
+      "retrieved_at": "2026-12-13T10:27:30.239084+00:00"
     },
     "https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html": {
       "source": "NYT Science",
@@ -44388,9 +44388,9 @@
       "title": "Helene Hahn Loyd, a Hollywood Force With a Cinderella Story, Has Died",
       "date": "Sat, 12 Dec 2026 15:24:18 +0000",
       "author": "Alex Williams",
-      "text": "",
-      "summary": null,
-      "retrieved_at": "2026-12-13T10:02:37.514983+00:00"
+      "text": "Her hard-nosed approach made her a top dealmaker at Disney and DreamWorks SKG, and one of the most powerful women in the movie business. She was 78.\n\nHelene Hahn Loyd, whose Hollywood career played out like a movie script as she rose from studio temp to become a formidable dealmaker at Walt Disney and DreamWorks SKG, and one of the most powerful women in the film business, died on Oct. 24 at her home in Park City, Utah. She was 78.\n\nHer death was announced in a statement by her family.\n\nWhile Ms. Loyd, who was known professionally as Helene Hahn, rarely granted interviews and generally avoided the spotlight, she was a regular on lists like The Hollywood Reporter’s annual ranking of women in entertainment.\n\nA 1998 profile in The Los Angeles Times, which included a rare in-depth interview, was headlined “Spielberg, Katzenberg, Geffen … Who?”\n\nShe was anything but a mystery figure, though, to the people who ran Hollywood — particularly the powerhouse film executive Jeffrey Katzenberg, who considered her a crucial ally during their days together at Paramount, Disney and DreamWorks, the studio he founded with Steven Spielberg and David Geffen in 1994.\n\n“Helene was fearless,” Mr. Katzenberg recalled in an email. “She entered a male-dominated Hollywood and not only held her own, but mentored countless other women, helping to change the face of the industry.”\n\nIn a business where executives are not known for their restraint — screaming is standard practice — she was cool and unflappable. “Admitting mistakes gets you higher respect,” read a poster behind her desk. “Excuses miss the mark.”\n\nSubscribe to The Times to read as many articles as you like.\n\nAlex Williams is a Times reporter on the Obituaries desk.",
+      "summary": " Helene Hahn Loyd was a top dealmaker at Disney and DreamWorks SKG. She was known professionally as Helene Loyd, who was known as Helen Hahn. She died on Oct. 24 at her home in Park City, Utah.",
+      "retrieved_at": "2026-12-13T10:27:59.622738+00:00"
     },
     "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html": {
       "source": "NYT Business",
@@ -44700,7 +44700,7 @@
       "author": "Nazaneen Ghaffar",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:02:42.293335+00:00"
+      "retrieved_at": "2026-12-13T10:28:05.279852+00:00"
     },
     "https://www.nytimes.com/2026/12/10/climate/agu-annual-meeting.html": {
       "source": "NYT Climate",
@@ -44720,7 +44720,7 @@
       "author": "Colby Smith",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:02:47.029229+00:00"
+      "retrieved_at": "2026-12-13T10:28:10.029614+00:00"
     },
     "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman": {
       "source": "NPR News",
@@ -46560,7 +46560,7 @@
       "author": "Greg Miller",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:05:48.196576+00:00"
+      "retrieved_at": "2026-12-13T10:30:44.884546+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/zelensky-addresses-relationship-with-trump-amid-russia-war-tensions/": {
       "source": "WashPost Politics",
@@ -46570,7 +46570,7 @@
       "author": "Brianna Sacks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:37.850506+00:00"
+      "retrieved_at": "2026-12-13T10:31:35.792253+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/blast-explosives-factory-serbia-kills-11-injures-1600/": {
       "source": "WashPost World",
@@ -46580,7 +46580,7 @@
       "author": "Dhruti Shah, Noah Robertson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:05:52.285205+00:00"
+      "retrieved_at": "2026-12-13T10:30:49.206056+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/rallies-worldwide-honor-jacky-liang-chinese-chef-who-was-killed-ny-subway/": {
       "source": "WashPost World",
@@ -46590,7 +46590,7 @@
       "author": "Brianna Sacks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:05:54.396356+00:00"
+      "retrieved_at": "2026-12-13T10:30:51.348067+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/israelis-take-streets-after-election-eisenkot-support-protest/": {
       "source": "WashPost World",
@@ -46600,7 +46600,7 @@
       "author": "Lior Soroka",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:05:56.496821+00:00"
+      "retrieved_at": "2026-12-13T10:30:53.434225+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/ron-prosor-tapped-new-israeli-ambassador-us-by-gadi-eisenkot/": {
       "source": "WashPost National",
@@ -46610,7 +46610,7 @@
       "author": "Lior Soroka",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:25.497860+00:00"
+      "retrieved_at": "2026-12-13T10:33:21.958822+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/car-bomb-kills-ukrainian-military-officers-kyiv/": {
       "source": "WashPost World",
@@ -46620,7 +46620,7 @@
       "author": "David   Stern, Kostiantyn Khudov",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:00.486599+00:00"
+      "retrieved_at": "2026-12-13T10:30:57.696242+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/holidays-declared-iran-amount-public-sector-shutdown-under-us-pressure/": {
       "source": "WashPost World",
@@ -46630,7 +46630,7 @@
       "author": "Susannah George, Setare Talebzade",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:02.638634+00:00"
+      "retrieved_at": "2026-12-13T10:30:59.771815+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/major-irregularities-were-found-taylor-farms-plant-linked-cyclospora-outbreak/": {
       "source": "WashPost World",
@@ -46640,7 +46640,7 @@
       "author": "Terrence McCoy",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:04.630887+00:00"
+      "retrieved_at": "2026-12-13T10:31:01.775705+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/uk-investigates-alleged-breach-public-figures-passport-data/": {
       "source": "WashPost World",
@@ -46650,7 +46650,7 @@
       "author": "Dhruti Shah, Maegan Vazquez",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:06.663778+00:00"
+      "retrieved_at": "2026-12-13T10:31:03.917025+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/": {
       "source": "WashPost World",
@@ -46660,7 +46660,7 @@
       "author": "Mary Ilyushina",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:08.730517+00:00"
+      "retrieved_at": "2026-12-13T10:31:06.018520+00:00"
     },
     "https://www.washingtonpost.com/world/interactive/2026/12/11/10-headlines-that-defined-stormy-four-years-under-netanyahu/": {
       "source": "WashPost World",
@@ -46670,7 +46670,7 @@
       "author": "Steve Hendrix",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:10.810351+00:00"
+      "retrieved_at": "2026-12-13T10:31:08.030848+00:00"
     },
     "https://www.washingtonpost.com/national-security/2026/12/11/military-issues-then-abruptly-rescinds-wartime-order-restricting-uniform-wear/": {
       "source": "WashPost Politics",
@@ -46680,7 +46680,7 @@
       "author": "Dan Lamothe, Alex Horton",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:17.035340+00:00"
+      "retrieved_at": "2026-12-13T10:32:15.172695+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/pope-calls-clerics-go-beyond-legal-obligations-report-abuse/": {
       "source": "WashPost World",
@@ -46690,7 +46690,7 @@
       "author": "Anthony Faiola",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:14.828045+00:00"
+      "retrieved_at": "2026-12-13T10:31:12.275724+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/israels-new-prime-minister-challenge-is-just-beginning/": {
       "source": "WashPost World",
@@ -46700,7 +46700,7 @@
       "author": "Gerry Shih",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:16.849851+00:00"
+      "retrieved_at": "2026-12-13T10:31:14.340167+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/us-embassy-closes-temporarily-after-major-missile-attack-kyiv/": {
       "source": "WashPost World",
@@ -46710,7 +46710,7 @@
       "author": "David   Stern, Kostiantyn Khudov",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:18.818566+00:00"
+      "retrieved_at": "2026-12-13T10:31:16.488591+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/punch-monkey-who-captured-hearts-around-world-dies-japan/": {
       "source": "WashPost World",
@@ -46720,7 +46720,7 @@
       "author": "Chie Tanaka",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:20.923722+00:00"
+      "retrieved_at": "2026-12-13T10:31:18.494722+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/israels-next-government-will-look-nothing-like-netanyahus/": {
       "source": "WashPost World",
@@ -46740,7 +46740,7 @@
       "author": "Rick Maese",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:35.756775+00:00"
+      "retrieved_at": "2026-12-13T10:31:33.697373+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/democrats-split-over-decision-pass-spending-bill-without-limits-iran-war/": {
       "source": "WashPost Politics",
@@ -46750,7 +46750,7 @@
       "author": "Noah Robertson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:39.888182+00:00"
+      "retrieved_at": "2026-12-13T10:31:37.961416+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/trump-set-arrive-florida-visit-that-will-extend-into-new-year/": {
       "source": "WashPost Politics",
@@ -46760,7 +46760,7 @@
       "author": "Katherine Doyle, Michael Birnbaum, Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:41.916408+00:00"
+      "retrieved_at": "2026-12-13T10:31:40.031972+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/vance-doubles-down-populist-agenda-republicans-try-chart-path-forward/": {
       "source": "WashPost National",
@@ -46770,7 +46770,7 @@
       "author": "Brianna Sacks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:27.526124+00:00"
+      "retrieved_at": "2026-12-13T10:33:23.952826+00:00"
     },
     "https://www.washingtonpost.com/national-security/2026/12/12/prosecutors-urge-life-sentence-luigi-mangione-calling-him-terrorist/": {
       "source": "WashPost Politics",
@@ -46780,7 +46780,7 @@
       "author": "Jeremy Roebuck",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:45.978053+00:00"
+      "retrieved_at": "2026-12-13T10:31:44.283763+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/key-house-democrat-vows-accountability-after-judges-report-pressure-deport/": {
       "source": "WashPost Politics",
@@ -46790,7 +46790,7 @@
       "author": "John Woodrow Cox",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:48.041874+00:00"
+      "retrieved_at": "2026-12-13T10:31:46.302347+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/slow-moving-senate-braces-big-class-freshmen-demanding-change/": {
       "source": "WashPost Politics",
@@ -46800,7 +46800,7 @@
       "author": "Theodoric Meyer",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:50.135264+00:00"
+      "retrieved_at": "2026-12-13T10:31:48.388298+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/will-democrats-have-any-women-candidates-2028/": {
       "source": "WashPost Politics",
@@ -46810,7 +46810,7 @@
       "author": "Alec Dent",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:52.180019+00:00"
+      "retrieved_at": "2026-12-13T10:31:50.509645+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/look-trumps-proposed-redesign-area-around-lincoln-memorial/": {
       "source": "WashPost Politics",
@@ -46820,7 +46820,7 @@
       "author": "Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:54.282063+00:00"
+      "retrieved_at": "2026-12-13T10:31:52.504109+00:00"
     },
     "https://www.washingtonpost.com/national-security/2026/12/11/trump-appointee-state-department-charged-with-stealing-government-data/": {
       "source": "WashPost Politics",
@@ -46830,7 +46830,7 @@
       "author": "Jeremy Roebuck",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:56.373707+00:00"
+      "retrieved_at": "2026-12-13T10:31:54.507466+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/supreme-court-hear-case-trumps-us-attorney-picks/": {
       "source": "WashPost National",
@@ -46840,7 +46840,7 @@
       "author": "Jeremy Roebuck, Justin Jouvenal",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:52.112361+00:00"
+      "retrieved_at": "2026-12-13T10:33:48.216053+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/trump-orders-accelerated-ai-effort-protect-against-cyberattacks/": {
       "source": "WashPost Politics",
@@ -46850,7 +46850,7 @@
       "author": "Cat Zakrzewski",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:00.502194+00:00"
+      "retrieved_at": "2026-12-13T10:31:58.731041+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/more-first-time-us-passport-applicants-can-now-apply-online/": {
       "source": "WashPost Politics",
@@ -46860,7 +46860,7 @@
       "author": "Andrew deGrandpre",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:02.594813+00:00"
+      "retrieved_at": "2026-12-13T10:32:00.781808+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/democrats-plan-early-move-block-trump-ballroom-key-lawmaker-says/": {
       "source": "WashPost Politics",
@@ -46870,7 +46870,7 @@
       "author": "Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:04.642763+00:00"
+      "retrieved_at": "2026-12-13T10:32:02.879371+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/rep-elect-constantino-heard-insulting-reporter-audio-released-by-newspaper/": {
       "source": "WashPost Politics",
@@ -46880,7 +46880,7 @@
       "author": "Emily Kennard",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:06.667894+00:00"
+      "retrieved_at": "2026-12-13T10:32:04.875701+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/pentagon-cant-punish-sen-mark-kelly-message-troops/": {
       "source": "WashPost National",
@@ -46890,7 +46890,7 @@
       "author": "Jeremy Roebuck, Matthew Choi",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:58.360403+00:00"
+      "retrieved_at": "2026-12-13T10:33:54.340162+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/letitia-james-says-she-wont-run-senate-democrats-clear-way-aoc/": {
       "source": "WashPost Politics",
@@ -46900,7 +46900,7 @@
       "author": "Tim Craig",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:10.817508+00:00"
+      "retrieved_at": "2026-12-13T10:32:09.023252+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/fight-over-how-fund-trumps-projects/": {
       "source": "WashPost Politics",
@@ -46910,7 +46910,7 @@
       "author": "Amber Phillips",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:12.903268+00:00"
+      "retrieved_at": "2026-12-13T10:32:11.009379+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/house-passes-farm-aid-bill-delay-federal-snap-cuts/": {
       "source": "WashPost Politics",
@@ -46920,7 +46920,7 @@
       "author": "Mariana Alfaro, Jarrell Dillard",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:14.993599+00:00"
+      "retrieved_at": "2026-12-13T10:32:13.006283+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/pete-buttigieg-quickly-sold-out-12-venues-his-17-city-book-tour/": {
       "source": "WashPost Politics",
@@ -46930,7 +46930,7 @@
       "author": "Erin Cox",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:19.135659+00:00"
+      "retrieved_at": "2026-12-13T10:32:17.149876+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/national-trust-presses-trump-administration-proposal-sell-red-cross-property/": {
       "source": "WashPost Politics",
@@ -46940,7 +46940,7 @@
       "author": "Jonathan O'Connell",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:21.075870+00:00"
+      "retrieved_at": "2026-12-13T10:32:19.167146+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/democrats-demand-doj-explain-why-tiktok-money-diverted-trump-construction-projects/": {
       "source": "WashPost Politics",
@@ -46950,7 +46950,7 @@
       "author": "Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:23.192145+00:00"
+      "retrieved_at": "2026-12-13T10:32:21.304346+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/ufo-scare-swept-dc-military-quietly-logged-sightings-too/": {
       "source": "WashPost Politics",
@@ -46960,7 +46960,7 @@
       "author": "Natalie Allison",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:27.420014+00:00"
+      "retrieved_at": "2026-12-13T10:32:25.295208+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/cook-political-report-says-2027-governor-races-red-states-are-competitive/": {
       "source": "WashPost Politics",
@@ -46970,7 +46970,7 @@
       "author": "Maegan Vazquez",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:29.384759+00:00"
+      "retrieved_at": "2026-12-13T10:32:27.439051+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/americans-want-compromise-2027-especially-trump-poll-finds/": {
       "source": "WashPost Politics",
@@ -46980,7 +46980,7 @@
       "author": "Dan Balz, Scott Clement",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:31.326419+00:00"
+      "retrieved_at": "2026-12-13T10:32:29.422224+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/congress-tries-cram-it-all-years-end/": {
       "source": "WashPost Politics",
@@ -47000,7 +47000,7 @@
       "author": "Christy Bieber",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:49.148625+00:00"
+      "retrieved_at": "2026-12-13T10:32:44.402175+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/": {
       "source": "WashPost National",
@@ -47010,7 +47010,7 @@
       "author": "Jarrell Dillard",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:29.702068+00:00"
+      "retrieved_at": "2026-12-13T10:33:26.009041+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/12/inside-self-driving-labs-racing-discover-new-materials/": {
       "source": "WashPost National",
@@ -47020,7 +47020,7 @@
       "author": "Rachel Brazil | Knowable Magazine",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:35.905823+00:00"
+      "retrieved_at": "2026-12-13T10:33:32.034569+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/12/hidden-homeownership-costs-catch-first-time-buyers-off-guard/": {
       "source": "WashPost Business",
@@ -47030,7 +47030,7 @@
       "author": "Natasha Etzel",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:55.395058+00:00"
+      "retrieved_at": "2026-12-13T10:32:50.551510+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/12/freezing-your-kids-credit-can-prevent-identity-theft-its-not-easy/": {
       "source": "WashPost Business",
@@ -47040,7 +47040,7 @@
       "author": "Michelle Singletary",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:57.462928+00:00"
+      "retrieved_at": "2026-12-13T10:32:52.638643+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/11/senate-rushes-avert-shutdown/": {
       "source": "WashPost Business",
@@ -47050,7 +47050,7 @@
       "author": "Jarrell Dillard, Mica Soellner",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:59.474651+00:00"
+      "retrieved_at": "2026-12-13T10:32:54.764748+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/11/fed-governor-lisa-cook-fears-firing-hearing-is-setup-prosecution/": {
       "source": "WashPost Business",
@@ -47060,7 +47060,7 @@
       "author": "Steve Thompson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:01.413373+00:00"
+      "retrieved_at": "2026-12-13T10:32:56.776134+00:00"
     },
     "https://www.washingtonpost.com/business/interactive/2026/12/11/see-how-much-more-holiday-travel-could-cost-you-this-year/": {
       "source": "WashPost National",
@@ -47080,7 +47080,7 @@
       "author": "Maegan Vazquez, Katherine Doyle, Dan Simmons",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:21.280025+00:00"
+      "retrieved_at": "2026-12-13T10:33:17.679349+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/mosque-shooting-victim-was-his-first-day-volunteer-security-guard/": {
       "source": "WashPost National",
@@ -47090,7 +47090,7 @@
       "author": "Dan Simmons, Michelle Boorstein, Maegan Vazquez",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:23.460078+00:00"
+      "retrieved_at": "2026-12-13T10:33:19.955802+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/tis-season-higher-holiday-travel-prices-find-out-how-much-more-youll-pay/": {
       "source": "WashPost National",
@@ -47100,7 +47100,7 @@
       "author": "Leslie Shapiro",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:31.716893+00:00"
+      "retrieved_at": "2026-12-13T10:33:28.050260+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/fundraiser-jacky-liangs-family-surpasses-12m-breaking-2026-records/": {
       "source": "WashPost National",
@@ -47110,7 +47110,7 @@
       "author": "Dhruti Shah",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:33.827143+00:00"
+      "retrieved_at": "2026-12-13T10:33:29.990681+00:00"
     },
     "https://www.washingtonpost.com/immigration/2026/12/12/ice-detainees-staging-hunger-strikes-protests-decry-conditions-advocates-say/": {
       "source": "WashPost National",
@@ -47120,7 +47120,7 @@
       "author": "Arelis R. Hernández",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:37.989131+00:00"
+      "retrieved_at": "2026-12-13T10:33:34.025664+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/texass-new-democratic-attorney-general-says-he-wants-depoliticize-agency/": {
       "source": "WashPost National",
@@ -47130,7 +47130,7 @@
       "author": "Molly Hennessy-Fiske",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:39.946422+00:00"
+      "retrieved_at": "2026-12-13T10:33:36.010985+00:00"
     },
     "https://www.washingtonpost.com/obituaries/2026/12/12/prodding-inspiring-mary-lynne-mcgovern-believed-student-success/": {
       "source": "WashPost National",
@@ -47140,7 +47140,7 @@
       "author": "Laura Meckler",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:41.977069+00:00"
+      "retrieved_at": "2026-12-13T10:33:38.071025+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/california-town-pounded-by-rising-pacific-ponders-when-retreat/": {
       "source": "WashPost National",
@@ -47150,7 +47150,7 @@
       "author": "Hannah Knowles",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:43.977601+00:00"
+      "retrieved_at": "2026-12-13T10:33:40.059696+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/when-supreme-court-stopped-florida-recount-making-george-w-bush-president/": {
       "source": "WashPost National",
@@ -47160,7 +47160,7 @@
       "author": "Violet Jira",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:46.050382+00:00"
+      "retrieved_at": "2026-12-13T10:33:42.054194+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/13-year-old-accused-stomping-man-death-sparks-calls-harsher-penalties-children/": {
       "source": "WashPost National",
@@ -47170,7 +47170,7 @@
       "author": "Amy B Wang",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:48.118631+00:00"
+      "retrieved_at": "2026-12-13T10:33:44.190846+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/11/milwaukee-police-respond-incident-near-islamic-center/": {
       "source": "WashPost National",
@@ -47180,7 +47180,7 @@
       "author": "Dan Simmons, Maegan Vazquez, Jarrett Ley, Michelle Boorstein, Tim Craig",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:50.143823+00:00"
+      "retrieved_at": "2026-12-13T10:33:46.203772+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/11/mapmaker-went-missing-century-ago-officials-say-they-found-him/": {
       "source": "WashPost National",
@@ -47190,7 +47190,7 @@
       "author": "Hannah Knowles",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:54.258096+00:00"
+      "retrieved_at": "2026-12-13T10:33:50.320657+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/11/us-decertify-10-organ-donation-groups-largest-ever-crackdown/": {
       "source": "WashPost National",
@@ -47200,7 +47200,7 @@
       "author": "Daniel Wu",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:08:56.256068+00:00"
+      "retrieved_at": "2026-12-13T10:33:52.343945+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/11/cdc-raises-measles-death-toll-17-resolving-contentious-debate-over-data/": {
       "source": "WashPost National",
@@ -47210,7 +47210,7 @@
       "author": "Rachel Roubein, Lena H. Sun",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:09:00.482527+00:00"
+      "retrieved_at": "2026-12-13T10:33:56.456329+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/10/mamdani-celebrate-new-trash-containers-with-free-tattoos/": {
       "source": "WashPost National",
@@ -47220,7 +47220,7 @@
       "author": "Ethan Beck",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:09:02.532495+00:00"
+      "retrieved_at": "2026-12-13T10:33:58.462596+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/11/study-patients-successfully-stop-treating-stage-4-breast-cancer/": {
       "source": "WashPost National",
@@ -47230,7 +47230,7 @@
       "author": "Elie Dolgin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:09:04.514794+00:00"
+      "retrieved_at": "2026-12-13T10:34:00.467300+00:00"
     },
     "https://www.washingtonpost.com/religion/2026/12/11/another-shaker-has-died-leaving-just-two-world/": {
       "source": "WashPost National",
@@ -47240,7 +47240,7 @@
       "author": "Maegan Vazquez",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:09:06.515818+00:00"
+      "retrieved_at": "2026-12-13T10:34:02.657108+00:00"
     },
     "https://www.washingtonpost.com/obituaries/2026/12/11/onetime-wunderkind-aide-democrats-capitol-hill-is-dead-45/": {
       "source": "WashPost National",
@@ -47250,7 +47250,7 @@
       "author": "Amanda Covarrubias",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:09:08.588402+00:00"
+      "retrieved_at": "2026-12-13T10:34:04.599885+00:00"
     },
     "https://www.washingtonpost.com/nation/interactive/2026/12/11/how-long-did-people-really-live-middle-ages-test-your-knowledge/": {
       "source": "WashPost National",
@@ -49530,7 +49530,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:10:04.824372+00:00"
+      "retrieved_at": "2026-12-13T10:34:22.063278+00:00"
     },
     "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/": {
       "source": "Space News",
@@ -49540,7 +49540,7 @@
       "author": "Sandra Erwin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:10:09.015042+00:00"
+      "retrieved_at": "2026-12-13T10:34:26.135154+00:00"
     },
     "https://spacenews.com/a-new-test-for-space-force-acquisition/": {
       "source": "Space News",
@@ -49550,7 +49550,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:10:13.095935+00:00"
+      "retrieved_at": "2026-12-13T10:34:30.106801+00:00"
     },
     "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14": {
       "source": "Space.com",
@@ -51530,7 +51530,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:11:27.163042+00:00"
+      "retrieved_at": "2026-12-13T10:35:19.593656+00:00"
     },
     "https://thehill.com/homenews/campaign/6277077-moskowitz-considers-florida-senate-run/": {
       "source": "The Hill",
@@ -51540,7 +51540,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:11:31.673951+00:00"
+      "retrieved_at": "2026-12-13T10:35:23.990303+00:00"
     },
     "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/": {
       "source": "The Hill",
@@ -51550,7 +51550,7 @@
       "author": "Caroline Vakil",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:11:36.308418+00:00"
+      "retrieved_at": "2026-12-13T10:35:28.880416+00:00"
     },
     "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/": {
       "source": "The Hill",
@@ -51560,7 +51560,7 @@
       "author": "Julia Mueller",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:11:41.303155+00:00"
+      "retrieved_at": "2026-12-13T10:35:33.412040+00:00"
     },
     "https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/": {
       "source": "The Hill",
@@ -51570,7 +51570,7 @@
       "author": "Julia Mueller",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:11:46.106735+00:00"
+      "retrieved_at": "2026-12-13T10:35:38.240885+00:00"
     },
     "https://thehill.com/homenews/administration/6277037-vance-criticizes-school-tablets/": {
       "source": "The Hill",
@@ -51580,7 +51580,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:11:51.059191+00:00"
+      "retrieved_at": "2026-12-13T10:35:42.952263+00:00"
     },
     "https://thehill.com/homenews/administration/6277003-vance-declares-end-globalism/": {
       "source": "The Hill",
@@ -51590,7 +51590,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:11:55.898424+00:00"
+      "retrieved_at": "2026-12-13T10:35:47.910700+00:00"
     },
     "https://thehill.com/video-clips/sunday-shows/6276940-sunday-shows-congress-agenda-trump-g20/": {
       "source": "The Hill",
@@ -51600,7 +51600,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:12:00.865051+00:00"
+      "retrieved_at": "2026-12-13T10:35:52.888611+00:00"
     },
     "https://thehill.com/homenews/administration/6276512-live-trump-army-navy-government-shutdown/": {
       "source": "The Hill",
@@ -51610,7 +51610,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:12:05.844309+00:00"
+      "retrieved_at": "2026-12-13T10:35:57.594041+00:00"
     },
     "https://thehill.com/policy/technology/6276943-bill-gates-weekly-cyberattacks-nightmare-scenario/": {
       "source": "The Hill",
@@ -51620,7 +51620,7 @@
       "author": "Suryatapa Chakraborty",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:12:10.681908+00:00"
+      "retrieved_at": "2026-12-13T10:36:02.310580+00:00"
     },
     "https://thehill.com/homenews/education/6272500-public-school-closures-local-economy/": {
       "source": "The Hill",
@@ -51630,7 +51630,7 @@
       "author": "Lexi Lonas Cochran",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:12:15.680058+00:00"
+      "retrieved_at": "2026-12-13T10:36:07.497290+00:00"
     },
     "https://thehill.com/homenews/house/6265873-live-results-louisiana-house-runoff-firment-moore/": {
       "source": "The Hill",
@@ -51640,7 +51640,7 @@
       "author": "The Hill Staff",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:12:21.057974+00:00"
+      "retrieved_at": "2026-12-13T10:36:11.931572+00:00"
     },
     "https://thehill.com/homenews/house/6265872-live-results-louisana-house-runoff-miguez-banks/": {
       "source": "The Hill",
@@ -51650,7 +51650,7 @@
       "author": "The Hill Staff",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:12:26.108413+00:00"
+      "retrieved_at": "2026-12-13T10:36:16.635050+00:00"
     },
     "https://thehill.com/homenews/administration/6276903-trump-thanks-xi-for-helping-jacky-liangs-family-travel-to-us-for-funeral/": {
       "source": "The Hill",
@@ -51660,7 +51660,7 @@
       "author": "Ford McCracken",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:12:30.739715+00:00"
+      "retrieved_at": "2026-12-13T10:36:21.285417+00:00"
     },
     "https://thehill.com/opinion/international/6273680-trump-xi-summit-wrongful-detention/": {
       "source": "The Hill",
@@ -51670,7 +51670,7 @@
       "author": "Elizabeth Richards, opinion contributor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:12:35.531912+00:00"
+      "retrieved_at": "2026-12-13T10:36:25.793653+00:00"
     },
     "https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally": {
       "source": "France 24",
@@ -52210,7 +52210,7 @@
       "author": "TNN",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:14:34.571588+00:00"
+      "retrieved_at": "2026-12-13T10:36:55.724954+00:00"
     },
     "https://timesofindia.indiatimes.com/sports/more-sports/wrestling/delhi-high-court-allows-vinesh-phogat-to-participate-in-haryana-state-trials-weigh-in/articleshow/136696495.cms": {
       "source": "Times of India",
@@ -52250,7 +52250,7 @@
       "author": "SUDEEPT MISHRA",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:14:54.019589+00:00"
+      "retrieved_at": "2026-12-13T10:37:05.773062+00:00"
     },
     "https://timesofindia.indiatimes.com/world/rest-of-world/a-south-african-couple-lost-access-across-their-neighbours-land-in-2025-because-a-right-of-way-dating-to-1998-was-missing-from-his-deed-a-court-has-ordered-the-error-corrected-and-their-access-restored/articleshow/136686141.cms": {
       "source": "Times of India",
@@ -52270,7 +52270,7 @@
       "author": "PRACHI KUMAWAT",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:14:58.729740+00:00"
+      "retrieved_at": "2026-12-13T10:37:10.320447+00:00"
     },
     "https://timesofindia.indiatimes.com/india/sanatan-dharma-or-partition-op-rajbhar-demands-akhilesh-yadavs-stance-on-jinnah-remark/articleshow/136695651.cms": {
       "source": "Times of India",
@@ -52290,7 +52290,7 @@
       "author": "TNN",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:15:03.692340+00:00"
+      "retrieved_at": "2026-12-13T10:37:15.142160+00:00"
     },
     "https://timesofindia.indiatimes.com/world/us/a-us-pilot-set-a-world-record-in-2010-by-flying-for-more-than-13-hours-beneath-57-helium-balloons-16-years-later-he-used-over-600-balloons-to-lift-a-house-into-the-sky-but-fell-short-of-his-own-record/articleshow/136682405.cms": {
       "source": "Times of India",
@@ -52400,7 +52400,7 @@
       "author": "HADI KHAN",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:15:08.360624+00:00"
+      "retrieved_at": "2026-12-13T10:37:20.034380+00:00"
     },
     "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/21000-runs-600-sixes-can-rohit-sharma-create-history-five-records-the-hitman-could-achieve-against-sri-lanka/articleshow/136694835.cms": {
       "source": "Times of India",
@@ -52450,7 +52450,7 @@
       "author": "NIKHIL SHARMA",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:13:26.762194+00:00"
+      "retrieved_at": "2026-12-13T10:36:35.830080+00:00"
     },
     "https://timesofindia.indiatimes.com/world/middle-east/death-to-arabs-slogans-at-israel-protest-against-eisenkot-govt-netanyahu-warns-were-just-getting-started/articleshow/136693972.cms": {
       "source": "Times of India",
@@ -52480,7 +52480,7 @@
       "author": "P NAVEEN",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:15:12.964936+00:00"
+      "retrieved_at": "2026-12-13T10:37:24.742049+00:00"
     },
     "https://timesofindia.indiatimes.com/life-style/food-news/butter-from-thin-air-how-a-us-food-tech-startup-is-turning-co2-into-the-better-butter/articleshow/136693385.cms": {
       "source": "Times of India",
@@ -52500,7 +52500,7 @@
       "author": "R SAIVENKATESH",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:15:17.728062+00:00"
+      "retrieved_at": "2026-12-13T10:37:29.720186+00:00"
     },
     "https://timesofindia.indiatimes.com/india/india-will-remain-indebted-pm-modi-shah-pay-tribute-to-parliament-attack-heroes-on-25th-anniversary/articleshow/136693733.cms": {
       "source": "Times of India",
@@ -52520,7 +52520,7 @@
       "author": "PERVEZ IQBAL SIDDIQUI",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:15:22.380516+00:00"
+      "retrieved_at": "2026-12-13T10:37:34.528800+00:00"
     },
     "https://timesofindia.indiatimes.com/world/us/we-are-jacky-rallies-across-100-us-cities-honour-chinese-chef-killed-in-subway-attack/articleshow/136692821.cms": {
       "source": "Times of India",
@@ -52550,7 +52550,7 @@
       "author": "ASHISH CHAUHAN",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:15:27.414845+00:00"
+      "retrieved_at": "2026-12-13T10:37:39.077012+00:00"
     },
     "https://timesofindia.indiatimes.com/sports/cricket/news/he-was-angry-walking-away-ex-india-opener-on-viral-virat-kohli-gautam-gambhir-handshake/articleshow/136684665.cms": {
       "source": "Times of India",
@@ -53940,7 +53940,7 @@
       "author": "Michael Birnbaum",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:31.576622+00:00"
+      "retrieved_at": "2026-12-13T10:31:29.222044+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/13/white-house-has-seen-significant-turnover-staff-since-midterms/": {
       "source": "WashPost Politics",
@@ -53950,7 +53950,7 @@
       "author": "Isaac Arnsdorf, Natalie Allison",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:06:33.729657+00:00"
+      "retrieved_at": "2026-12-13T10:31:31.665772+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/13/heres-how-find-best-deals-used-car-right-now/": {
       "source": "WashPost Business",
@@ -53960,7 +53960,7 @@
       "author": "John Csiszar",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:45.022551+00:00"
+      "retrieved_at": "2026-12-13T10:32:42.353581+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/13/6-retirement-expenses-you-may-be-underestimating/": {
       "source": "WashPost Business",
@@ -53970,7 +53970,7 @@
       "author": "Maurie Backman, Christy Bieber",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:07:47.211365+00:00"
+      "retrieved_at": "2026-12-13T10:32:40.173914+00:00"
     },
     "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/": {
       "source": "Wired",
@@ -54190,7 +54190,7 @@
       "author": "RAJEEV SINGH",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:13:37.839832+00:00"
+      "retrieved_at": "2026-12-13T10:36:41.442837+00:00"
     },
     "https://timesofindia.indiatimes.com/technology/tech-news/majority-of-billionaires-who-have-signed-giving-pledge-a-written-promise-to-give-most-of-their-wealth-to-charity-during-their-lifetimes-or-after-they-die-say-they-are-inspired-or-influenced-by-/articleshow/136694638.cms": {
       "source": "Times of India",
@@ -54230,7 +54230,7 @@
       "author": "MADHU RASALA",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:13:56.947675+00:00"
+      "retrieved_at": "2026-12-13T10:36:46.366278+00:00"
     },
     "https://timesofindia.indiatimes.com/defence/news/pak-drones-were-phuljhari-rajnath-yogi-launch-indias-first-military-drone-tech-hub/articleshow/136697971.cms": {
       "source": "Times of India",
@@ -54250,7 +54250,7 @@
       "author": "SWATI DESHPANDE",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:14:06.210806+00:00"
+      "retrieved_at": "2026-12-13T10:36:51.080874+00:00"
     },
     "https://timesofindia.indiatimes.com/world/us/a-texas-woman-was-awarded-the-family-home-in-her-divorce-but-ordered-to-pay-her-former-husband-99799-50-appeals-judges-upheld-the-payment-and-his-right-to-keep-a-coinbase-account-funded-by-his-inheritance/articleshow/136686584.cms": {
       "source": "Times of India",
@@ -54330,7 +54330,7 @@
       "author": "BAGISH JHA",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:14:48.722203+00:00"
+      "retrieved_at": "2026-12-13T10:37:01.049011+00:00"
     },
     "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/": {
       "source": "Japan Times",
@@ -54431,6 +54431,176 @@
       "text": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.\n\nThe prosecutor's office for organized crime in Serbia has been entrusted with an investigation into the causes of massive blasts at an explosives factory near Belgrade on Saturday that killed 11 people and injured nearly 1,800 others, including dozens of children.\n\nCaretaker Defense Minister Bratislav Gasic has said the \"possibility of sabotage\" cannot be ruled out as the cause of the catastrophe at the Prva Iskra factory, which destroyed the entire center of the town of Baric, according to its mayor.\n\nHowever, acting President Aleksandar Cupic has urged Serbian media to avoid speculating on the cause of the blast, while promising that authorities would provide information truthfully and swiftly.\n\nHe said he had convened a meeting of the national security council with prosecutors on Sunday.\n\nTo view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video\n\nOfficials have said the number of wounded in the catastrophe stands at 1,772, while the 11 fatalities included a police officer and a firefighter.\n\nSerbia's Health Ministry said additional staff had been mobilized to deal with casualties, which included 41 children, one of whom was in intensive care.\n\nMore than 20 Chinese workers employed at two nearby Chinese-owned companies were also injured, none critically, when the buildings were affected by the blasts at the Prva Iskra factory, China's embassy in Serbia said.\n\nPeople have queued outside the Serbian blood transfusion institute in the center of the Serbian capital, Belgrade, to donate blood for the injured, while the neighboring countries Romania and Bulgaria have offered help with transport and medical care for casualties\n\nAuthorities have warned that water in the area is contaminated and should not be consumed, though the air remains safe,\n\nThe blasts were so powerful that a 2.8 magnitude tremor was detected by a local seismology institute.\n\nNenad Nesovic, the head of the national military security agency VBA, has said it is still impossible \"to say with certainty whether this was an act of sabotage, an isolated accident caused by technical or technological factors or the result of human error.\"\n\nFormer military intelligence chief Momir Stojanovic told local N1 television that the factory was a high-risk operation, and that even the “smallest mistake can have catastrophic consequences.\"\n\nSerbian authorities say they are looking into a variety of possible causes for the explosion.\n\nThere has been a series of recent disruptions and acts of sabotage in Europe, often against defense companies, that have been blamed on hybrid operations by Russia, which is, however, a longtime ally of Serbia.\n\nRussia did, nonetheless, recently criticize Serbia after ammunition produced there ended up being used by Ukraine in its defense against Moscow's invasion.\n\nFollowing the disaster, Russian Foreign Ministry spokesperson Maria Zakharova posted on Telegram that Russia expressed \"solidarity with Serbia and its people\" and was \"ready to provide our Serbian friends with the necessary assistance and support.\"\n\nThe disaster in Baric has occurred during a period of political transition after a student movement defeated the long-ruling government of former President Aleksandar Vucic in an election in October.\n\nThe new administration has not yet taken office, and a caretaker government is in place.",
       "summary": "Serbian authorities are looking for possible causes of Saturday's disaster. 11 people were killed and 1,800 injured in the blast at an explosives factory near Belgrade. The blast killed dozens of children, including 41 children, the mayor of Baric says. The explosion was so powerful that a 2.8 magnitude tremor was detected by",
       "retrieved_at": "2026-12-13T10:16:20.432461+00:00"
+    },
+    "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html": {
+      "source": "NYT World",
+      "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+      "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+      "date": "Sun, 13 Dec 2026 10:00:15 +0000",
+      "author": "Jeffrey Gettleman, Lynsey Chutel and Amelia Nierenberg",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-13T10:26:27.718346+00:00"
+    },
+    "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html": {
+      "source": "NYT World",
+      "link": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+      "title": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
+      "date": "Sun, 13 Dec 2026 10:01:00 +0000",
+      "author": "Zeyi Yang",
+      "text": "The men will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on sometimes seemingly fabricated charges.\n\nWhen President Trump and the Chinese leader, Xi Jinping, meet in Miami this week at the Group of 20 summit, science will be on the agenda. The men are expected to discuss the future of artificial intelligence and the microchips that underpin those advancements, as well as the fate of the world’s nuclear weapons.\n\nBut in addition to those issues of global import, Mr. Trump is also expected to focus on two individuals: American scholars detained in China on charges of spying, but whom the United States said were arrested solely for pursuing empirical truths.\n\nMr. Trump has brought up the fates of the two academics, Youlin Chen, a seismologist, and Min Zin, a political scientist, twice this year in meetings with Mr. Xi. In the two weeks leading to the summit, the Chinese authorities held a secret trial for Dr. Chen and moved Mr. Min Zin from a temporary holding facility to a criminal detention center. Both men deny the charges against them and have been barred from discussing the details of their detention with their lawyers or American diplomats, according to their families.\n\nThe Group of 20 meeting comes at a unique moment of scientific uncertainty and increased competition between the world’s two most powerful nations. Both countries know that to maintain their edge, they must recruit top talent from the other nation. And yet each has pursued a policy that includes the seemingly unwarranted arrest of foreign academics.\n\nEven as Mr. Trump has pressed Mr. Xi to release the American academics held in China, his administration has overseen a crackdown of its own on foreign-born scholars — limiting visas, cutting research funding and increasing the number of arrests and deportations.\n\nIn at least three cases over the past two years, Chinese scientists working at American universities were convicted and deported on charges related to smuggling scientific samples without declaring them to customs, despite their colleagues’ insistence that the materials posed no danger to the public.\n\nMore recently, Di Liu, an assistant professor of chemistry at Arizona State University, spent more than a week in immigration detention in July before being mysteriously released. And last week, Eva Yi Xie, a Chinese-born neuroscience researcher at Princeton, was released via a court order after two weeks in detention on charges that she had overstayed her visa.\n\nThe White House has not confirmed whether Mr. Trump plans to bring up the Americans detained in China in his talks with Mr. Xi this week. But an official said that negotiating the release of detained Americans had been a signature of Mr. Trump’s tenure in office.\n\nIn a written statement, the State Department said it was continuing to “press Chinese authorities at senior levels to secure their release.” China, the statement continued, “should immediately release both men.”\n\nEric Lebson, a former national security official now representing Dr. Chen’s family, said he was confident that President Trump would again ask Mr. Xi about Dr. Chen’s detention “based on discussions we’ve had with both the National Security Council and the State Department.”\n\nFor two decades, Dr. Chen has collaborated with Chinese scientists. He had spoken at two Chinese universities before his arrest in November 2024. Mr. Min Zin attended a high-level conference in Shanghai in October 2025 without issue but was detained immediately upon his arrival in China this year.\n\nDr. Chen’s expertise is related to interpolating seismic data to understand when an underground nuclear test has taken place, with a focus on North Korea. His research has used data collected and shared by Chinese scientists. His work and his research are published openly. But given China’s own nuclear ambitions, his research suddenly became politically sensitive in the eyes of the Chinese government.\n\nThe other detained American, Mr. Min Zin, is a former student activist who participated in Myanmar’s pro-democracy protests and had been pursuing a Ph.D. in political science from the University of California, Berkeley, at the time of his arrest. He arrived in China in June after being invited to attend an academic conference about economic developments between China and Myanmar.\n\nMr. Min Zin’s research focuses on Myanmar and not China, his brother Aung Maw Zin said. “We don’t know why he was arrested,” he said. “He’s just an American scholar invited by an academic institution, and not for the first time.”\n“Hopefully,” Mr. Aung Maw Zin added, “Min Zin could come back to be with his family and 14-year-old daughter for the holiday season.”\n\nAfter Dr. Chen’s and Mr. Min Zin’s experiences were made public by their families, the State Department determined that both men had been wrongfully detained in China, a designation that made their release a high-stakes priority in diplomatic conversations.\n\nIn October, the State Department added a “D” indicator to its travel advisory page about China, an elevated warning about the risk for detention posed to visiting Americans.\n\nIn addition to the efforts by the Trump administration, there are two bipartisan bills circulating in the House and Senate that accuse China of engaging in the arbitrary or wrongful detention of American academics and harming the prospects for scientific collaboration.\n\n$1/week for your first six months year.",
+      "summary": " The men will meet on Monday at the Group of 20 summit in Miami. The men are expected to discuss the future of artificial intelligence and the microchips that underpin those advancements. But Mr. Trump is also expected to focus on two individuals: American scholars detained in China on charges of spying.",
+      "retrieved_at": "2026-12-13T10:26:37.438205+00:00"
+    },
+    "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html": {
+      "source": "NYT World",
+      "link": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
+      "title": "Me, Svalbard and the World’s Last Seeds",
+      "date": "Sun, 13 Dec 2026 10:00:41 +0000",
+      "author": "Jeffrey Gettleman",
+      "text": "As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.\n\nJeffrey Gettleman covers the Arctic and traveled to Svalbard last year.\n\nOn my first “night” in Svalbard, I woke up at 2 a.m. to the sound of people playing in the snow. When I opened the curtains, bright sunlight poured into the room.\n\nSvalbard is a wild archipelago so far north that by mid April the sun doesn’t set, and it won’t again until August. I traveled there last year to cover the growing tensions in this corner of the Arctic, near the North Pole. As climate change melts the polar ice and the scramble for resources intensifies, Svalbard has become a piece of a new Great Game beginning to play out at the top of the world.\n\nBut at this moment, lying in bed, I had a much simpler thought: I just wanted to go outside and see what it was like to take a run at 2 a.m. in the sunlight.\n\nI swiped open my phone, pulled up a map and picked the one spot I had heard about before arriving: the Svalbard Global Seed Vault. It’s a giant vault buried in the side of a mountain that stores 1.4 million kinds of seeds from around the globe in case some catastrophe wipes out agriculture and humanity needs to rebuild the basis for our existence. There’s nothing like it in the world. And it was only three miles from the hotel where I was staying in Longyearbyen, Svalbard’s main town.\n\nSo I laced up my running shoes, strapped on my trusty snow spikes (which I bought in Greenland last year) and set off.\n\nThere’s something wonderful, even crucial, for a journalist to see a place with his or her own eyes, to feel it and experience it as fully as possible. I like to think that we are a conduit, a bridge, a connector with outstretched arms, one hand reaching out for our readers, who are curious about the world, and the other touching a place that few people will probably ever experience. Even in war zones I’ve covered, I’ve felt this way: We send ourselves to difficult but important places as a proxy for those who can’t get there themselves.\n\nClearly, the Arctic isn’t a war zone, but it’s got its own issues. For one, I’ve never been as cold as I was on the deck of a boat weaving between icebergs in Greenland last year. I took off my gloves for about 15 seconds to take a video, lost all sensation in my fingertips and spent the next two hours panicked that I’d permanently damaged my hands.\n\nOn this run, I was scanning the hillsides for polar bears. People in Svalbard are really scared of polar bears. And for good reason. They’re huge, and because their environment is so desolate, they're instinctively programmed to pounce on anything that moves. There are hundreds in Svalbard, so in open areas you’re supposed to carry a rifle in case you get attacked. I didn’t have a gun, but luckily I didn’t see any 1,500-pound carnivores, either.\n\nInstead, I took in a winter scene unlike anything I’d ever witnessed. I saw fresh snow littered with little black pellets: reindeer droppings. In every direction, I saw mountains armored in ice. The sky turned a beautiful pastel blue, and the sun glistened off everything — the ground in front of me, the mountains, the clear water in the harbor below. And there are few better sounds than fresh snow crunching under your feet.\n\nI finally reached the seed vault. A dramatic slab of concrete stands at its entrance, jutting out of the snow, looking like the fortress for a bad guy in an Avengers movie. You’re not allowed inside, so I stood there for a few moments trying to soak up the scenery and think about all those seeds and how Svalbard connects to the wider world.\n\nThat’s part of its DNA, actually. It’s a geopolitical unicorn: controlled by Norway but governed by a century-old treaty that allows any country to establish a presence there. We met Indian scientists studying climate change and Thai brothers working in a supermarket. But probably the most interesting thing we saw was Barentsburg, a Russian coal-mining enclave with Russian flags flying everywhere, Russian miners stomping around and a bust of Lenin half-covered in snow — all on NATO territory.\n\nThat trip, made a year ago, helped me immeasurably this fall after a story broke about a dispute over a Russian ship in Barentsburg. I won’t give away the ending — it’s the subject of the Great Read — but I would have never been able to report that story in depth unless I knew something already about Svalbard and that anomalous little Russian town.\n\nSo that’s my big takeaway. As journalists, we often find ourselves following story lines — themes and subjects that keep popping up in the news. Svalbard has become its own story line, and my visit last year helped me appreciate even more the immense value of venturing to hard-to-reach places, a value that sometimes you may not even realize at the time.\n\nJeffrey Gettleman is an international correspondent based in London covering global events. He has worked for The Times for more than 20 years.\n\n$1/week for your first six months year.",
+      "summary": " Svalberg is a wild archipelago so far north that by mid April the sun doesn't set. By mid April, the sun won't set again until August. Svalbard is a giant vault buried  Six months year. Six months in 2013. Six years in 2013.",
+      "retrieved_at": "2026-12-13T10:26:42.357651+00:00"
+    },
+    "https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measures.html": {
+      "source": "NYT US",
+      "link": "https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measures.html",
+      "title": "After Milwaukee Shooting, Mosques Grapple With How to Protect Worshipers",
+      "date": "Sun, 13 Dec 2026 10:01:03 +0000",
+      "author": "Madaleine Rubin",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-13T10:26:47.939583+00:00"
+    },
+    "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html": {
+      "source": "NYT US",
+      "link": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+      "title": "A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.",
+      "date": "Sun, 13 Dec 2026 10:00:52 +0000",
+      "author": "Tim Arango",
+      "text": "A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.\n\nDuring the days of pandemic lockdowns, Constance Brown became obsessed with researching her family’s history. From her home in Healdsburg, Calif., a small town in wine country, she uploaded her DNA to Ancestry.com and dug up old newspaper stories about her notable relatives.\n\nSix years later, her hobby unlocked a nearly century-old mystery, one almost as resonant for California history buffs as it was for her own family: It revealed the fate of her grandfather, Guilbert H. Thomas, a noted mapmaker, who left for a hike in the wilds of Northern California in March 1928 and vanished.\n\nNow, detectives with the Placer County Sheriff’s Office have delivered an answer. A set of remains, including a human skull, was discovered in 2018 on a property near Truckee, Calif., a mountain town in the Sierra Nevada. In recent weeks, the remains were identified as Mr. Thomas.\n\n“It was really emotional,” Ms. Brown, 73, said in an interview. “It was emotions I had never felt before.” That the news came during the holiday season made it all the more special, she said. “I was kind of mesmerized.”.\n\nUsing the relatively new technique of genetic genealogy, detectives uploaded DNA from the unidentified remains they had discovered to public databases, to see if they could identify potential relatives. Eventually, detectives hit on the sample Ms. Brown had submitted to ancestry.com.\n\nSubscribe to The Times to read as many articles as you like.\n\nTim Arango is a correspondent covering national news. He is based in Los Angeles.",
+      "summary": " Constance Brown became obsessed with researching her family's history. She uploaded her DNA to Ancestry.com and dug up old newspaper stories about her relatives. Six years later, her hobby unlocked a nearly century-old mystery. It revealed the fate of her grandfather, Guilbert H. Thomas, a noted mapmaker,",
+      "retrieved_at": "2026-12-13T10:26:52.095219+00:00"
+    },
+    "https://www.nytimes.com/2026/12/13/us/politics/tmz-dc-congress.html": {
+      "source": "NYT US",
+      "link": "https://www.nytimes.com/2026/12/13/us/politics/tmz-dc-congress.html",
+      "title": "TMZ Is Humanizing Congress, One iPhone Interview at a Time",
+      "date": "Sun, 13 Dec 2026 10:00:51 +0000",
+      "author": "Annie Karni",
+      "text": "Ocasio-Cortez’s Senate Bid\n\nThe celebrity gossip outlet first unleashed its reporters on Washington to shame lawmakers. Now it is seen as a safe space for members eager to appeal to the masses.\n\nMake sense of the day’s news and ideas.\n\nCatch up on big news, and wind down to end your day.\n\nThe biggest stories of our time, in 20 minutes a day.\n\nA guide to understanding the news, made for readers around the globe.\n\nThe latest news for any part of the world you select.\n\nBackstories and analysis from our Canadian correspondents.\n\nThe most crucial business and policy news you need to know.\n\nOur best tech reporting from the week.\n\nOur tech journalists help you make sense of the rapidly changing tech world.\n\nReviews, news and features to help you find your next read.\n\nStreaming TV and movie recommendations.\n\nThe podcast that takes you inside the literary world.\n\nPop music news, new songs and albums, and artists of note.\n\nUnwind with stories about culture and the way we live.\n\nEssential news and guidance to live your healthiest life.\n\nThe complicated love lives of real people.\n\nMapping the new world order through interviews and conversations.\n\nYou've heard the news, here's what to make of it.\n\nDiscussions of ideas that matter, plus book recommendations.\n\nConversations with the world’s most fascinating people.\n\nYour morning listen. Top stories, in 10 minutes.\n\nA five-part series … on a deadline.\n\nYour guide to the best New York Times shows this week.\n\nBe the first to know about our new shows.\n\nWord games, logic puzzles and crosswords, including an extensive archive. Go to Games\n\nThe Midi Crossword NEW\n\nPuzzles, brain teasers, solving tips and more.\n\nGet an easy version of one of the hardest crossword puzzles of the week.\n\nRecipes, advice and inspiration for everyday cooking, special occasions and more. Go to Cooking\n\nNew recipes, easy dinner ideas and smart kitchen tips from Melissa Clark, Sam Sifton and our New York Times Cooking editors.\n\nDelicious vegetarian recipes and tips from Tanya Sichynsky.\n\nDinner ideas for busy people from Emily Weinstein.\n\nReviews and recommendations for thousands of products. Go to Wirecutter\n\nThe best independent reviews, expert advice and intensively researched deals.\n\nStep-by-step advice on how to keep everything in your home squeaky clean.\n\nPersonalized coverage of your sports teams and leagues. Go to The Athletic\n\nDelivering the top stories in sports, Sunday to Friday.\n\nConnections: Sports Edition\n\nConnections: Soccer Edition\n\nStrands: Sports Edition\n\nThe celebrity gossip outlet first unleashed its reporters on Washington to shame lawmakers. Now it is seen as a safe space for members eager to appeal to the masses.\n\nCharlie Cotton, left, and Jacob Wasserman spend almost all of their waking hours traipsing the halls of Congress. \nCredit...\nEric Lee for The New York Times\n\nReporting from the Capitol\n\n“My Australian brother, what’s going on?”\n\nThis was how Senator Jon Ossoff, Democrat of Georgia, greeted Charlie Cotton, the sprightly reporter with an Aussie twang from TMZ DC, outside his office on Capitol Hill last week, eager to chat.\n\n“Is being president something that you want?” Mr. Cotton asked, in a video he recorded on his iPhone and later posted online. He said that Representative Alexandria Ocasio-Cortez, Democrat of New York, had just chosen to run for Senate because “she didn’t want that life.”\n\nMr. Ossoff said many words, none of which were “no.”\n\nSenator John Kennedy, Republican of Louisiana, whose questioning of Nvidia’s chief executive Jensen Huang had recently gone viral, appeared equally thrilled to run into Mr. Cotton in the basement of the Capitol.\n\n“Do you feel like you’re having a moment right now?” Mr. Cotton asked him in another phone-cam exchange that later appeared online.\n\n“I kind of have a little bit of a headache,” the senator said after lumbering into the shot, adding: “It has nothing to do with you, Charlie — you cheer me up.”\n\nIn just eight months, Mr. Cotton, 38, whose long, wavy hair and casual dress set him apart from the buttoned-up political crowd, has established himself as a familiar and affable presence on Capitol Hill.\n\nSubscribe to The Times to read as many articles as you like.\n\nAnnie Karni is a congressional correspondent for The Times.",
+      "summary": " The biggest stories of our time, in 20 minutes a day, in 10 minutes a week. Be the first to know about our new shows. Go to Games The Midi Crossword NEW Puzzles, brain teasers, solving tips and more.",
+      "retrieved_at": "2026-12-13T10:26:57.595488+00:00"
+    },
+    "https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.html": {
+      "source": "NYT US",
+      "link": "https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.html",
+      "title": "14 Numbers That Tell the Story of the 2026 Midterm Elections",
+      "date": "Sun, 13 Dec 2026 10:00:45 +0000",
+      "author": "Tim Balk",
+      "text": "A final tally of 260 House seats. More than $12 billion spent on ads. With the last races settled in Louisiana this weekend, here are the figures that defined this year’s Democratic landslide.\n\nAfter a seven-month primary season, hundreds of congressional races, billions of dollars spent and one Democratic landslide on Nov. 3, the midterm elections drew to a close this weekend when two runoff races for the House were resolved in Louisiana.\n\nHere are 14 numbers that help sum up the 2026 elections.\n\nDemocrats won 260 of 435 House seats, securing their largest House majority since the early 1990s. Democrats flipped 50 House seats, and netted 45. Republicans are set to begin the next Congress with 175 House seats.\n\nThe average cost of a gallon of gasoline in the United States on Nov. 3 was $4.15, up by $1.32 from the start of the year, according to the AAA motor club. It was the highest average ever recorded on the day of a national congressional election. Republicans and Democrats attributed the midterm results, in large part, to anger about rising costs of fuel and other products. The Iran war, which began in late February, drove up prices.\n\nRepublicans flipped just one House seat in a district that hadn’t been gerrymandered this year. The outlier district was in Maine, where former Gov. Paul R. LePage, a Republican, defeated State Auditor Matt Dunlap, a progressive Democrat. Representative Jared Golden, a centrist Democrat, decided not to run for re-election in the district.\n\nAbout $12.2 billion was pumped into advertising on midterm elections, according to AdImpact, a media tracking firm. The number eclipsed projections, and it topped the totals from the 2020, 2022 and 2024 election cycles. This cycle, Republicans had a financial advantage, spending $5.6 billion, while Democrats spent $5.2 billion, AdImpact reported. (There was some independent spending that didn’t directly support either party.) Democrats spent slightly more than Republicans on House races.\n\nDemocrats flipped nine Senate seats, securing stunning upsets in Mississippi and South Carolina, on their way to a 56-seat majority — the largest for either party since Barack Obama’s first term. In North Carolina, former Gov. Roy Cooper, a Democrat, won by 20 percentage points as he flipped the seat of Senator Thom Tillis, a retiring Republican.\n\nSubscribe to The Times to read as many articles as you like.",
+      "summary": " The average cost of a gallon of gasoline in the United States on Nov. 3 was $4.15, up by $1.32 from the start of the year. Democrats won 260 of 435 House seats, securing their largest House majority since the early 1990s.",
+      "retrieved_at": "2026-12-13T10:27:02.440880+00:00"
+    },
+    "https://www.nytimes.com/video/us/100000011014415/epstein-files-investigation-connections.html": {
+      "source": "NYT US",
+      "link": "https://www.nytimes.com/video/us/100000011014415/epstein-files-investigation-connections.html",
+      "title": "Epstein Connected Dozens of Men to Women He Abused",
+      "date": "Sun, 13 Dec 2026 10:00:01 +0000",
+      "author": "Nicholas Confessore, Christina Shaman, June Kim, Edward Vega, Adrianne Jeffries and Sutton Raphael",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-13T10:27:07.308912+00:00"
+    },
+    "https://www.nytimes.com/2026/12/13/science/artemis-ii-moon-science-results.html": {
+      "source": "NYT Science",
+      "link": "https://www.nytimes.com/2026/12/13/science/artemis-ii-moon-science-results.html",
+      "title": "Moon Joy: What Captivated the Artemis II Astronauts",
+      "date": "Sun, 13 Dec 2026 10:00:04 +0000",
+      "author": "Kenneth Chang",
+      "text": "NASA’s Artemis III Mission\n\nLike explorers of centuries past, the crew members used basic tools to record the remarkable sights they witnessed during the historic lunar flyby.\n\nLike explorers of centuries past, the crew members used basic tools to record the remarkable sights they witnessed during the historic lunar flyby.\n\nKenneth Chang covered the Artemis II mission in April.\n\nWhen NASA’s Artemis II mission swung around the moon in April, the four astronauts aboard spent close to six hours conducting scientific observations from their high-tech lunar spacecraft.\n\nFor the most part, they did it the old-fashioned way — with their eyes.\n\nTheir Orion crew capsule was not carrying sophisticated scientific instruments like spectrometers that could identify the minerals in the rocks below or radar that could precisely map the shape of the landscape.\n\nInstead, the astronauts were more like European explorers of centuries past, arriving at new continents and describing what they saw for eager audiences back home. (The astronauts did take advantage of modern consumer electronics, though, taking photographs with Nikon digital cameras and jotting notes and sketches on Apple iPads.)\n\nIn October, NASA released a deluge of more than 800 gigabytes of data on what the astronauts — Reid Wiseman, Victor Glover, Christina Koch and Jeremy Hansen — collected during the flyby. The trove of data includes more than 11,000 images and photos, as well as 8.5 hours of audio recordings.\n\nThe following clips highlight five moments that illustrate why a simple, human-powered approach to exploration sometimes works better than advanced machines.\n\nOne example of how humans can outperform robots is that the astronauts saw the brief flashes of small meteorites hitting the night side of the moon. That is something that NASA’s Lunar Reconnaissance Orbiter has never spotted in more than 17 years of meticulously photographing the entire lunar surface.\n\nKenneth Chang, a science reporter at The Times, covers NASA and the solar system, and research closer to Earth.",
+      "summary": " NASA's Artemis II mission swung around the moon in April. The four astronauts spent close to six hours conducting scientific observations from their high-tech lunar spacecraft. The crew members used basic tools to record the remarkable sights they witnessed during the historic lunar flyby.",
+      "retrieved_at": "2026-12-13T10:27:34.518546+00:00"
+    },
+    "https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html": {
+      "source": "NYT Business",
+      "link": "https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html",
+      "title": "Teens’ Retort to All Things Untrue or Uncool: ‘That’s A.I.’",
+      "date": "Sun, 13 Dec 2026 10:00:39 +0000",
+      "author": "Lora Kelley",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-13T10:27:45.167131+00:00"
+    },
+    "https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html": {
+      "source": "NYT Business",
+      "link": "https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html",
+      "title": "The C.E.O. Who Eats Ice Cream All Day Thinks You Should, Too",
+      "date": "Sun, 13 Dec 2026 10:00:34 +0000",
+      "author": "Jordyn Holman",
+      "text": "Peter ter Kulve, the chief executive of the Magnum Ice Cream Company, the world’s largest ice cream company, on keeping frozen treats in demand despite rising GLP-1 use and what he really thinks about the fight with Ben & Jerry’s.\n\nReporting from Magnum’s headquarters in Amsterdam, where she tried so many ice cream flavors that she forgot them all\n\nPeter ter Kulve thinks about ice cream in the summer, winter and just about every time in between.\n\n“There is nobody in the world who eats more ice cream than I do,” he said.\n\nIt is, after all, his job. Mr. ter Kulve is the chief executive of the world’s largest ice cream company, running brands like Magnum, Breyers and Ben & Jerry’s. The firm, called the Magnum Ice Cream Company, was fully spun out of Unilever last year.\n\nOn a recent chilly afternoon in Amsterdam, Mr. ter Kulve, a 62-year-old Dutchman, sampled a wide range of the company’s frozen treats.\n\nHe took a bite of a Ben & Jerry’s ice cream sandwich; had a scoop of Cookies ‘n Cream Yasso, a yogurt-based brand that has found fans in the United States; and topped it with a Popsicle shaped like Bluey, the beloved children’s cartoon character. That was on top of the chocolate-covered Magnum bar he ate earlier in the day.\n\nMr. ter Kulve is constantly thinking a few seasons ahead, hatching marketing and sales plans for the summer in the dead of winter, for example.\n\nMagnum has 18,000 employees and more than 30 factories around the world and is expected to generate roughly $9 billion in sales this year. But there are no delusions of grandeur: In his mind, Mr. ter Kulve is “just the ice cream guy,” he said.\n\nSubscribe to The Times to read as many articles as you like.\n\nJordyn Holman is a Times business reporter covering management and writing the Corner Office column.",
+      "summary": " Peter ter Kulve is the chief executive of the world’s largest ice cream company. He is constantly thinking about the summer and winter sales plans for the summer.",
+      "retrieved_at": "2026-12-13T10:27:49.320407+00:00"
+    },
+    "https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html": {
+      "source": "NYT Business",
+      "link": "https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html",
+      "title": "Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays",
+      "date": "Sun, 13 Dec 2026 10:00:29 +0000",
+      "author": "Kim Bhasin",
+      "text": "Artificial Intelligence\n\nVisa blocked 15 percent more fraud attempts on Black Friday as criminals use artificial intelligence tools to supercharge their tactics.\n\nThe holiday shopping season has been rife with fraudsters trying to con consumers as artificial intelligence enables them to supercharge their tactics at an alarming rate.\n\nA.I. tools have emboldened those running online shopping schemes and they’re shooting for much bigger paydays than they used to, with automated campaigns around major sales events such as Black Friday and Cyber Monday.\n\nVisa said it blocked 75 percent more suspected fraud by dollar value this Black Friday compared with last year in the United States. There was also a 15 percent spike in the number of transactions that Visa stopped.\n\nIt’s a new dynamic in the con economy, according to Visa. Fraudsters typically test stolen cards through small charges, but now they’re going for home runs during the peak holiday season, when shoppers are spending often. The company said that A.I. has made attacks cheaper and faster, which, in turn, has enabled bad actors to scale fraud with ease. About 90 percent of fraud attempts may now involve A.I., Visa said.\n\n“Crooks are hard at work,” Paul Fabara, the chief risk and client services officer of Visa, said. “Scams are through the roof.”\n\nU.S. authorities have issued several warnings about holiday shopping fraud to Americans this year. As the season began, the F.B.I. told shoppers to beware of A.I. replicas of brand websites, and officials in New York issued alerts for shoppers and urged them to review sites before making a purchase.\n\nSubscribe to The Times to read as many articles as you like.\n\nKim Bhasin is a business reporter covering the retail industry for The Times.",
+      "summary": "Artificial Intelligence Visa blocked 15 percent more fraud attempts on Black Friday than last year. Visa says it blocked 75 percent more suspected fraud by dollar value this Black Friday compared with last year in the United States.",
+      "retrieved_at": "2026-12-13T10:27:54.630519+00:00"
+    },
+    "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing": {
+      "source": "NPR News",
+      "link": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+      "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
+      "date": "Sun, 13 Dec 2026 05:00:00 -0500",
+      "author": "Diaa Hadid",
+      "text": "Sister Ranit (foreground) and Sister Alfy and Sister Ancite carry out chores at St. Francis Mission Home in Kuravilangad, India. After accusing a bishop of rape, Sister Ranit felt shunned and isolated, but found new meaning by starting a clothing brand, Stand By Me, with the help ofsupporters who stood by her in solidarity, some at great personal price.\n\nKURAVILANGAD, India — A crowd rummages through racks of floaty nighties and Sunday Church dresses of gingham and calico, embroidered with strawberries and flowers, at a pop-up in the southern Indian city of Kochi.\n\nAll this whimsy belongs to a label, Stand By Me, run by a nun, whose journey to becoming an entrepreneur came after she accused a bishop of rape and was helped by men and women who stood by her in solidarity, some at great personal price.\n\nOn a November day, we met her at the Roman Catholic St. Francis Mission Home convent amid coconut plantations. We register with the police officer at the door. Inside, 51-year-old Sister Ranit was machine-embroidering lilies onto a dress. Well, trying to. The threads keep snapping. \"Always in the morning,\" she sighs, the machines break down.\n\nSister Ranit says her business has to break even so she can support herself and the two nuns who've lived alongside her for nearly 8 years — ever since her life was upturned when she told police in 2018 that the bishop presiding over her small order had raped her in the convent around a dozen times over two years, ending in 2016.\n\nCustomers shop for clothing from Stand By Me, the label begun by Sister Ranit, at their stall at the YWCA Christmas Market in Trivandrum, India.\n\nSister Ranit says she'd only gone to the police after she alerted church elders, but \"nothing happened.\"\n\nFour years later, in January 2022, an Indian criminal district court acquitted the bishop, Franco Mulakkal. He did not respond to requests for comment but has denied the accusations in the past. Sister Ranit is appealing the verdict and expects a spring court date.\n\nSister Ranit says days after she made her complaint to the police, it was  leaked to the media and \"became a bomb blast\" in her home state of Kerala, where a fifth of its 36 million residents are Christian. Many take pride in belonging to churches that trace their origins to St. Thomas. Priests and nuns are a common sight on streets. Jesus and Mary statues loom over roads. Convents dot the countryside.\n\nIn a statement released to media at the time, Sister Ranit's order, the Missionaries of Jesus, called Mulakkal \"innocent\" and blamed members of the order \"for crucifying him.\" NPR reached out to the Missionaries of Jesus for comment but did not receive a response.\n\nThe government dispatched Sister Ranit police protection as journalists descended onto the convent. Indian law demands victims of alleged sexual assault remain anonymous unless they decide to come forward. Still, journalists figured out where she lived, and they tried to speak to her, even anonymously.\n\nSister Ranit did not want to speak to them. She huddled in her room. She felt \"something dirty, something shameful,\" overwhelmed that the public might know what happened to her.\n\nAs the news made headlines across India, five nuns raced to reach her at the St. Francis Mission Home. The accusation of rape was not news to them: Sister Ranit told them about some of the alleged abuse years before.\n\nThe nuns defied orders by their own superiors to return to their own convents. They spent their days praying with Sister Ranit. They shielded her from journalists, ensuring she was hidden in her room whenever they visited the convent. They became her spokeswomen, \"my hand, my ear, my tongue,\" Sister Ranit recalls, crying: \"God knows my weakness. God knows my capacity. That is why he could give me five sisters with me. They were everything to me.\"\n\nSister Alfy, the sibling of Sister Rani, stands in the sewing workshop room of their clothing label, Stand By Me, at the St. Francis Mission Home.\n\nOne was Sister Alfy, 44, who is also Sister Ranit's sibling and who says that for years the St. Francis Mission Home was split between Sister Ranit's supporters and those who supported the bishop.\n\n\"We ate separately. Even prayers were held separately,\" she says. Sister Alfy says the order banned them from working at the old-age home on the convent property because they'd defied orders to leave their own convents to join Sister Ranit. Sister Alfy says it felt like a punishment because they disliked sitting idle. \"We just sat and watched YouTube,\" she says. Ultimately, three of the nuns supporting Sister Ranit returned to civilian life.\n\nSister Ranit and two steadfast supporters, Sister Alfy and Sister Ancita, work in the garden in St. Francis Mission Home.\n\nTwo remain at the St. Francis Mission Home alongside Sister Ranit. Sister Alfy says she's guided by a principle: \"You should be a Good Samaritan.\" Another nun, Sister Ancitta, a shy woman who insisted on making tea before she sat down to be interviewed by NPR. She says that she believed Sister Ranit and that was enough for her to stay. \"Jesus sacrificed himself for the truth. This is nothing,\" she says, compared to his sacrifice.\n\nOther people showed up for Sister Ranit, like feminist theologian Kochurani Abraham, who lives about an hour's drive from the convent.\n\nWhen the news broke, she tracked down Sister Ranit. \"She was just breaking down,\" Abraham recalled. The nun was devastated by accusations that she was lying, including by a state legislator PC George, who called Sister Ranit a \"prostitute.\" Abraham pulled in other Christian feminists to visit Sister Ranit and to raise money for them. \"Gradually, they were everything to us,\" recalls Sister Ranit.\n\nFeminist theologian Kochurani Abraham in her home. She visited Sister Ranit and convinced other Christian feminists to visit as well — and to raise money for her. \"Gradually, they were everything to us,\" says Sister Ranit. Abraham also played a key role in launching Sister Ranit's Stand By Me clothing brand.\n\nOther people stepped in as well, to support Sister Ranit, a prominent priest, Father Augustine Vattoly, who led a two-week sit-in to support Sister Ranit after she filed her police complaint in 2018. They paid for online classes to keep the nuns busy throughout the police investigation and trial.\n\nSister Ranit says she asked to learn sewing. \"I couldn't focus, I couldn't read, I wanted something to do with my hands,\" she says. She attended classes in a nearby town, accompanied by an officer.\n\nThen in January 2022, the bishop was acquitted by a an Indian criminal district court. Sister Ranit says the order halted the monthly stipends of about $50 that she and the rebel nuns received.\n\nWorshippers leave after a mass at Kuravilangad Church in Kuravilangad, India — where Sister Ranit had served as a nun.\n\nHowever, the bishop who was assigned to administer the convent's affairs after Mulakkal retired in 2023, following his acquittal, told NPR that he \"tried to ensure that they were as comfortable as possible,\" referring to Sister Ranit and the rebel nuns. The Auxiliary Bishop Emeritus Agnelo Rufino Gracias, 87, was assigned to handle the affairs of the Diocese of Jalandhar in 2018 after the local media reported that the time that the Vatican asked Mulakkal to step away from day-to-day administration as he contested the charges against him.\n\nBut the nuns and their supporters say Sister Ranit and her companions were effectively forced to choose their fate: abandon their vocation, transfer to another convent, where they would live among nuns who supported the bishop, or stay, unsupported, at the St. Francis Mission Home.\n\nThey chose the latter.\n\nSister Ranit's supporters stepped in — Abraham, the feminist theologian, says one evening, a friend mentioned she was organizing an upcoming Christian women's conference. The friend asked, \"why don't you get [Sister Ranit] to do [gift] bags?\"\n\nAbraham jumped onto the phone, \"and I said Ranit, I know you are good at stitching, but can we do a bag? And we literally designed it on the phone,\" Abraham runs into her home to show a prototype: sturdy jute, decorated with strips of block-printed cotton. \"She did it so well,\" she smiles.\n\nThey paid Sister Ranit to make dozens of bags, which she stitched together using donated sewing machines and donated fabric.\n\nMore orders for tote bags rolled in through Abraham. Soon she and other supporters realized they needed a brand name that could tell Sister Ranit's story. She asked the nun what she thought of Stand By Me. Sister Ranit says she only heard the song for the first time when Abraham's friends played it and liked what it suggested: an invitation to solidarity.\n\nSister Ranit began creating nighties and dresses, items she'd learned how to make in her sewing class and which she suspected would sell well. Her supporters sold her products at local fairs and told people Stand By Me was a brand created by a survivor of gender-based violence. They didn't say who — because Sister Ranit wanted to stay anonymous.\n\nSister Ranit fixes the needle of a sewing machine in the workshop where she makes clothing for her label, Stand By Me, at St. Francis Mission Home.\n\nUntil this January, when Sister Ranit told journalists that she was the nun who accused a bishop of rape. Nearly 8 years of solidarity made her strong. \"I can speak [for] myself. God gave me a chance to come out,\" she says.\n\nShe began attending pop-ups to sell Stand By Me garments so people could see who she was. Abraham says at that point, \"Stand By Me suddenly became not a brand but a firebrand!\"\n\nSister Ranit says she's made enough money to invest in hiring three tailors and a manager to help her out. But she hasn't broken even yet, so the nuns still rely on help from supporters to get by day-to-day.\n\nSister Ranit, photographed at the St. Francis Mission Home, Reflecting on events after she accused a bishop of raping her, she says: \"When my own people abandoned me, God gave a group of people to me ... the soldiers of God, sent for my protection.\"\n\nIn November, Sister Ranit made her first public speech in a crowded conference hall, about her decision to come forward. A woman rose. \"What I really want to ask is this. How do you keep your faith in your religion, in your God?\"\n\n\"I used to see this institution and its authorities as God,\" Sister Ranit said, referring to the church. \"It was only after this crisis that I realized, they are not Gods.\"\n\nThe following day at the convent, I ask Sister Ranit if her faith ever wavered. She says for years, she did ask God why bad things were happening to her. Then, she realized, \"when my own people abandoned me, God gave a group of people to me. I believe that it is God who did it,\" she says.\n\nThese supporters \"were the soldiers of God, sent for my protection,\" she says. \"They stood from 2018 and until today, with me, around me, beside me. So, I believe in God.\"\n\nArathi Renjith is an independent journalist based in Kochi, Kerala\n\nFor stories about life in our changing world, subscribe to NPR's Global Health newsletter.\n\nNPR does not offer or accept money for coverage or interviews.\nAnyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+      "summary": "Sister Ranit accused a bishop of rape in her small order of nuns in India in 2018. She says she was raped 12 times in the convent, but nothing happened. She started a clothing label, Stand By Me, with the help ofsupporters who stood by her in solidarity.",
+      "retrieved_at": "2026-12-13T10:28:14.867881+00:00"
+    },
+    "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan": {
+      "source": "NPR News",
+      "link": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
+      "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+      "date": "Sun, 13 Dec 2026 05:00:00 -0500",
+      "author": "Quil Lawrence",
+      "text": "Muhammad Bilal fled Afghanistan in 2021 and now works to resettle other refugees and asylum seekers in San Antonio, Texas. He lost the use of his leg in childhood due to polio. In Afghanistan, he used to play wheelchair basketball internationally.\n\nSAN ANTONIO — Last month Muhammad Bilal waited, until past midnight, for a white South African family to arrive at San Antonio International Airport.\n\n\"I love this job,\" Bilal says, \"because I was a refugee, and still I'm a refugee.\"\n\nBilal works in the local office of Global Refuge (formerly Lutheran Immigration and Refugee Service), which is one of the groups that had helped him when he fled to the U.S. from Afghanistan in 2021.\n\n\"Usually the first thing I'm telling everyone is, 'Welcome to the United States, and it's a great place, and you will have lots of opportunity.\"\n\nBilal and his coworkers gather for Thanksgiving lunch at Global Refugee's San Antonio office. The organization was one of the groups that helped him and his family resettle in America.\n\nBilal's own country is currently banned from travelling to the U.S. and that the only group of refugees being accepted right now are white South African Afrikaners. Bilal says that doesn't affect how he greets the newcomers.\n\n\"When you go to a new place, you don't know the community, you don't know the system. ... Everything is strange for you. So it's really hard for everybody to start a new life,\" he said.\n\nBilal and his wife arrived here in the massive American airlift that abruptly ended the 20-year U.S. war in Afghanistan. Tens of thousands of Afghans who had worked with the U.S. or foreign aid groups were promised safety in America. But with many still waiting for asylum, and others still trying to reach the U.S., the Trump administration has frozen the process completely. The Department of Homeland Security has also been deporting Afghan refugees to other countries where they have no ties like Guyana, or the Central African Republic, drawing a protest from Congress. The administration hasn't responded to NPR's queries about those deportations, and the Supreme Court heard a challenge to the practice last week.\n\nBilal feels lucky to be here for a host of reasons.\n\n\"I love this job,\" Bilal says, \"Because I was a refugee, and still I'm a refugee.\"\n\nFor almost his entire childhood, foreign aid groups were pumping money into Afghanistan, including for adaptive sports. He lost the use of one leg due to childhood polio.\n\n\"As an Afghan child who has a physical disability, it was really hard for me to explain my interest in sports,\" he recalls. \"I was thinking maybe people will start laughing.\"\n\nHe says wheelchair basketball helped him feel like his life had no limits; he made the Afghan Paralympic team and played internationally. He learned English and started working with foreign aid groups, including Free To Run, an aid group that helped Afghan girls play sports. But that made him a target for the Taliban, when they swept into Kabul in August of 2021.\n\nBilal lost the use of his leg in childhood due to polio. He currently plays wheelchair basketball in San Antonio.\n\nHe and his pregnant wife escaped the county in the air lift, leaving behind everything, including his wheelchair.\n\n\"It was really hard. I was using crutches. ... I was not able to bring … all my stuff that I had. … I was not able to say goodbye to my parents, to my whole family,\" he said.\n\nBilal's journey felt long to him at the time: first to a base in Qatar and then a base in Germany and then to a camp in New Mexico where Afghans were officially processed. He eventually matched with a resettlement program in San Antonio and started working with Global Refuge. He even started playing basketball again, in a wheelchair league. He and his wife now have two kids. Bilal gets regular reminders of how lucky he is through contact with Afghans who got separated from their families in the 2021 evacuation.\n\nBilal joins his teammates in a huddle. In Afghanistan, he worked with foreign aid groups, including Free To Run, which helped Afghan girls play sports. He was targeted by the Taliban because of this work.\n\n\"One told me, 'You know, I had a child who was three years old. Now he is nine. So which kind of life do I have that I'm not able to see my kids?' [Another] told me that when he was coming out of Afghanistan, his wife was pregnant. And it's been five, six years the kids are growing up without their … dad's love,\" said Bilal.\n\nThe Trump administration's travel ban extends to Afghans with Special Immigrant Visas (SIV), earned by serving alongside U.S. troops in combat, and it prevents SIV recipients from bringing over family members who were left behind.\n\n\"What we hear from our clients is this deep sense of betrayal,\" said Krish O'Mara Vignarajah, CEO of Global Refuge. \"Many of the Afghans we serve risked everything to help the U.S. as interpreters, contractors, aid workers and they did it because they believed America would stand by them. They followed every rule, passed every security check, and waited years in the process, and then the rules changed underneath them.\"\n\nThe Trump administration said citizens from Afghanistan are a threat to the U.S., and that past and current programs didn't vet them properly. A year ago, an Afghan national opened fire on a National Guard patrol in Washington D.C., killing one and wounding another. The White House pointed to that as proof.\n\nVignarajah said American communities like in San Antonio, which calls itself \"Military City, USA\" continue to favor helping Afghan refugees.\n\nIn addition to Bilal's job at Global Refuge, he also volunteers at a free refugee medical clinic.\n\n\"The American people haven't changed. Every day we see veterans, churches, neighbors, employers stepping up for these families. That support is still there waiting for policy to catch up with it. So I'm hopeful because the people who know these Afghans best, the soldiers who served beside them and the communities who've welcomed them, haven't given up on them,\" she said.\n\nBilal volunteers at a free refugee medical clinic on top of his case work with Global Refuge.\n\n\"I believe this is a holy job, because we are helping others. That's the reason I've stuck with [it], and the love that I have for everybody … coming as a refugee to the United States,\" he said.\n\nNPR does not offer or accept money for coverage or interviews.\nAnyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+      "summary": " Muhammad Bilal lost the use of his leg in childhood due to polio. He and his wife fled Afghanistan in 2021 and now works to resettle other refugees and asylum seekers in San Antonio, Texas. Bilal's own country is currently banned from travelling to the U.S.",
+      "retrieved_at": "2026-12-13T10:28:21.670171+00:00"
+    },
+    "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison": {
+      "source": "NPR News",
+      "link": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
+      "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
+      "date": "Sun, 13 Dec 2026 05:00:00 -0500",
+      "author": "Carrie Johnson",
+      "text": "Rodney Taylor poses near the federal courthouse in Miami, Fla., on Sept. 30, 2026. Taylor traveled to Florida for the oral argument in his case.\n\nRodney Taylor is living on borrowed time. He's been free for almost two years. But late last month, he got word he could be headed back to prison soon.\n\n\"The day that I got the information I was in Mega Furniture trying to pick me up a sectional for my front room,\" said Taylor, 43. \"I got the news and man I was taken aback.\"\n\nThat couch would be the centerpiece of his first real home outside Atlanta — and of the new life he's been striving to build.\n\nTaylor is one of 13 people who won release from federal prison over the last few years and now are facing a return behind bars. It's not because they committed new crimes. Instead, it's the result of a Supreme Court ruling last summer that limited who qualifies for compassionate release to get out of prison early.\n\nNow several of those former inmates are seeking clemency from the White House — or a legal change from Congress — to avoid reimprisonment.\n\nTaylor spent more than half his life in federal prison after being convicted of possessing a firearm and ammunition, on top of a prior marijuana offense.\n\n\"It wasn't peer pressure,\" Taylor said. \"I didn't grow up in an area where there was a lot of gangs and stuff. I just made some very poor decisions.\"\n\nA judge found Taylor's weapon had been used in a homicide. He got sentenced to life, because prosecutors charged him under a statute for career criminals, based on that marijuana conviction from when he was 18.\n\nToday, his punishment would be no more than 15 years for that same exact conduct, since the law now makes clear that sentencing enhancement related to his marijuana case would not apply.\n\nIn 2024, a judge found that amounted to a good reason for compassionate release and set Taylor free after 22 years and three months.\n\nWithin weeks, he reconnected with his sons, met his grandchildren and found a job.\n\n\"This is my first real legitimate job that I ever had,\" Taylor said. \"It's going on two years that I've been working the job. I got an update to office manager now.\"\n\nShanna Rifkin is general counsel at FAMM, a group that advocates for people in prison and their families.\n\nShe said Rodney Taylor could be sent back any time.\n\n\"There's such a fundamental unfairness in that,\" Rifkin said. \"He has been home, he has demonstrated that he can be safely home. He has demonstrated that he can rebuild his life.\"\n\nThe Justice Department has been moving swiftly to send Taylor and the other dozen people back to prison.\n\nIn the 11th Circuit appeals court this past September, prosecutor Alexandra Bailey told the judges a lower court make a mistake in granting Taylor's motion to reduce his sentence. Bailey told the judges there were no extraordinary and compelling reasons for scrapping Taylor's punishment of life behind bars.\n\n\"I think a general, just, disagreement with the original sentence is not going to be extraordinary and compelling,\" Bailey told the three-judge panel.\n\nTaylor's lawyer told the appeals court that even after the Supreme Court ruling, there should be a way to keep him home.\n\n\"Mr. Taylor's claim here is that he is serving an unusually long sentence, a life sentence, which is extremely rare in the federal system, and because he is serving an unusually long sentence and has served those 10 years, the court does have the authority to consider the particular circumstances of his case,\" public defender Marisa Taney argued.\n\nThe appeals court disagreed and sided with the Justice Department, and against Taylor, shortly before Thanksgiving.\n\nThat was the same day Taylor had rented a U-Haul to pick up his new couch.\n\n\"It was devastating to me because I was on a high,\" Taylor said. \"I had secured my first home.\"\n\nTaylor talked with his sister and decided to move forward with his life. But he doesn't have many options in court and he doesn't know when he could be called back to serve the remainder of his life sentence.\n\nRifkin, the prisoner advocate, says the fate of Tayor and a dozen other people rests with the White House.\n\n\"The opportunity for clemency is still there,\" she said. \"We remain hopeful that President Trump will ensure lasting freedom for these individuals by the end of the year.\"\n\nThe White House did not return a message asking for comment about the case.\n\nNPR does not offer or accept money for coverage or interviews.\nAnyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+      "summary": " Rodney Taylor is one of 13 people who won release from federal prison over the last few years. He was convicted of possessing a firearm and ammunition, on top of a prior marijuana offense. Taylor's weapon had been used in a homicide, but he got sentenced to life",
+      "retrieved_at": "2026-12-13T10:28:28.373068+00:00"
+    },
+    "https://www.theguardian.com/commentisfree/2026/dec/13/kemi-badenoch-daft-ideas-no-filter-next-prime-minister-tory-labour": {
+      "source": "Guardian Politics",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/13/kemi-badenoch-daft-ideas-no-filter-next-prime-minister-tory-labour",
+      "title": "Kemi Badenoch has daft ideas and no filter. She might also be our next prime minister | Robert Hutton",
+      "date": "Sun, 13 Dec 2026 10:00:02 GMT",
+      "author": "Robert Hutton",
+      "text": "As the Tory leader’s polling improves, Labour should be wary of the appeal of her combative style\n\nT\nwo things can be true at once. Kemi Badenoch is a poor leader of the opposition, but she could also quite plausibly be our next prime minister. After a disastrous first year as Conservative leader, she has recovered her party’s position and one polling company even finds her more popular than Andy Burnham.\n\nTo the happy few who follow the Conservative leader closely, this is worrying. Badenoch’s desire to pick fights is so intense that my assumption would be that if she won an election on a Thursday, we’d be at war with France by Tuesday.\n\nHer leadership of her party has been, well, distinctive. She’s staked out unpopular positions, backing US attacks on Iran and leaving the European convention on human rights (ECHR). Her main source of information seems to be Elon Musk’s social media site X. Her interviews are triggering to anyone who has nightmares about turning up for exams unprepared. Her inability to admit mistakes sees her escalate minor errors into major confrontations. And she is obsessively partisan, defending people simply because they’re on her side, and attacking others simply because they’re not.\n\nThis week, the digger firm JCB faced questions about how £200m of its kit had made its way into Russia despite sanctions. Others might have been circumspect, but JCB’s owners, the Bamford family, have backed the Tories for decades, and Badenoch rushed to the company’s defence with her own unique blend of foolhardy commitment and teenage sophistry. “We don’t know how those vehicles got there,” she said. “They might have been stolen.”\n\nLook, JCB has lawyers and denies any wrongdoing, so let’s just agree that if someone really has nicked 2,000 excavators and spirited them across the Black Sea without anyone noticing, it’s a shame that Michael Caine isn’t around to make The Crimean Job. George Clooney would have needed a lot more than 10 friends to pull that heist off.\n\nIt would be wrong to say that Labour party spin doctors don’t regard all this with glee. Their ideal Tory leader would surely be someone with daft ideas and no internal filter. Even better, they would have been a minister in a hated administration, but would insist its only mistake was that it wasn’t rightwing enough. Finally, having taken over a party that has spent a decade insisting that cross-Channel trade is a woke plot, she would add human rights and action on the climate crisis to the list of things that Conservatives view with hostility.\n\nThen we have history. In the last 30 years, only three opposition leaders have become prime minister: Tony Blair, David Cameron and Keir Starmer. All reassured voters that their parties had become less radical. Badenoch is doing the opposite, taking the view that it’s more important to shut down Nigel Farage’s Reform UK than to win back the centre.\n\nBut history isn’t destiny. Polling from YouGov this week showed that Badenoch is seen as only a little more rightwing than David Cameron, who thought leaving the European Union was a bad idea, never mind the ECHR. When low-information voters (or as I call them, “voters”) look at the Conservative leader, they see a young Black woman – not your typical Tory – who isn’t afraid to stand up for herself. You might not agree with her, but she knows what she thinks. Put like that, she’s quite an appealing candidate.\n\nSure, she might blow up in the heat of a general election campaign, but Conservatives thought the same about Jeremy Corbyn in 2017. And any Tory leader has the advantage of a supportive press that is happy to excuse character flaws as authenticity – see Johnson, B.\n\nMeanwhile, Labour faces big problems: taxes are high and public services are poor. The BBC funding row – how to get people to pay for something they use – is a preview of much harder fights coming next year, and the signs aren’t good. Every aspect of this battle has been perfectly mapped out since the day Labour took office, and yet somehow the government has been taken by surprise. Now, the weekend before the decision is supposed to be announced, we learn the prime minister has asked the culture secretary to check the options again, presumably on the off-chance that the last director general left 5,000 winning lottery tickets in a forgotten desk drawer. It’s not hard to see how Labour become ever more unpopular ahead of a 2028 or 2029 election.\n\nSign up to Matters of Opinion\n\nGuardian columnists and writers on what they’ve been debating, thinking about, reading, and more\n\nafter newsletter promotion\n\nThere are still structural problems facing the Tories, with not one but two parties off to their right, splitting their traditional vote. On the left, Labour and the Liberal Democrats seem to have divided up the seats they want, and Ed Davey shows more interest in attacking the Conservatives.\n\nThis is the problem. As we look back and forth between Labour and the Conservatives, it’s hard to see how either wins the next election. But someone has to be prime minister, and we would be fools to rule Badenoch out. War with France it is.\n\nRobert Hutton is an author and journalist",
+      "summary": " Kemi Badenoch is a poor leader of the opposition, but she could also be our next prime minister. She has staked out unpopular positions, backing US attacks on Iran and leaving the European convention on human rights. Her inability to admit mistakes sees her escalate minor errors into major confrontations.",
+      "retrieved_at": "2026-12-13T10:28:37.951390+00:00"
+    },
+    "https://www.aljazeera.com/sports/2026/12/13/australias-carey-and-cummins-dig-in-to-draw-tough-first-new-zealand-test?traffic_source=rss": {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/sports/2026/12/13/australias-carey-and-cummins-dig-in-to-draw-tough-first-new-zealand-test?traffic_source=rss",
+      "title": "Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test",
+      "date": "Sun, 13 Dec 2026 09:33:25 +0000",
+      "author": "",
+      "text": "Alex Carey and Pat Cummins went on a dogged go-slow on Sunday to deny New Zealand a first Test win in Australia since 2011, with the opening clash at Perth fizzling out to a “hard, tough” draw.\n\nAfter the hosts reached lunch on day five at 260-6 in their second innings with a 159-run lead, New Zealand needed quick wickets to have time to chase down a target.\n\nBut Carey, whose bat snapped on 24, was stoic in an unbeaten 60 off 202 balls while captain Cummins saw off 151 deliveries – the most he has faced in a Test – for his 16 not out to frustrate the bowlers.\n\nOnly two wickets fell on the final day with Will O’Rourke taking 5-44 in a Test highlighted by gritty centuries from Australian debutant Jack Clayton (144) and New Zealand pair Henry Nicholls (125) and Tom Blundell (100).\n\n“Some really good stuff. Really good debut matches for Jack and Corey [Rocchiccioli],” said Cummins.\n\n“We probably in the first innings would have liked to push that a little bit further, and then in the field we could have hung on to a few more chances.\n\n“But a hard, tough five days. I think a draw is a fair result.”\n\nIn a blow for Australia, off-spinner Rocchiccioli, in the side for the axed Nathan Lyon, has been ruled out for the rest of the series with an injured finger.\n\nThe hosts started the day at 185-4 with an 84-run lead. Green was not out 19 and Inglis on five in a near-empty stadium.\n\nOpeners Travis Head (24) and Matt Renshaw (15) departed cheaply on Saturday, before Clayton (65) and Steve Smith (44) ensured Australia reeled in the visitors’ 101-run first-innings lead.\n\nCarey and Cummins made just 33 runs between lunch and tea as they played for the draw after Cameron Green (48) and Josh Inglis (11) were dismissed in the first session.\n\nWith no result possible, captains Tom Latham and Cummins shook hands 50 minutes after the break with Australia on 307-6 in their second innings, leading by 206.\n\n“When you get close, I guess you always wonder what if,” said Latham.\n\n“But I thought we did a fantastic job and obviously dragged things out with the bat.\n\n“We managed to build partnerships and even the efforts today and yesterday to give ourselves an opportunity heading into the fifth day is what you want, but unfortunately it wasn’t meant to be.”\n\nNew Zealand posted 480 in their first innings, replying to Australia’s 379.\n\nInglis never looked comfortable and lived on a knife-edge.\n\nHe was dropped on five by Latham and was fortunate to escape an edge on seven that narrowly missed first slip and raced to the boundary.\n\nHis luck ran out on 11 when he guided a simple catch to substitute fielder Will Young at backward point off O’Rourke.\n\nA watchful Green took five overs to get off the mark with a four, but then began playing his shots to steer Australia closer to safety.\n\nHe looked destined for a half-century, but glanced O’Rourke to Latham at leg gully just before lunch.\n\nAt the other end, Carey was almost run out on 14 and survived a huge shout for lbw on 21.\n\nIn a bizarre moment, his bat snapped when he was defending against Nathan Smith on 24, with a bemused Carey left holding the handle and the rest of the blade midway down the pitch.\n\nCummins was peppered with bouncers when he came in, taking a nasty blow to the chest, but gritted his teeth and weathered 25 balls before his first run.\n\nCarey reached his 15th half-century off 116 balls.\n\nNew Zealand also have injury concerns heading into the second Test in Adelaide on Thursday, with quick bowler Matt Henry absent from Australia’s second innings with a back problem.",
+      "summary": " New Zealand held by Australia in their second innings at Perth to draw with Australia at 260-6. Alex Carey and Pat Cummins made just 33 runs between lunch and tea as they played for the draw. New Zealand posted 480 in their first innings, replying to Australia’s 379.",
+      "retrieved_at": "2026-12-13T10:28:48.253979+00:00"
     }
   }
 }
