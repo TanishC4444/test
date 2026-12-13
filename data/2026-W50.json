@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "count": 5555,
+  "count": 5569,
   "articles": {
     "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss": {
       "source": "BBC World",
@@ -2880,7 +2880,7 @@
       "author": "Eli Tan, Christina Shaman, Chris Whitworth, David Jouppi and Rylan Scherer",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:25:18.730282+00:00"
+      "retrieved_at": "2026-12-13T12:42:23.342359+00:00"
     },
     "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html": {
       "source": "NYT Tech",
@@ -2910,7 +2910,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:25:22.821411+00:00"
+      "retrieved_at": "2026-12-13T12:42:27.461808+00:00"
     },
     "https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang/heres-the-latest": {
       "source": "NYT Tech",
@@ -6510,7 +6510,7 @@
       "author": "Martin Rowson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:26:37.936086+00:00"
+      "retrieved_at": "2026-12-13T12:42:59.214817+00:00"
     },
     "https://www.theguardian.com/us-news/2026/dec/08/what-counts-as-a-measles-death-us-group-says-state-officials-should-make-the-call": {
       "source": "Guardian Health",
@@ -7040,7 +7040,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:26:50.543216+00:00"
+      "retrieved_at": "2026-12-13T12:43:22.777695+00:00"
     },
     "https://cnn.it/411KYN7": {
       "source": "CNN World",
@@ -7080,7 +7080,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:26:55.150913+00:00"
+      "retrieved_at": "2026-12-13T12:43:27.876670+00:00"
     },
     "https://www.cnn.com/2023/04/03/politics/chinese-spy-balloon/index.html": {
       "source": "CNN World",
@@ -7930,7 +7930,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:27:01.160479+00:00"
+      "retrieved_at": "2026-12-13T12:43:34.067716+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/apple-wireless-charging/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7940,7 +7940,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:27:05.716412+00:00"
+      "retrieved_at": "2026-12-13T12:43:38.772019+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/india-h1b-visa-trump-nandan-nilekani/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7950,7 +7950,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:27:09.874789+00:00"
+      "retrieved_at": "2026-12-13T12:43:42.996515+00:00"
     },
     "http://money.cnn.com/2017/02/13/pf/taxes/switzerland-tax-referendum-vote/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7960,7 +7960,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:27:14.114001+00:00"
+      "retrieved_at": "2026-12-13T12:43:47.109485+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/stocks-all-time-highs-donald-trump-janet-yellen-fed/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7970,7 +7970,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:27:18.269749+00:00"
+      "retrieved_at": "2026-12-13T12:43:51.230612+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/apple-stock-record/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7980,7 +7980,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:27:22.407637+00:00"
+      "retrieved_at": "2026-12-13T12:43:55.421243+00:00"
     },
     "http://money.cnn.com/2017/02/13/news/economy/nafta-canada-trudeau-trump-mexico/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7990,7 +7990,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:27:26.770947+00:00"
+      "retrieved_at": "2026-12-13T12:43:59.530519+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/verizon-stock-unlimited-data-plan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8000,7 +8000,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:27:31.028308+00:00"
+      "retrieved_at": "2026-12-13T12:44:03.712197+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/oil-prices-opec-deal/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8010,7 +8010,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:27:35.176283+00:00"
+      "retrieved_at": "2026-12-13T12:44:07.828429+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/tesla-uae-elon-musk/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8020,7 +8020,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:27:39.310702+00:00"
+      "retrieved_at": "2026-12-13T12:44:12.023257+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/uber-ola-india-pranay-jivrajka/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8030,7 +8030,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:27:43.459736+00:00"
+      "retrieved_at": "2026-12-13T12:44:16.135640+00:00"
     },
     "http://money.cnn.com/2017/02/11/media/fake-news-apple-ceo-tim-cook/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8040,7 +8040,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:27:47.672043+00:00"
+      "retrieved_at": "2026-12-13T12:44:20.244480+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/companies/trump-brand-sears-kmart/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8050,7 +8050,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:27:51.892464+00:00"
+      "retrieved_at": "2026-12-13T12:44:24.376579+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/thailand-bamboo-cassava-packaging-universal-biopack/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8060,7 +8060,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:27:56.130344+00:00"
+      "retrieved_at": "2026-12-13T12:44:28.491228+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/companies/nike-equality-lebron-serena/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8070,7 +8070,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:28:02.053276+00:00"
+      "retrieved_at": "2026-12-13T12:44:32.617403+00:00"
     },
     "http://money.cnn.com/2017/02/12/media/lego-batman-movie-steven-mnuchin/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8080,7 +8080,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:28:06.243476+00:00"
+      "retrieved_at": "2026-12-13T12:44:36.850398+00:00"
     },
     "http://money.cnn.com/2017/02/08/news/economy/greece-imf-bailout-eurozone/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8090,7 +8090,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:28:10.357684+00:00"
+      "retrieved_at": "2026-12-13T12:44:41.018541+00:00"
     },
     "http://money.cnn.com/2017/02/12/technology/verizon-unlimited-data-plan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8100,7 +8100,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:28:14.557076+00:00"
+      "retrieved_at": "2026-12-13T12:44:45.166010+00:00"
     },
     "http://money.cnn.com/2017/02/10/news/economy/visa-ban-rural-doctor-shortage/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8110,7 +8110,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:28:18.813803+00:00"
+      "retrieved_at": "2026-12-13T12:44:49.369555+00:00"
     },
     "http://money.cnn.com/2017/02/10/investing/stocks-united-states-trump-europe-china-japan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8120,7 +8120,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:28:23.098837+00:00"
+      "retrieved_at": "2026-12-13T12:44:53.460660+00:00"
     },
     "http://edition.cnn.com/2008/TECH/space/12/04/nasa.mars.delay/index.html?eref=edition_space": {
       "source": "CNN Space",
@@ -8150,7 +8150,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:28:27.982021+00:00"
+      "retrieved_at": "2026-12-13T12:44:58.299875+00:00"
     },
     "http://edition.cnn.com/2008/TECH/space/11/26/aliens.tarter/index.html?eref=edition_space": {
       "source": "CNN Space",
@@ -8510,7 +8510,7 @@
       "author": "Chris Alcantara, Eric Lau, Nick Mourtoupalas",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:21.439484+00:00"
+      "retrieved_at": "2026-12-13T12:46:53.509396+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/07/schumer-goes-out-top-unlike-many-aging-leaders/": {
       "source": "WashPost Politics",
@@ -12940,7 +12940,7 @@
       "author": "Craft Prospect",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:32:36.606381+00:00"
+      "retrieved_at": "2026-12-13T12:49:06.770633+00:00"
     },
     "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/": {
       "source": "Space News",
@@ -12950,7 +12950,7 @@
       "author": "AdaCore",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:32:40.738579+00:00"
+      "retrieved_at": "2026-12-13T12:49:10.920589+00:00"
     },
     "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/": {
       "source": "Space News",
@@ -12960,7 +12960,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:32:44.818470+00:00"
+      "retrieved_at": "2026-12-13T12:49:15.077758+00:00"
     },
     "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/": {
       "source": "Space News",
@@ -12970,7 +12970,7 @@
       "author": "Terran Orbital",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:32:48.853624+00:00"
+      "retrieved_at": "2026-12-13T12:49:19.182698+00:00"
     },
     "https://spacenews.com/basalt-space-why-were-here/": {
       "source": "Space News",
@@ -12980,7 +12980,7 @@
       "author": "Basalt Space",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:32:52.948024+00:00"
+      "retrieved_at": "2026-12-13T12:49:23.349094+00:00"
     },
     "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/": {
       "source": "Space News",
@@ -12990,7 +12990,7 @@
       "author": "Terran Orbital",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:32:56.977064+00:00"
+      "retrieved_at": "2026-12-13T12:49:27.489461+00:00"
     },
     "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/": {
       "source": "Space News",
@@ -13000,7 +13000,7 @@
       "author": "Osom Studio",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:33:01.225304+00:00"
+      "retrieved_at": "2026-12-13T12:49:31.644014+00:00"
     },
     "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/": {
       "source": "Space News",
@@ -28170,7 +28170,7 @@
       "author": "Amy Harmon",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:25:32.211040+00:00"
+      "retrieved_at": "2026-12-13T12:42:36.978922+00:00"
     },
     "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html": {
       "source": "NYT Business",
@@ -31250,7 +31250,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:32:28.487160+00:00"
+      "retrieved_at": "2026-12-13T12:48:58.470217+00:00"
     },
     "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/": {
       "source": "Space News",
@@ -31260,7 +31260,7 @@
       "author": "AnySignal",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:32:32.568086+00:00"
+      "retrieved_at": "2026-12-13T12:49:02.675675+00:00"
     },
     "https://www.space.com/entertainment/space-movies-shows/spacegodzilla-strikes-earth-in-bombastic-first-trailer-for-godzilla-x-kong-supernova-video": {
       "source": "Space.com",
@@ -44260,7 +44260,7 @@
       "author": "Emmy Martin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:25:14.595581+00:00"
+      "retrieved_at": "2026-12-13T12:42:19.240505+00:00"
     },
     "https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html": {
       "source": "NYT Tech",
@@ -44310,7 +44310,7 @@
       "author": "Marina Koren",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:25:27.521931+00:00"
+      "retrieved_at": "2026-12-13T12:42:32.064688+00:00"
     },
     "https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html": {
       "source": "NYT Science",
@@ -44700,7 +44700,7 @@
       "author": "Nazaneen Ghaffar",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:25:41.478549+00:00"
+      "retrieved_at": "2026-12-13T12:42:46.456119+00:00"
     },
     "https://www.nytimes.com/2026/12/10/climate/agu-annual-meeting.html": {
       "source": "NYT Climate",
@@ -44720,7 +44720,7 @@
       "author": "Colby Smith",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:25:46.090746+00:00"
+      "retrieved_at": "2026-12-13T12:42:51.311905+00:00"
     },
     "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman": {
       "source": "NPR News",
@@ -46560,7 +46560,7 @@
       "author": "Greg Miller",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:28:41.476189+00:00"
+      "retrieved_at": "2026-12-13T12:45:12.403364+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/zelensky-addresses-relationship-with-trump-amid-russia-war-tensions/": {
       "source": "WashPost Politics",
@@ -46570,7 +46570,7 @@
       "author": "Brianna Sacks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:33.951094+00:00"
+      "retrieved_at": "2026-12-13T12:46:05.557469+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/blast-explosives-factory-serbia-kills-11-injures-1600/": {
       "source": "WashPost World",
@@ -46580,7 +46580,7 @@
       "author": "Dhruti Shah, Noah Robertson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:28:45.715352+00:00"
+      "retrieved_at": "2026-12-13T12:45:16.624231+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/rallies-worldwide-honor-jacky-liang-chinese-chef-who-was-killed-ny-subway/": {
       "source": "WashPost World",
@@ -46590,7 +46590,7 @@
       "author": "Brianna Sacks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:28:47.788154+00:00"
+      "retrieved_at": "2026-12-13T12:45:18.628460+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/israelis-take-streets-after-election-eisenkot-support-protest/": {
       "source": "WashPost World",
@@ -46600,7 +46600,7 @@
       "author": "Lior Soroka",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:28:49.799214+00:00"
+      "retrieved_at": "2026-12-13T12:45:20.691495+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/ron-prosor-tapped-new-israeli-ambassador-us-by-gadi-eisenkot/": {
       "source": "WashPost National",
@@ -46610,7 +46610,7 @@
       "author": "Lior Soroka",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:21.887021+00:00"
+      "retrieved_at": "2026-12-13T12:47:50.638809+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/car-bomb-kills-ukrainian-military-officers-kyiv/": {
       "source": "WashPost World",
@@ -46620,7 +46620,7 @@
       "author": "David   Stern, Kostiantyn Khudov",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:28:53.929527+00:00"
+      "retrieved_at": "2026-12-13T12:45:24.740131+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/holidays-declared-iran-amount-public-sector-shutdown-under-us-pressure/": {
       "source": "WashPost World",
@@ -46630,7 +46630,7 @@
       "author": "Susannah George, Setare Talebzade",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:28:56.010060+00:00"
+      "retrieved_at": "2026-12-13T12:45:26.738491+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/major-irregularities-were-found-taylor-farms-plant-linked-cyclospora-outbreak/": {
       "source": "WashPost World",
@@ -46640,7 +46640,7 @@
       "author": "Terrence McCoy",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:28:58.103131+00:00"
+      "retrieved_at": "2026-12-13T12:45:28.792982+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/uk-investigates-alleged-breach-public-figures-passport-data/": {
       "source": "WashPost World",
@@ -46650,7 +46650,7 @@
       "author": "Dhruti Shah, Maegan Vazquez",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:00.287516+00:00"
+      "retrieved_at": "2026-12-13T12:45:30.841400+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/": {
       "source": "WashPost World",
@@ -46660,7 +46660,7 @@
       "author": "Mary Ilyushina",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:02.353522+00:00"
+      "retrieved_at": "2026-12-13T12:45:32.977841+00:00"
     },
     "https://www.washingtonpost.com/world/interactive/2026/12/11/10-headlines-that-defined-stormy-four-years-under-netanyahu/": {
       "source": "WashPost World",
@@ -46670,7 +46670,7 @@
       "author": "Steve Hendrix",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:04.431438+00:00"
+      "retrieved_at": "2026-12-13T12:45:35.034048+00:00"
     },
     "https://www.washingtonpost.com/national-security/2026/12/11/military-issues-then-abruptly-rescinds-wartime-order-restricting-uniform-wear/": {
       "source": "WashPost Politics",
@@ -46680,7 +46680,7 @@
       "author": "Dan Lamothe, Alex Horton",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:13.269940+00:00"
+      "retrieved_at": "2026-12-13T12:46:45.281354+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/pope-calls-clerics-go-beyond-legal-obligations-report-abuse/": {
       "source": "WashPost World",
@@ -46690,7 +46690,7 @@
       "author": "Anthony Faiola",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:08.682873+00:00"
+      "retrieved_at": "2026-12-13T12:45:39.117510+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/israels-new-prime-minister-challenge-is-just-beginning/": {
       "source": "WashPost World",
@@ -46700,7 +46700,7 @@
       "author": "Gerry Shih",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:10.759822+00:00"
+      "retrieved_at": "2026-12-13T12:45:41.174487+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/us-embassy-closes-temporarily-after-major-missile-attack-kyiv/": {
       "source": "WashPost World",
@@ -46710,7 +46710,7 @@
       "author": "David   Stern, Kostiantyn Khudov",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:12.830028+00:00"
+      "retrieved_at": "2026-12-13T12:45:43.175828+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/punch-monkey-who-captured-hearts-around-world-dies-japan/": {
       "source": "WashPost World",
@@ -46740,7 +46740,7 @@
       "author": "Rick Maese",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:31.870816+00:00"
+      "retrieved_at": "2026-12-13T12:46:03.379729+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/democrats-split-over-decision-pass-spending-bill-without-limits-iran-war/": {
       "source": "WashPost Politics",
@@ -46750,7 +46750,7 @@
       "author": "Noah Robertson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:36.026669+00:00"
+      "retrieved_at": "2026-12-13T12:46:07.612279+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/trump-set-arrive-florida-visit-that-will-extend-into-new-year/": {
       "source": "WashPost Politics",
@@ -46760,7 +46760,7 @@
       "author": "Katherine Doyle, Michael Birnbaum, Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:38.114850+00:00"
+      "retrieved_at": "2026-12-13T12:46:09.619145+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/vance-doubles-down-populist-agenda-republicans-try-chart-path-forward/": {
       "source": "WashPost National",
@@ -46770,7 +46770,7 @@
       "author": "Brianna Sacks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:23.907120+00:00"
+      "retrieved_at": "2026-12-13T12:47:52.656717+00:00"
     },
     "https://www.washingtonpost.com/national-security/2026/12/12/prosecutors-urge-life-sentence-luigi-mangione-calling-him-terrorist/": {
       "source": "WashPost Politics",
@@ -46780,7 +46780,7 @@
       "author": "Jeremy Roebuck",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:42.265818+00:00"
+      "retrieved_at": "2026-12-13T12:46:13.782622+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/key-house-democrat-vows-accountability-after-judges-report-pressure-deport/": {
       "source": "WashPost Politics",
@@ -46790,7 +46790,7 @@
       "author": "John Woodrow Cox",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:44.355800+00:00"
+      "retrieved_at": "2026-12-13T12:46:15.850686+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/slow-moving-senate-braces-big-class-freshmen-demanding-change/": {
       "source": "WashPost Politics",
@@ -46800,7 +46800,7 @@
       "author": "Theodoric Meyer",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:46.425285+00:00"
+      "retrieved_at": "2026-12-13T12:46:17.921839+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/will-democrats-have-any-women-candidates-2028/": {
       "source": "WashPost Politics",
@@ -46810,7 +46810,7 @@
       "author": "Alec Dent",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:50.501460+00:00"
+      "retrieved_at": "2026-12-13T12:46:20.021769+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/look-trumps-proposed-redesign-area-around-lincoln-memorial/": {
       "source": "WashPost Politics",
@@ -46820,7 +46820,7 @@
       "author": "Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:48.425108+00:00"
+      "retrieved_at": "2026-12-13T12:46:22.279810+00:00"
     },
     "https://www.washingtonpost.com/national-security/2026/12/11/trump-appointee-state-department-charged-with-stealing-government-data/": {
       "source": "WashPost Politics",
@@ -46830,7 +46830,7 @@
       "author": "Jeremy Roebuck",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:52.585687+00:00"
+      "retrieved_at": "2026-12-13T12:46:24.288621+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/supreme-court-hear-case-trumps-us-attorney-picks/": {
       "source": "WashPost National",
@@ -46840,7 +46840,7 @@
       "author": "Jeremy Roebuck, Justin Jouvenal",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:48.551573+00:00"
+      "retrieved_at": "2026-12-13T12:48:16.907063+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/trump-orders-accelerated-ai-effort-protect-against-cyberattacks/": {
       "source": "WashPost Politics",
@@ -46850,7 +46850,7 @@
       "author": "Cat Zakrzewski",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:56.739042+00:00"
+      "retrieved_at": "2026-12-13T12:46:28.535689+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/more-first-time-us-passport-applicants-can-now-apply-online/": {
       "source": "WashPost Politics",
@@ -46860,7 +46860,7 @@
       "author": "Andrew deGrandpre",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:58.857827+00:00"
+      "retrieved_at": "2026-12-13T12:46:30.619017+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/democrats-plan-early-move-block-trump-ballroom-key-lawmaker-says/": {
       "source": "WashPost Politics",
@@ -46870,7 +46870,7 @@
       "author": "Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:00.895597+00:00"
+      "retrieved_at": "2026-12-13T12:46:32.738534+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/rep-elect-constantino-heard-insulting-reporter-audio-released-by-newspaper/": {
       "source": "WashPost Politics",
@@ -46880,7 +46880,7 @@
       "author": "Emily Kennard",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:03.031547+00:00"
+      "retrieved_at": "2026-12-13T12:46:34.881430+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/pentagon-cant-punish-sen-mark-kelly-message-troops/": {
       "source": "WashPost National",
@@ -46890,7 +46890,7 @@
       "author": "Jeremy Roebuck, Matthew Choi",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:54.777640+00:00"
+      "retrieved_at": "2026-12-13T12:48:23.004980+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/letitia-james-says-she-wont-run-senate-democrats-clear-way-aoc/": {
       "source": "WashPost Politics",
@@ -46900,7 +46900,7 @@
       "author": "Tim Craig",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:07.154129+00:00"
+      "retrieved_at": "2026-12-13T12:46:39.092259+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/fight-over-how-fund-trumps-projects/": {
       "source": "WashPost Politics",
@@ -46910,7 +46910,7 @@
       "author": "Amber Phillips",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:09.167013+00:00"
+      "retrieved_at": "2026-12-13T12:46:41.143065+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/house-passes-farm-aid-bill-delay-federal-snap-cuts/": {
       "source": "WashPost Politics",
@@ -46920,7 +46920,7 @@
       "author": "Mariana Alfaro, Jarrell Dillard",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:11.183963+00:00"
+      "retrieved_at": "2026-12-13T12:46:43.196860+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/pete-buttigieg-quickly-sold-out-12-venues-his-17-city-book-tour/": {
       "source": "WashPost Politics",
@@ -46930,7 +46930,7 @@
       "author": "Erin Cox",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:15.303103+00:00"
+      "retrieved_at": "2026-12-13T12:46:47.353366+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/national-trust-presses-trump-administration-proposal-sell-red-cross-property/": {
       "source": "WashPost Politics",
@@ -46940,7 +46940,7 @@
       "author": "Jonathan O'Connell",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:17.351140+00:00"
+      "retrieved_at": "2026-12-13T12:46:49.426795+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/democrats-demand-doj-explain-why-tiktok-money-diverted-trump-construction-projects/": {
       "source": "WashPost Politics",
@@ -46950,7 +46950,7 @@
       "author": "Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:19.395733+00:00"
+      "retrieved_at": "2026-12-13T12:46:51.455710+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/ufo-scare-swept-dc-military-quietly-logged-sightings-too/": {
       "source": "WashPost Politics",
@@ -46960,7 +46960,7 @@
       "author": "Natalie Allison",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:23.454005+00:00"
+      "retrieved_at": "2026-12-13T12:46:55.542927+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/cook-political-report-says-2027-governor-races-red-states-are-competitive/": {
       "source": "WashPost Politics",
@@ -47000,7 +47000,7 @@
       "author": "Christy Bieber",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:40.387308+00:00"
+      "retrieved_at": "2026-12-13T12:47:10.398137+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/": {
       "source": "WashPost National",
@@ -47010,7 +47010,7 @@
       "author": "Jarrell Dillard",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:25.972863+00:00"
+      "retrieved_at": "2026-12-13T12:47:54.687160+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/12/inside-self-driving-labs-racing-discover-new-materials/": {
       "source": "WashPost National",
@@ -47020,7 +47020,7 @@
       "author": "Rachel Brazil | Knowable Magazine",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:32.103304+00:00"
+      "retrieved_at": "2026-12-13T12:48:00.768046+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/12/hidden-homeownership-costs-catch-first-time-buyers-off-guard/": {
       "source": "WashPost Business",
@@ -47030,7 +47030,7 @@
       "author": "Natasha Etzel",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:46.525050+00:00"
+      "retrieved_at": "2026-12-13T12:47:16.445770+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/12/freezing-your-kids-credit-can-prevent-identity-theft-its-not-easy/": {
       "source": "WashPost Business",
@@ -47040,7 +47040,7 @@
       "author": "Michelle Singletary",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:48.515720+00:00"
+      "retrieved_at": "2026-12-13T12:47:18.425352+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/11/senate-rushes-avert-shutdown/": {
       "source": "WashPost Business",
@@ -47050,7 +47050,7 @@
       "author": "Jarrell Dillard, Mica Soellner",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:50.570767+00:00"
+      "retrieved_at": "2026-12-13T12:47:20.485528+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/11/fed-governor-lisa-cook-fears-firing-hearing-is-setup-prosecution/": {
       "source": "WashPost Business",
@@ -47060,7 +47060,7 @@
       "author": "Steve Thompson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:52.709378+00:00"
+      "retrieved_at": "2026-12-13T12:47:22.477260+00:00"
     },
     "https://www.washingtonpost.com/business/interactive/2026/12/11/see-how-much-more-holiday-travel-could-cost-you-this-year/": {
       "source": "WashPost National",
@@ -47080,7 +47080,7 @@
       "author": "Maegan Vazquez, Katherine Doyle, Dan Simmons",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:17.777008+00:00"
+      "retrieved_at": "2026-12-13T12:47:46.606623+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/mosque-shooting-victim-was-his-first-day-volunteer-security-guard/": {
       "source": "WashPost National",
@@ -47090,7 +47090,7 @@
       "author": "Dan Simmons, Michelle Boorstein, Maegan Vazquez",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:19.826617+00:00"
+      "retrieved_at": "2026-12-13T12:47:48.593489+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/tis-season-higher-holiday-travel-prices-find-out-how-much-more-youll-pay/": {
       "source": "WashPost National",
@@ -47100,7 +47100,7 @@
       "author": "Leslie Shapiro",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:28.028156+00:00"
+      "retrieved_at": "2026-12-13T12:47:56.666661+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/fundraiser-jacky-liangs-family-surpasses-12m-breaking-2026-records/": {
       "source": "WashPost National",
@@ -47110,7 +47110,7 @@
       "author": "Dhruti Shah",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:30.043459+00:00"
+      "retrieved_at": "2026-12-13T12:47:58.676329+00:00"
     },
     "https://www.washingtonpost.com/immigration/2026/12/12/ice-detainees-staging-hunger-strikes-protests-decry-conditions-advocates-say/": {
       "source": "WashPost National",
@@ -47120,7 +47120,7 @@
       "author": "Arelis R. Hernández",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:34.178392+00:00"
+      "retrieved_at": "2026-12-13T12:48:02.816840+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/texass-new-democratic-attorney-general-says-he-wants-depoliticize-agency/": {
       "source": "WashPost National",
@@ -47130,7 +47130,7 @@
       "author": "Molly Hennessy-Fiske",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:36.178252+00:00"
+      "retrieved_at": "2026-12-13T12:48:04.825920+00:00"
     },
     "https://www.washingtonpost.com/obituaries/2026/12/12/prodding-inspiring-mary-lynne-mcgovern-believed-student-success/": {
       "source": "WashPost National",
@@ -47140,7 +47140,7 @@
       "author": "Laura Meckler",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:38.237704+00:00"
+      "retrieved_at": "2026-12-13T12:48:06.799245+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/california-town-pounded-by-rising-pacific-ponders-when-retreat/": {
       "source": "WashPost National",
@@ -47150,7 +47150,7 @@
       "author": "Hannah Knowles",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:40.316804+00:00"
+      "retrieved_at": "2026-12-13T12:48:08.836122+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/when-supreme-court-stopped-florida-recount-making-george-w-bush-president/": {
       "source": "WashPost National",
@@ -47160,7 +47160,7 @@
       "author": "Violet Jira",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:42.402641+00:00"
+      "retrieved_at": "2026-12-13T12:48:10.840645+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/13-year-old-accused-stomping-man-death-sparks-calls-harsher-penalties-children/": {
       "source": "WashPost National",
@@ -47170,7 +47170,7 @@
       "author": "Amy B Wang",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:44.473987+00:00"
+      "retrieved_at": "2026-12-13T12:48:12.831987+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/11/milwaukee-police-respond-incident-near-islamic-center/": {
       "source": "WashPost National",
@@ -47180,7 +47180,7 @@
       "author": "Dan Simmons, Maegan Vazquez, Jarrett Ley, Michelle Boorstein, Tim Craig",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:46.490024+00:00"
+      "retrieved_at": "2026-12-13T12:48:14.887579+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/11/mapmaker-went-missing-century-ago-officials-say-they-found-him/": {
       "source": "WashPost National",
@@ -47190,7 +47190,7 @@
       "author": "Hannah Knowles",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:50.610119+00:00"
+      "retrieved_at": "2026-12-13T12:48:18.950679+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/11/us-decertify-10-organ-donation-groups-largest-ever-crackdown/": {
       "source": "WashPost National",
@@ -47200,7 +47200,7 @@
       "author": "Daniel Wu",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:52.764197+00:00"
+      "retrieved_at": "2026-12-13T12:48:20.945252+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/11/cdc-raises-measles-death-toll-17-resolving-contentious-debate-over-data/": {
       "source": "WashPost National",
@@ -47210,7 +47210,7 @@
       "author": "Rachel Roubein, Lena H. Sun",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:56.854354+00:00"
+      "retrieved_at": "2026-12-13T12:48:25.086589+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/10/mamdani-celebrate-new-trash-containers-with-free-tattoos/": {
       "source": "WashPost National",
@@ -47220,7 +47220,7 @@
       "author": "Ethan Beck",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:58.935171+00:00"
+      "retrieved_at": "2026-12-13T12:48:27.164687+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/11/study-patients-successfully-stop-treating-stage-4-breast-cancer/": {
       "source": "WashPost National",
@@ -47230,7 +47230,7 @@
       "author": "Elie Dolgin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:32:00.934850+00:00"
+      "retrieved_at": "2026-12-13T12:48:29.157770+00:00"
     },
     "https://www.washingtonpost.com/religion/2026/12/11/another-shaker-has-died-leaving-just-two-world/": {
       "source": "WashPost National",
@@ -49530,7 +49530,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:32:16.207061+00:00"
+      "retrieved_at": "2026-12-13T12:48:46.071372+00:00"
     },
     "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/": {
       "source": "Space News",
@@ -49540,7 +49540,7 @@
       "author": "Sandra Erwin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:32:20.336471+00:00"
+      "retrieved_at": "2026-12-13T12:48:50.304753+00:00"
     },
     "https://spacenews.com/a-new-test-for-space-force-acquisition/": {
       "source": "Space News",
@@ -49550,7 +49550,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:32:24.344494+00:00"
+      "retrieved_at": "2026-12-13T12:48:54.330907+00:00"
     },
     "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14": {
       "source": "Space.com",
@@ -51530,7 +51530,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:33:28.449765+00:00"
+      "retrieved_at": "2026-12-13T12:50:25.063951+00:00"
     },
     "https://thehill.com/homenews/campaign/6277077-moskowitz-considers-florida-senate-run/": {
       "source": "The Hill",
@@ -51540,7 +51540,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:33:33.212295+00:00"
+      "retrieved_at": "2026-12-13T12:50:30.351478+00:00"
     },
     "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/": {
       "source": "The Hill",
@@ -51550,7 +51550,7 @@
       "author": "Caroline Vakil",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:33:38.044293+00:00"
+      "retrieved_at": "2026-12-13T12:50:35.522573+00:00"
     },
     "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/": {
       "source": "The Hill",
@@ -51560,7 +51560,7 @@
       "author": "Julia Mueller",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:33:42.623786+00:00"
+      "retrieved_at": "2026-12-13T12:50:40.604357+00:00"
     },
     "https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/": {
       "source": "The Hill",
@@ -51570,7 +51570,7 @@
       "author": "Julia Mueller",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:33:47.289913+00:00"
+      "retrieved_at": "2026-12-13T12:50:45.637070+00:00"
     },
     "https://thehill.com/homenews/administration/6277037-vance-criticizes-school-tablets/": {
       "source": "The Hill",
@@ -51580,7 +51580,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:33:52.530551+00:00"
+      "retrieved_at": "2026-12-13T12:50:50.562922+00:00"
     },
     "https://thehill.com/homenews/administration/6277003-vance-declares-end-globalism/": {
       "source": "The Hill",
@@ -51590,7 +51590,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:33:57.634586+00:00"
+      "retrieved_at": "2026-12-13T12:50:55.737149+00:00"
     },
     "https://thehill.com/video-clips/sunday-shows/6276940-sunday-shows-congress-agenda-trump-g20/": {
       "source": "The Hill",
@@ -51600,7 +51600,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:34:02.975229+00:00"
+      "retrieved_at": "2026-12-13T12:51:00.670745+00:00"
     },
     "https://thehill.com/homenews/administration/6276512-live-trump-army-navy-government-shutdown/": {
       "source": "The Hill",
@@ -51610,7 +51610,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:34:07.889178+00:00"
+      "retrieved_at": "2026-12-13T12:51:05.724499+00:00"
     },
     "https://thehill.com/policy/technology/6276943-bill-gates-weekly-cyberattacks-nightmare-scenario/": {
       "source": "The Hill",
@@ -51620,7 +51620,7 @@
       "author": "Suryatapa Chakraborty",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:34:12.996707+00:00"
+      "retrieved_at": "2026-12-13T12:51:10.518676+00:00"
     },
     "https://thehill.com/homenews/education/6272500-public-school-closures-local-economy/": {
       "source": "The Hill",
@@ -51630,7 +51630,7 @@
       "author": "Lexi Lonas Cochran",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:34:17.663613+00:00"
+      "retrieved_at": "2026-12-13T12:51:15.511286+00:00"
     },
     "https://thehill.com/homenews/house/6265873-live-results-louisiana-house-runoff-firment-moore/": {
       "source": "The Hill",
@@ -51640,7 +51640,7 @@
       "author": "The Hill Staff",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:34:22.555822+00:00"
+      "retrieved_at": "2026-12-13T12:51:20.421880+00:00"
     },
     "https://thehill.com/homenews/house/6265872-live-results-louisana-house-runoff-miguez-banks/": {
       "source": "The Hill",
@@ -52210,7 +52210,7 @@
       "author": "TNN",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:35:17.897151+00:00"
+      "retrieved_at": "2026-12-13T12:52:17.262767+00:00"
     },
     "https://timesofindia.indiatimes.com/sports/more-sports/wrestling/delhi-high-court-allows-vinesh-phogat-to-participate-in-haryana-state-trials-weigh-in/articleshow/136696495.cms": {
       "source": "Times of India",
@@ -52250,7 +52250,7 @@
       "author": "SUDEEPT MISHRA",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:35:27.403868+00:00"
+      "retrieved_at": "2026-12-13T12:52:27.238604+00:00"
     },
     "https://timesofindia.indiatimes.com/world/rest-of-world/a-south-african-couple-lost-access-across-their-neighbours-land-in-2025-because-a-right-of-way-dating-to-1998-was-missing-from-his-deed-a-court-has-ordered-the-error-corrected-and-their-access-restored/articleshow/136686141.cms": {
       "source": "Times of India",
@@ -52270,7 +52270,7 @@
       "author": "PRACHI KUMAWAT",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:35:32.051527+00:00"
+      "retrieved_at": "2026-12-13T12:52:32.141813+00:00"
     },
     "https://timesofindia.indiatimes.com/india/sanatan-dharma-or-partition-op-rajbhar-demands-akhilesh-yadavs-stance-on-jinnah-remark/articleshow/136695651.cms": {
       "source": "Times of India",
@@ -52450,7 +52450,7 @@
       "author": "NIKHIL SHARMA",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:34:58.968674+00:00"
+      "retrieved_at": "2026-12-13T12:51:57.993825+00:00"
     },
     "https://timesofindia.indiatimes.com/world/middle-east/death-to-arabs-slogans-at-israel-protest-against-eisenkot-govt-netanyahu-warns-were-just-getting-started/articleshow/136693972.cms": {
       "source": "Times of India",
@@ -53940,7 +53940,7 @@
       "author": "Michael Birnbaum",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:27.709820+00:00"
+      "retrieved_at": "2026-12-13T12:45:59.314414+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/13/white-house-has-seen-significant-turnover-staff-since-midterms/": {
       "source": "WashPost Politics",
@@ -53950,7 +53950,7 @@
       "author": "Isaac Arnsdorf, Natalie Allison",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:29.794617+00:00"
+      "retrieved_at": "2026-12-13T12:46:01.359450+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/13/heres-how-find-best-deals-used-car-right-now/": {
       "source": "WashPost Business",
@@ -53960,7 +53960,7 @@
       "author": "John Csiszar",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:36.208572+00:00"
+      "retrieved_at": "2026-12-13T12:47:06.257652+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/13/6-retirement-expenses-you-may-be-underestimating/": {
       "source": "WashPost Business",
@@ -53970,7 +53970,7 @@
       "author": "Maurie Backman, Christy Bieber",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:30:38.346167+00:00"
+      "retrieved_at": "2026-12-13T12:47:08.337051+00:00"
     },
     "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/": {
       "source": "Wired",
@@ -54190,7 +54190,7 @@
       "author": "RAJEEV SINGH",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:35:03.560795+00:00"
+      "retrieved_at": "2026-12-13T12:52:02.866883+00:00"
     },
     "https://timesofindia.indiatimes.com/technology/tech-news/majority-of-billionaires-who-have-signed-giving-pledge-a-written-promise-to-give-most-of-their-wealth-to-charity-during-their-lifetimes-or-after-they-die-say-they-are-inspired-or-influenced-by-/articleshow/136694638.cms": {
       "source": "Times of India",
@@ -54230,7 +54230,7 @@
       "author": "MADHU RASALA",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:35:08.353678+00:00"
+      "retrieved_at": "2026-12-13T12:52:07.712860+00:00"
     },
     "https://timesofindia.indiatimes.com/defence/news/pak-drones-were-phuljhari-rajnath-yogi-launch-indias-first-military-drone-tech-hub/articleshow/136697971.cms": {
       "source": "Times of India",
@@ -54250,7 +54250,7 @@
       "author": "SWATI DESHPANDE",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:35:13.061892+00:00"
+      "retrieved_at": "2026-12-13T12:52:12.467881+00:00"
     },
     "https://timesofindia.indiatimes.com/world/us/a-texas-woman-was-awarded-the-family-home-in-her-divorce-but-ordered-to-pay-her-former-husband-99799-50-appeals-judges-upheld-the-payment-and-his-right-to-keep-a-coinbase-account-funded-by-his-inheritance/articleshow/136686584.cms": {
       "source": "Times of India",
@@ -54330,7 +54330,7 @@
       "author": "BAGISH JHA",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:35:22.725951+00:00"
+      "retrieved_at": "2026-12-13T12:52:22.175767+00:00"
     },
     "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/": {
       "source": "Japan Times",
@@ -54436,11 +54436,11 @@
       "source": "NYT World",
       "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
       "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
-      "date": "Sun, 13 Dec 2026 10:00:15 +0000",
+      "date": "Sun, 13 Dec 2026 12:24:10 +0000",
       "author": "Jeffrey Gettleman, Lynsey Chutel and Amelia Nierenberg",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:24:55.726376+00:00"
+      "retrieved_at": "2026-12-13T12:42:00.054080+00:00"
     },
     "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html": {
       "source": "NYT World",
@@ -54470,7 +54470,7 @@
       "author": "Madaleine Rubin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:25:05.807228+00:00"
+      "retrieved_at": "2026-12-13T12:42:10.406545+00:00"
     },
     "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html": {
       "source": "NYT US",
@@ -54510,7 +54510,7 @@
       "author": "Nicholas Confessore, Christina Shaman, June Kim, Edward Vega, Adrianne Jeffries and Sutton Raphael",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:25:09.978290+00:00"
+      "retrieved_at": "2026-12-13T12:42:14.504353+00:00"
     },
     "https://www.nytimes.com/2026/12/13/science/artemis-ii-moon-science-results.html": {
       "source": "NYT Science",
@@ -54530,7 +54530,7 @@
       "author": "Lora Kelley",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:25:36.827651+00:00"
+      "retrieved_at": "2026-12-13T12:42:41.575832+00:00"
     },
     "https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html": {
       "source": "NYT Business",
@@ -54780,7 +54780,7 @@
       "author": "Perry Stein",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:23.505038+00:00"
+      "retrieved_at": "2026-12-13T12:45:55.076922+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/13/nancy-pelosi-exits-congress-titan-with-message-her-party/": {
       "source": "WashPost Politics",
@@ -54790,7 +54790,7 @@
       "author": "Karen Tumulty",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:29:25.658215+00:00"
+      "retrieved_at": "2026-12-13T12:45:57.266554+00:00"
     },
     "https://www.washingtonpost.com/obituaries/2026/12/13/father-who-taught-his-son-sail-without-him-other-lives-weve-lost/": {
       "source": "WashPost National",
@@ -54800,7 +54800,7 @@
       "author": "The Washington Post readers",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:13.520291+00:00"
+      "retrieved_at": "2026-12-13T12:47:42.366391+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/13/mother-braces-ai-doomsday-can-she-prepare-her-kids/": {
       "source": "WashPost National",
@@ -54810,7 +54810,7 @@
       "author": "Danielle Paquette",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:31:15.696139+00:00"
+      "retrieved_at": "2026-12-13T12:47:44.542094+00:00"
     },
     "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby": {
       "source": "Space.com",
@@ -54950,7 +54950,7 @@
       "author": "Amie Parnes",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:33:14.638551+00:00"
+      "retrieved_at": "2026-12-13T12:50:10.307374+00:00"
     },
     "https://thehill.com/homenews/house/6276283-progressives-face-setbacks-ocasio-cortez-van-hollen/": {
       "source": "The Hill",
@@ -54960,7 +54960,7 @@
       "author": "Sarah Fortinsky",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:33:18.960567+00:00"
+      "retrieved_at": "2026-12-13T12:50:14.817896+00:00"
     },
     "https://thehill.com/homenews/senate/6276185-democrats-eye-new-victories/": {
       "source": "The Hill",
@@ -54970,7 +54970,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:33:23.605056+00:00"
+      "retrieved_at": "2026-12-13T12:50:19.764823+00:00"
     },
     "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory": {
       "source": "France 24",
@@ -55000,7 +55000,7 @@
       "author": "ANJALI SINGH",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T12:34:54.171873+00:00"
+      "retrieved_at": "2026-12-13T12:51:53.130665+00:00"
     },
     "https://timesofindia.indiatimes.com/technology/tech-news/michael-dell-elon-musk-and-other-tech-executives-reply-on-anthropic-cofounder-tom-browns-donation-announcement-to-nearly-20-million-children/articleshow/136696746.cms": {
       "source": "Times of India",
@@ -55551,6 +55551,146 @@
       "text": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
       "summary": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. This website uses the security service for security purposes.",
       "retrieved_at": "2026-12-13T12:35:48.737240+00:00"
+    },
+    "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html": {
+      "source": "NYT World",
+      "link": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+      "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+      "date": "Sun, 13 Dec 2026 12:36:45 +0000",
+      "author": "Motoko Rich",
+      "text": "Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.\n\nPope Leo XIV announced on Sunday that he would appoint the first seven cardinals of his papacy in February, including Ronald A. Hicks, who was installed as archbishop of New York in February.\n\nThe appointments are significant because cardinals, the highest-ranking level of clergy under the pope, are the men who help set policy for the Catholic Church and who vote for a new pontiff. Leo’s appointments will be made when the existing cardinals gather in Rome for a meeting with the pontiff, four months after he was diagnosed with lung cancer and underwent surgery to remove a lower lobe of his right lung.\n\nLeo announced the appointments after his regular Sunday blessing and prayer to the faithful in St. Peter’s Square. Others who will receive a cardinal’s cap include Filippo Ianonne, an Italian who succeeded Leo as head of the Vatican department that helps the pope select bishops; Laurent Ulrich, the archbishop of Paris; and Richard Moth, the archbishop of Westminster in the United Kingdom.\n\nSubscribe to The Times to read as many articles as you like.\n\nMotoko Rich is the Times bureau chief in Rome, where she covers Italy, the Vatican and Greece.",
+      "summary": null,
+      "retrieved_at": "2026-12-13T12:42:04.231229+00:00"
+    },
+    "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss": {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+      "title": "Serbia mourns as factory explosions death toll rises to 13",
+      "date": "Sun, 13 Dec 2026 12:25:50 +0000",
+      "author": "",
+      "text": "Rescue teams have recovered two more bodies after a series of blasts at an explosives factory near Serbia’s capital, Belgrade, authorities say, raising the death toll to 13 as the country began three days of mourning.\n\nActing Prime Minister Duro Macut announced three days of national mourning after Saturday’s incident, which injured at least 1,772 people and forced thousands to evacuate.\n\nThe site of the explosions, a facility run by state-owned defence and chemical-manufacturing company Prva Iskra-Namenska Proizvodnja in the suburb of Baric, was a smouldering wreck on Sunday.\n\nSatellite images showed blackened ruins where the complex stood.\n\n“It was a disaster. Everything is destroyed,” said Nenad Jevdjenovic, whose house was 500 metres (550 yards) in a straight line from the complex. “Baric does not exist any more.”\n\nNearby, rescue teams found the two additional bodies on Sunday in houses near the complex as the search continued, Dragan Mikovic of the emergency situations authority said in a video statement.\n\nWith the cause of the blasts still unknown, acting President Aleksandar Cupic urged people to avoid speculation and convened a meeting of the National Security Council on ⁠Sunday with senior government, army, security and intelligence figures.\n\nCupic said in a statement that Serbians “deserve the truth and timely information about the response of the state authorities”.\n\nCaretaker Defence Minister Bratislav Gasic said the “possibility of sabotage” has not been ruled out as organised crime prosecutors conduct an investigation.\n\nRecent disruptions and acts of alleged sabotage in Europe have been blamed on Russia’s hybrid operations. Prosecutors in the northern Serbian town of Subotica on Monday filed charges against seven suspects accused of trying to smuggle explosives and drones from Russia into the European Union.",
+      "summary": null,
+      "retrieved_at": "2026-12-13T12:43:04.966576+00:00"
+    },
+    "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss": {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss",
+      "title": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
+      "date": "Sun, 13 Dec 2026 12:25:07 +0000",
+      "author": "",
+      "text": "Baric, Serbia – Vitomir recalled the “thunderous noise” early Saturday morning that woke him up and left the windows and doors of his house in the town of Obrenovac rattling.\n\n“At first, I didn’t realise it was an explosion. I thought it was an earthquake. The windows, the doors – everything was rattling and shaking,” he said, his blue jacket zipped up, a cap pulled over his grey hair — reminders of a cold winter that has just turned even bleaker. “I ran into the yard, and my son came out of the other house and said, ‘It’s Prva Iskra, no doubt about it.’”\n\nThe son was right. At around 3.30am local time (2.30am GMT) on Saturday, a series of blasts rocked the Prva Iskra explosives manufacturing complex in Baric, southwest of Serbia’s capital Belgrade. So loud were the explosions that they damaged homes, storefronts of shops, pharmacies, bakeries and cafes kilometres from the site of the explosions — such as\n\nVitomir’s house in Obrenovac, a town about five kilometres from Baric.\n\nHours later, cars with shattered windscreens were still driving along the old Obrenovac road that passes through the town. From the hills overlooking Baric, dislodged roof tiles and broken windows can be seen on house after house, battle cars from a war those homes — and their residents — had no part in.\n\nAs dusk fell on Saturday, the Prva Iskra factory was still burning.\n\nImages from the centre of Baric resemble scenes from a war zone. Police have blocked access roads, turning away motorists and pedestrians trying to get through, citing safety concerns. Ambulances with flashing lights sped out of the town towards Obrenovac and Belgrade every few minutes.\n\nBy the end of Saturday, the death toll had risen to 11, including a 41-year-old firefighter and a female member of Serbia’s police force; more than 1700 people had been injured.\n\nWhether and when hundreds of Baric residents will be able to return to their homes remains uncertain.\n\n“It was horrific. Explosions blew all of the windows of the house,” said Baric resident Zorana Paunovic.\n\nShe and her family moved just five months ago from Belgrade to Baric.\n\n“My husband is disabled. He was in the hallway when it happened. The force of the blast blew the doors off, pinning him against the wall and knocking him to the ground. My daughter was upstairs. We’re all in shock,” she recalled.\n\n“It’s sheer luck we’re all still alive.”\n\nPaunovic’s house is roughly one kilometre from the explosives factory as the crow flies.\n\n“There is no electricity, so we use our mobile phones to illuminate corridors and rooms,” she said, pointing to broken glass that litters her house, before referring to the late 1990s war that continues to shape modern Serbia. “We were just trying to stay alive. It was worse than during the bombing.”\n\nAcross Obrenovac, outside the Sports and Cultural Centre, trucks, vans and cars crowded a car park barely large enough to accommodate a growing number of pallets of bottled water, food, medicines, nappies and other supplies.\n\nDonations are arriving from every corner of Serbia. The centre serves as a collection point, where supplies will be sorted before being distributed to families from Baric.\n\nViktorija Pustiljnikova, originally from Moscow and now living in Belgrade, arrived carrying several bags.\n\n“I came to help in whatever way I could. What happened is terrible. What can we do now? All we can do is bring something. It’s a kind of human solidarity. That’s what we love about Serbia,” she said.\n\nInside the sports centre, the piles of food, clothing, mattresses and bedding continue to grow.\n\nBut as much as she welcomes the assistance, Ivana Zubovic, coordinator of the Serbian Red Cross’s disaster preparedness and response programme cautioned about the long road ahead that Baric, its people, and Serbia face.\n\n“My appeal to everyone is to remember that this is only the first day. We face a long period of reconstruction, recovery and assistance for families who have suffered truly devastating consequences,” she said. “There is no need to exhaust all our resources on the first day. This will be a major undertaking for us. We will probably need about 24 hours to organise and manage the volume of aid currently here before distributing it to those who need it.”\n\nShe urged members of the public to also consider financial donations to a dedicated bank account opened by the Red Cross for Baric residents, rather than bringing more supplies.\n\n“Financial assistance allows us to respond to the individual needs of families in the most effective way,” Zubovic said.",
+      "summary": null,
+      "retrieved_at": "2026-12-13T12:43:10.681746+00:00"
+    },
+    "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss": {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss",
+      "title": "Nigerian presidential candidate survives assassination attempt, party says",
+      "date": "Sun, 13 Dec 2026 12:12:04 +0000",
+      "author": "Al Jazeera Staff",
+      "text": "Nigerian presidential candidate Atiku Abubakar has survived an assassination attempt on his way to a campaign stop, his African Democratic Congress (ADC) party has said.\n\nThe ADC Presidential Campaign Council on Sunday condemned a “calculated attempt to assassinate its presidential candidate” in Port Harcourt in Rivers State the previous day.\n\nIt said heavy-duty trucks had blocked Abubakar’s route on the Obiri-Ikwerre Airport Road. “Armed men carrying AK-47 rifles and other weapons then fired multiple shots at the vehicle conveying him and members of his entourage,” it added.\n\nThe ADC said a group fired tear gas canisters at supporters near the convoy, and alleged that this took place in the presence of security personnel. It added that two of its supporters were also killed while travelling to the rally venue.\n\n“Those who planned it must be found, and those whose duty was to protect him must account for their actions,” Abubakar’s communications director, Phrank Saibu, said. He shared videos that appeared to show tear gas being fired, and a photograph of a spent ammunition cartridge.\n\nAl Jazeera could not independently verify the images.\n\nRivers State Police Command said it had not received a report of an attack on Abubakar, adding it had “found nothing to support the allegation”. It said the road blockages were due to protests and sanitation activities.\n\nAbubakar, who was Nigeria’s vice president from 1999 to 2007, went ahead with the rally, alongside his running mate, Chibuike Rotimi Amaechi. He is set to challenge President Bola Tinubu in the presidential election on January 16, his seventh presidential run.\n\nTinubu’s All Progressives Congress (APC) condemned the attack, local media reported, and called on security agencies to investigate and apprehend those responsible.\n\nRivers State is home to more than three million registered voters, second to Lagos in terms of electoral significance.\n\nAfter the rally, Abubakar condemned the road blockages and said he would end the abuse of security agencies for “partisan ends”.\n\n“No Nigerian should need anyone’s permission to attend a peaceful rally, and Bola Tinubu’s government owes the people of Rivers State an explanation,” he said in a post on X.",
+      "summary": null,
+      "retrieved_at": "2026-12-13T12:43:16.303629+00:00"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-13/fermat-gains-10-as-bets-on-catastrophe-bonds-defy-market-turmoil": {
+      "source": "Bloomberg Markets",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-13/fermat-gains-10-as-bets-on-catastrophe-bonds-defy-market-turmoil",
+      "title": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
+      "date": "Sun, 13 Dec 2026 12:15:00 GMT",
+      "author": "Gautam Naik",
+      "text": "To continue, please click the box below to let us know you're not a robot.\n\nPlease make sure your browser supports JavaScript and cookies and that you are not blocking them from loading. For more information you can review our Terms of Service and Cookie Policy.\n\nFor inquiries related to this message please contact our support team and provide the reference ID below.\n\nGet the most important global markets news at your fingertips with a Bloomberg.com subscription.",
+      "summary": null,
+      "retrieved_at": "2026-12-13T12:49:43.551998+00:00"
+    },
+    "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1": {
+      "source": "Financial Times",
+      "link": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1",
+      "title": "Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’",
+      "date": "Sun, 13 Dec 2026 12:00:08 GMT",
+      "author": "",
+      "text": "Reviewing the security of your connection\n\nFor help please visit help.ft.com. We apologise for any inconvenience.\n\nThe following information can help our support team to resolve this issue.",
+      "summary": null,
+      "retrieved_at": "2026-12-13T12:49:49.546550+00:00"
+    },
+    "https://fortune.com/2026/12/13/liv-schreiber-hot-social-friendship-business-loneliness/": {
+      "source": "Fortune",
+      "link": "https://fortune.com/2026/12/13/liv-schreiber-hot-social-friendship-business-loneliness/",
+      "title": "Friendship is now a seven-figure business. The loneliest generation can’t afford the $60 ticket",
+      "date": "Sun, 13 Dec 2026 12:30:00 +0000",
+      "author": "Tatiana Sataua",
+      "text": "A $60 ticket can get strangers in the same room, but research suggests it takes upward of 200 hours together to become close friends.\n\nThe generation that most needs a $60 night out with strangers is the one that can least afford it. Gen Z is the loneliest generation in America on the weekends: 51% of Gen Z adults told The Harris Poll they feel lonely on a typical weekend, versus 38% of millennials and 14% of baby boomers, as Fortune reported in July. It’s also the generation counting its change. In the same survey, 68% said going out isn’t worth the damage to their wallet, and 42% of Gen Z renters said they can’t afford “fun.”\n\nThat leaves a booming friendship business selling mostly to people in their late 20s to late 40s. Liv Schreiber, the 30-year-old founder of New York social-events company Hot & Social, said her events cost an average of $60 and sell out within days. Her company brings in seven figures in annual revenue, and its email waitlist grew by 100,000 subscribers in the past year alone. Her customers typically run 28 to 49, she told Fortune.\n\nThe people most vulnerable to loneliness, however, aren’t necessarily the ones buying tickets to these events. Among those at greater risk, Hall said, are people with lower incomes, single parents, and workers juggling multiple jobs or unpredictable schedules.\n\n“Those are not the kind of people who have 60 bucks to go to a Mets game to meet friends,” Hall said.\n\nFeeling lonely in a city of more than 8 million people might seem counterintuitive, but it’s what prompted Schreiber to start her business in 2021.\n\n“People have friends, but they want new friends, and they don’t know how to make them,” Schreiber said.\n\nThere was a time when meeting new people was simply a byproduct of going to school, going to work, or going out on the weekend. For Americans who find those opportunities harder to come by, a growing number of entrepreneurs are offering to take care of the logistics—for a price.\n\nBetween 2023 and 2024, the number of food-related events, including supper clubs and cooking workshops, grew by 35% on ticketing platform Eventbrite in the U.S., while board game events increased eightfold. In its 2026 Social Study report, the company found that 89% of young adults surveyed wanted events that connected them with their local community.\n\nSchreiber isn’t the only entrepreneur making a living bringing strangers together. As Fortune previously reported, social events startup 222 expects to nearly quadruple its revenue this year, reaching the high seven figures, while Timeleft, which pairs strangers for dinner, has expanded to more than 200 cities.\n\nSchreiber hadn’t expected to need much help making friends herself. “I literally am an extrovert. I could talk to a tree,” Schreiber said.\n\nYet after graduating from college and moving to New York, even she struggled to make friends. The New York her parents had described from their younger days—a city where they met people from all over the world—wasn’t quite the one she encountered.\n\n“Where is that New York? I don’t know her,” she recalled thinking.\n\nSchreiber’s first party doubled as a matchmaking experiment for her twin brother. She invited her then-20,000 to 30,000 social media followers to a gathering for about 100 people, calling it Hot & Single. But as she recounted in a 2024 interview, she realized there was an appetite for platonic friendships, too, and renamed the business Hot & Social.\n\n“I didn’t set out to start a business. I just wanted to make new friends,” she told Fortune.\n\nHer parties operate on a simple premise: arrive solo and leave as friends. Schreiber makes introductions herself, encourages guests to put their phones away, and spares them the awkward icebreakers typically reserved for the first day of school.\n\nSchreiber credits much of her growth to word of mouth and social media, where prospective customers can see what it’s like to attend an event alone. She now hosts events roughly every month or two and has taken the business of making friends back to one of the places children learn to do it: summer camp. Through her other venture, Camp Social, she hosts sleepaway camps exclusively for women.\n\nMany of her customers are well past the days of meeting friends in college or at their first jobs, and working from home has taken away another opportunity to meet people.\n\nTicket sales remain the core of her business, but increasingly, brands want in on the party, too.\n\n“Even two years ago, I was shouting down a hole, begging people and brands to understand that IRL experience is the way,” Schreiber said.\n\nOn Aug. 27, the New York Mets partnered with Hot & Social to host a Singles Night Out at Citi Field. The team knows a thing or two about singles, and fans clearly bought in: the event sold out, with more than 1,300 tickets purchased.\n\nCoors was involved in the Mets event, while Brutus Bone Broth partnered with Hot & Social for a singles night that brought together 100 dogs and 100 humans.\n\nNot everyone was sold on the premise of Singles Night Out. Some Mets fans on Reddit questioned why they should pay extra to meet someone when striking up a conversation in the beer line is free. But for some attendees, the appeal was in meeting people the old-fashioned way. Sam Bhap, a 34-year-old data analyst from Williamsburg, told Newsday the experience reminded him of how previous generations met.\n\n“I think this is how our parents did this. You just have to go up to the human being, right?” he said.\n\nMaking friends works much the same way it did a few decades ago, according to Jeffrey Hall, a professor of communication studies at the University of Kansas who researches friendship. What’s changed is the way Americans live.\n\nThe median age at first marriage in the U.S. is now 30.5 for men and 28.6 for women, up from 23.8 and 21.3, respectively, in 1976, according to Census Bureau data released last month. Americans are spending more of their adult lives without partners or children of their own, Hall said.\n\nHall likens the appeal of organized friendship events to that of online dating in its early days. Dating sites spared people the awkward business of figuring out whether someone was single and interested in dating. A dinner with strangers takes some of the same guesswork out of making friends.\n\n“I’m not convinced that people are able to wave their hand and organize 10 people who are open to making friends on their own,” Hall told Fortune.\n\nGen Z, in particular, may be more comfortable paying someone else to do the legwork. Hall pointed to the generation’s willingness to hire coaches for everything from improving their online dating profiles to navigating friendships.\n\nA $60 ticket might buy an introduction, but friendship takes considerably more time. In research published in 2018, Hall estimated it takes roughly 40 to 60 hours together to develop a casual friendship, 80 to 100 hours to become friends, and upwards of 200 hours to become close friends.\n\nSchreiber has seen attendees go on to become roommates and even start a band. To her, being a good host means knowing when to step aside and let people develop relationships of their own.\n\n“I want to become the afterthought, and I have become the afterthought. So that to me is success,” she said.\n\nNot everyone is sold on the business of building community. In a recent article in The Cut, one New Yorker recounted spending $160 on a networking dinner and $65 on a disappointing mixer before gravitating toward free writing circles at the library.\n\nSchreiber understands the skepticism but sees a distinction between profiting from loneliness and building a business that helps alleviate it.\n\n“It’s about genuinely wanting to provide a solution and to make people’s lives better,” she said.\n\nStill, an evening spent with strangers doesn’t have to yield a lifelong friendship to be worth the price of admission. Hall’s research suggests that enjoyable social interactions are among the better predictors of reduced loneliness and improved well-being on a given day.\n\n“Even if it’s just for a day,” Hall said, “It’s still a really good way to use your day.”",
+      "summary": null,
+      "retrieved_at": "2026-12-13T12:49:55.416903+00:00"
+    },
+    "https://fortune.com/2026/12/13/kfc-president-catherine-tan-gillespie-work-life-balance-camping-corporate-athlete-recovery-leads-to-success/": {
+      "source": "Fortune",
+      "link": "https://fortune.com/2026/12/13/kfc-president-catherine-tan-gillespie-work-life-balance-camping-corporate-athlete-recovery-leads-to-success/",
+      "title": "Like Jamie Dimon and Mary Barra, KFC’s president believes in work-life balance. She escapes by camping: ‘I drive this big truck and I pull a trailer’",
+      "date": "Sun, 13 Dec 2026 12:00:00 +0000",
+      "author": "Preston Fore",
+      "text": "With more than 3,400 locations to oversee, KFC’s U.S. President Catherine Tan-Gillespie has no shortage of demands on her time. But keeping up with the pace of the job also means knowing when to step away from it.\n\nFor Tan-Gillespie, that sometimes means hitting the road and heading for a campsite, with her Airstream travel trailer in tow.\n\n“That’s why I drive this big truck and I pull a trailer, and that’s just beautiful,” she told Fortune in an interview earlier this year. “That is my absolute escape away from the world of corporate life.”\n\nShe views performing at the top of your game in the office a lot like being an athlete: Both require putting in the work and making time for recovery.\n\nTan-Gillespie also finds smaller ways to recharge in her everyday routine. On her commute, for example, she isn’t always dialing into conference calls—sometimes she’s zoning out while listening to Tame Impala at full volume. She also makes a point of enjoying some quiet on morning walks with her dog around her Dallas neighborhood.\n\n“I just love getting out there in the morning, not listening to podcasts, not on the phone to anybody, just letting my mind roam free,” she said.\n\nThat time can also help her work through challenges that might otherwise follow her into the office.\n\n“It is powerful,” Tan-Gillespie added. “Your subconscious starts to solve the problems. So quite often, I’ll think of a problem before, then I’ll just go, let my mind wander, and 30 minutes back—it’s like being in the shower.”\n\nFor Tan-Gillespie, making room for recovery isn’t just about protecting her own downtime. She believes it’s just as important for the people she leads—and ultimately for the performance of the business.\n\n“We can’t be our best selves at work if we’re depleted and we don’t make that time for recovery,” Tan-Gillespie added. “So I’m very disciplined with my team and with myself about boundaries to have those sanctuaries of sanity and those renewal rituals that are so important to keeping up the performance that we expect for 10 to 12 hours a day.”\n\nIt’s an approach in part inspired by research detailed in a 2001 Harvard Business Review article, “The Making of a Corporate Athlete,” which concluded that companies cannot afford to overlook employees’ physical, emotional, and spiritual well-being.\n\n“On the playing field or in the boardroom, high performance depends as much on how people renew and recover energy as on how they expend it, on how they manage their lives as much as on how they manage their work,” researchers wrote.\n\n“When people feel strong and resilient—physically, mentally, emotionally, and spiritually—they perform better, with more passion, for longer. They win, their families win, and the corporations that employ them win.”\n\nThat discipline could prove particularly important as Tan-Gillespie navigates a challenging stretch for KFC’s domestic business. Her division, which makes up 12% of total KFC sales, reported a 6% quarter-to-quarter decline in sales in the company’s most recent earnings report.\n\nTan-Gillespie isn’t alone in believing that stepping away from work is important to performing well. Other business leaders have made a point of encouraging employees to protect their time outside the office, even as their own schedules fill up.\n\nMary Barra, CEO of General Motors, has said she tries to set an example by making clear that work shouldn’t always come before everything else.\n\n“In the role I have now—even for the last few jobs—I’ll say, ‘You know what, guys? This meeting needs to end on time because I’m going to my daughter’s soccer game. So we’re going to be done at 5:30 because I’ve got to go then,'” she told Business Insider in 2015.\n\n“It’s not saying you don’t have to get your job done, but it’s saying that I’m going to respect that you have priorities in your life. And I want you to have a fulfilling life, and so I’m going to give you that flexibility.”\n\nJPMorgan Chase CEO Jamie Dimon has similarly encouraged aspiring business leaders to not let careers come at the expense of their personal lives.\n\n“You need to have work-life balance,” Dimon said to students at the Georgetown University Psaros Center for Financial Markets and Policy in 2024. “What we tell our people at JPMorgan is you have to take care of your mind, your body, your spirit, your soul, your friends, your health. You really have to.”\n\nStill, completely separating from the work, even if temporarily, is not something every executive sees as the answer. Lands’ End CEO Charlie Cole told Fortune earlier this year that being disconnected from work while on vacation can actually leave him more stressed.\n\n“I’m not an unplugger,” he admitted. “Even when I’m on vacation, I actually get more stressed out if I’m unplugged.”\n\nInstead, Cole prefers to draw a clear line between work and personal time, setting expectations with his team about when he’s available and when he’s not.\n\n“When I’m working, I want to be working,” he explained. “When I’m lifing, I want to be lifing. And so for me, it’s more of a stratification.”",
+      "summary": null,
+      "retrieved_at": "2026-12-13T12:50:00.578122+00:00"
+    },
+    "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre": {
+      "source": "France 24",
+      "link": "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre",
+      "title": "2024 pagers explosives victims turn to theatre",
+      "date": "Sun, 13 Dec 2026 12:32:32 GMT",
+      "author": "FRANCE24",
+      "text": "Your personal data, your options, our responsibility\nWe and our partners use cookies or similar technologies to access and store non-sensitive information such as your IP address.\nThe processing of your personal data allows us, for example, to improve your user experience, monitor audience ratings, offer social networks features, or display personalized advertisements.\nBy clicking \"Accept\", you consent to the use of cookies or similar technologies by France Médias Monde and its partners.\nYou can change your choice or withdraw your consent anytime by clicking \"Customize\" below or the \"Manage my privacy settings\" link available in the menu.\nSee our 229 partners\nWe and our partners do the following data processing based on your consent:store and/or access information on a device, personalised advertising and content, advertising and content measurement, audience research and services development\n\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\n\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\n\nIssued on: 13/12/2026 - 13:32\nModified: 13/12/2026 - 13:38\n\nSurvivors of Israel’s 2024 pager attacks targeting Hezbollah are sharing their stories on a theatre stage in Beirut. The play, titled Regardless, blends drama with dark comedy and features ten non-professional actors, seven of whom are Hezbollah fighters wounded in the blasts. In September 2024, explosions involving communication devices used by Hezbollah members across Lebanon killed 39 people and injured nearly 3,000. Meanwhile, Hezbollah supporters have been protesting in Beirut for a twelfth consecutive day against the government’s decision to outlaw the group’s weapons and its commitment to disarming it. Hezbollah has refused to surrender its arsenal, and the demonstrations have left dozens of security personnel injured. Ophelie Jacobson reports.\n\nKEYWORDS FOR THIS ARTICLE",
+      "summary": null,
+      "retrieved_at": "2026-12-13T12:51:26.939691+00:00"
+    },
+    "https://news.sky.com/story/former-catalan-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile-in-belgium-13623285": {
+      "source": "Sky News World",
+      "link": "https://news.sky.com/story/former-catalan-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile-in-belgium-13623285",
+      "title": "Former Catalan leader returns to Spain after years in exile",
+      "date": "Sun, 13 Dec 2026 09:45:00 +0000",
+      "author": "",
+      "text": "Reference #18.b3c1c917.1797166292.f45960a9\n\nhttps://errors.edgesuite.net/18.b3c1c917.1797166292.f45960a9",
+      "summary": null,
+      "retrieved_at": "2026-12-13T12:51:32.524326+00:00"
+    },
+    "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ai-ceo-mustafa-suleyman-blames-ai-race-on-stupid-male-competitive-paranoia-says-real-reason-is-because-they-/articleshow/136701208.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ai-ceo-mustafa-suleyman-blames-ai-race-on-stupid-male-competitive-paranoia-says-real-reason-is-because-they-/articleshow/136701208.cms",
+      "title": "Microsoft AI CEO blames AI race on 'stupid, male, competitive paranoia'",
+      "date": "Sun, 13 Dec 2026 18:07:35 +0530",
+      "author": "TOI TECH DESK",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": null,
+      "retrieved_at": "2026-12-13T12:51:37.376114+00:00"
+    },
+    "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-inflation-data-crude-oil-and-fii-flows-to-guide-markets-this-week/articleshow/136700972.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-inflation-data-crude-oil-and-fii-flows-to-guide-markets-this-week/articleshow/136700972.cms",
+      "title": "Stock market outlook: Inflation data, crude oil &amp; FII flows to guide markets this week",
+      "date": "Sun, 13 Dec 2026 18:06:14 +0530",
+      "author": "YASHASVI VASISTHA",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines\n\nDetermine the monthly installment amount for a loan\n\nEstimate the returns on investments made through SIPs\n\nFind out maturity amount and interest earned on PPF\n\nCheck maturity amount and interest earned on an FD\n\nEstimate the pension amount and corpus accumulated under NPS\n\nA Mutual Fund Calculator helps estimate the future value of investments",
+      "summary": null,
+      "retrieved_at": "2026-12-13T12:51:42.981262+00:00"
+    },
+    "https://timesofindia.indiatimes.com/life-style/parenting/moments/us-congressman-holds-baby-daughter-during-farewell-speech-on-house-floor-says-being-his-three-daughters-father-is-greater-than-serving-in-one-of-americas-most-powerful-institutions/articleshow/136684466.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/us-congressman-holds-baby-daughter-during-farewell-speech-on-house-floor-says-being-his-three-daughters-father-is-greater-than-serving-in-one-of-americas-most-powerful-institutions/articleshow/136684466.cms",
+      "title": "US Congressman holds baby daughter during farewell speech on House floor",
+      "date": "Sun, 13 Dec 2026 08:01:00 +0530",
+      "author": "TOI LIFESTYLE DESK",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": null,
+      "retrieved_at": "2026-12-13T12:51:48.244957+00:00"
+    },
+    "https://www.scmp.com/news/world/europe/article/3377904/pope-leo-appoint-first-7-cardinals-his-papacy-including-new-york-archbishop": {
+      "source": "South China Morning Post",
+      "link": "https://www.scmp.com/news/world/europe/article/3377904/pope-leo-appoint-first-7-cardinals-his-papacy-including-new-york-archbishop",
+      "title": "Pope Leo to appoint first 7 cardinals of his papacy, including New York archbishop",
+      "date": "Sun, 13 Dec 2026 12:51:08 +0000",
+      "author": "Reuters",
+      "text": "The cardinals, the highest ranking officials after the pope, join the group of churchmen that will one day choose his successor\n\nPope Leo announced on Sunday he will appoint new Catholic cardinals for the first time in his papacy, naming seven clerics, including New ‌York Archbishop Ronald Hicks, to join the powerful group of churchmen that will one day choose his successor.",
+      "summary": null,
+      "retrieved_at": "2026-12-13T12:52:38.962054+00:00"
     }
   }
 }
