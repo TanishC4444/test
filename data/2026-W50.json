@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "count": 5486,
+  "count": 5504,
   "articles": {
     "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss": {
       "source": "BBC World",
@@ -2880,7 +2880,7 @@
       "author": "Eli Tan, Christina Shaman, Chris Whitworth, David Jouppi and Rylan Scherer",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:01:12.548377+00:00"
+      "retrieved_at": "2026-12-13T11:17:26.011452+00:00"
     },
     "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html": {
       "source": "NYT Tech",
@@ -2910,7 +2910,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:01:16.539254+00:00"
+      "retrieved_at": "2026-12-13T11:17:29.961612+00:00"
     },
     "https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang/heres-the-latest": {
       "source": "NYT Tech",
@@ -6510,7 +6510,7 @@
       "author": "Martin Rowson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:01:46.508922+00:00"
+      "retrieved_at": "2026-12-13T11:18:08.523586+00:00"
     },
     "https://www.theguardian.com/us-news/2026/dec/08/what-counts-as-a-measles-death-us-group-says-state-officials-should-make-the-call": {
       "source": "Guardian Health",
@@ -7040,7 +7040,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:02:03.767086+00:00"
+      "retrieved_at": "2026-12-13T11:18:35.820885+00:00"
     },
     "https://cnn.it/411KYN7": {
       "source": "CNN World",
@@ -7080,7 +7080,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:02:08.251629+00:00"
+      "retrieved_at": "2026-12-13T11:18:40.468982+00:00"
     },
     "https://www.cnn.com/2023/04/03/politics/chinese-spy-balloon/index.html": {
       "source": "CNN World",
@@ -7930,7 +7930,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:02:13.489131+00:00"
+      "retrieved_at": "2026-12-13T11:18:46.230124+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/apple-wireless-charging/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7940,7 +7940,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:02:18.149840+00:00"
+      "retrieved_at": "2026-12-13T11:18:51.316165+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/india-h1b-visa-trump-nandan-nilekani/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7950,7 +7950,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:02:22.226014+00:00"
+      "retrieved_at": "2026-12-13T11:18:55.331035+00:00"
     },
     "http://money.cnn.com/2017/02/13/pf/taxes/switzerland-tax-referendum-vote/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7960,7 +7960,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:02:26.312152+00:00"
+      "retrieved_at": "2026-12-13T11:18:59.341384+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/stocks-all-time-highs-donald-trump-janet-yellen-fed/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7970,7 +7970,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:02:30.505898+00:00"
+      "retrieved_at": "2026-12-13T11:19:03.376651+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/apple-stock-record/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7980,7 +7980,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:02:34.569566+00:00"
+      "retrieved_at": "2026-12-13T11:19:07.384687+00:00"
     },
     "http://money.cnn.com/2017/02/13/news/economy/nafta-canada-trudeau-trump-mexico/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7990,7 +7990,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:02:38.640257+00:00"
+      "retrieved_at": "2026-12-13T11:19:11.414290+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/verizon-stock-unlimited-data-plan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8000,7 +8000,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:02:42.715041+00:00"
+      "retrieved_at": "2026-12-13T11:19:15.517101+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/oil-prices-opec-deal/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8010,7 +8010,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:02:46.818401+00:00"
+      "retrieved_at": "2026-12-13T11:19:19.551596+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/tesla-uae-elon-musk/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8020,7 +8020,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:02:50.874350+00:00"
+      "retrieved_at": "2026-12-13T11:19:23.574574+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/uber-ola-india-pranay-jivrajka/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8030,7 +8030,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:02:54.941605+00:00"
+      "retrieved_at": "2026-12-13T11:19:27.808714+00:00"
     },
     "http://money.cnn.com/2017/02/11/media/fake-news-apple-ceo-tim-cook/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8040,7 +8040,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:02:59.111717+00:00"
+      "retrieved_at": "2026-12-13T11:19:31.825045+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/companies/trump-brand-sears-kmart/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8050,7 +8050,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:03:03.187048+00:00"
+      "retrieved_at": "2026-12-13T11:19:35.936033+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/thailand-bamboo-cassava-packaging-universal-biopack/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8060,7 +8060,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:03:07.250743+00:00"
+      "retrieved_at": "2026-12-13T11:19:40.016256+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/companies/nike-equality-lebron-serena/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8070,7 +8070,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:03:11.366965+00:00"
+      "retrieved_at": "2026-12-13T11:19:44.178633+00:00"
     },
     "http://money.cnn.com/2017/02/12/media/lego-batman-movie-steven-mnuchin/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8080,7 +8080,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:03:15.417876+00:00"
+      "retrieved_at": "2026-12-13T11:19:48.278548+00:00"
     },
     "http://money.cnn.com/2017/02/08/news/economy/greece-imf-bailout-eurozone/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8090,7 +8090,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:03:19.512244+00:00"
+      "retrieved_at": "2026-12-13T11:19:52.430916+00:00"
     },
     "http://money.cnn.com/2017/02/12/technology/verizon-unlimited-data-plan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8100,7 +8100,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:03:23.687628+00:00"
+      "retrieved_at": "2026-12-13T11:19:56.526757+00:00"
     },
     "http://money.cnn.com/2017/02/10/news/economy/visa-ban-rural-doctor-shortage/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8110,7 +8110,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:03:27.755374+00:00"
+      "retrieved_at": "2026-12-13T11:20:00.583977+00:00"
     },
     "http://money.cnn.com/2017/02/10/investing/stocks-united-states-trump-europe-china-japan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8120,7 +8120,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:03:31.813262+00:00"
+      "retrieved_at": "2026-12-13T11:20:04.668962+00:00"
     },
     "http://edition.cnn.com/2008/TECH/space/12/04/nasa.mars.delay/index.html?eref=edition_space": {
       "source": "CNN Space",
@@ -8150,7 +8150,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:03:36.631654+00:00"
+      "retrieved_at": "2026-12-13T11:20:09.477188+00:00"
     },
     "http://edition.cnn.com/2008/TECH/space/11/26/aliens.tarter/index.html?eref=edition_space": {
       "source": "CNN Space",
@@ -8510,7 +8510,7 @@
       "author": "Chris Alcantara, Eric Lau, Nick Mourtoupalas",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:30.479539+00:00"
+      "retrieved_at": "2026-12-13T11:22:04.942858+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/07/schumer-goes-out-top-unlike-many-aging-leaders/": {
       "source": "WashPost Politics",
@@ -12940,7 +12940,7 @@
       "author": "Craft Prospect",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:07:48.741422+00:00"
+      "retrieved_at": "2026-12-13T11:24:21.430496+00:00"
     },
     "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/": {
       "source": "Space News",
@@ -12950,7 +12950,7 @@
       "author": "AdaCore",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:07:52.739606+00:00"
+      "retrieved_at": "2026-12-13T11:24:25.557066+00:00"
     },
     "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/": {
       "source": "Space News",
@@ -12960,7 +12960,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:07:56.737449+00:00"
+      "retrieved_at": "2026-12-13T11:24:29.691994+00:00"
     },
     "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/": {
       "source": "Space News",
@@ -12970,7 +12970,7 @@
       "author": "Terran Orbital",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:08:00.742105+00:00"
+      "retrieved_at": "2026-12-13T11:24:33.835823+00:00"
     },
     "https://spacenews.com/basalt-space-why-were-here/": {
       "source": "Space News",
@@ -12980,7 +12980,7 @@
       "author": "Basalt Space",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:08:04.739707+00:00"
+      "retrieved_at": "2026-12-13T11:24:37.972218+00:00"
     },
     "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/": {
       "source": "Space News",
@@ -12990,7 +12990,7 @@
       "author": "Terran Orbital",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:08:08.747689+00:00"
+      "retrieved_at": "2026-12-13T11:24:42.278391+00:00"
     },
     "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/": {
       "source": "Space News",
@@ -13000,7 +13000,7 @@
       "author": "Osom Studio",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:08:12.741691+00:00"
+      "retrieved_at": "2026-12-13T11:24:46.377240+00:00"
     },
     "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/": {
       "source": "Space News",
@@ -28170,7 +28170,7 @@
       "author": "Amy Harmon",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:01:25.476353+00:00"
+      "retrieved_at": "2026-12-13T11:17:38.754159+00:00"
     },
     "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html": {
       "source": "NYT Business",
@@ -31250,7 +31250,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:07:40.662009+00:00"
+      "retrieved_at": "2026-12-13T11:24:13.154440+00:00"
     },
     "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/": {
       "source": "Space News",
@@ -31260,7 +31260,7 @@
       "author": "AnySignal",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:07:44.668411+00:00"
+      "retrieved_at": "2026-12-13T11:24:17.404635+00:00"
     },
     "https://www.space.com/entertainment/space-movies-shows/spacegodzilla-strikes-earth-in-bombastic-first-trailer-for-godzilla-x-kong-supernova-video": {
       "source": "Space.com",
@@ -44260,7 +44260,7 @@
       "author": "Emmy Martin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:01:08.506817+00:00"
+      "retrieved_at": "2026-12-13T11:17:22.071976+00:00"
     },
     "https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html": {
       "source": "NYT Tech",
@@ -44310,7 +44310,7 @@
       "author": "Marina Koren",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:01:21.006093+00:00"
+      "retrieved_at": "2026-12-13T11:17:34.307555+00:00"
     },
     "https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html": {
       "source": "NYT Science",
@@ -44700,7 +44700,7 @@
       "author": "Nazaneen Ghaffar",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:01:34.836427+00:00"
+      "retrieved_at": "2026-12-13T11:17:47.606536+00:00"
     },
     "https://www.nytimes.com/2026/12/10/climate/agu-annual-meeting.html": {
       "source": "NYT Climate",
@@ -44720,7 +44720,7 @@
       "author": "Colby Smith",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:01:39.396449+00:00"
+      "retrieved_at": "2026-12-13T11:17:52.033594+00:00"
     },
     "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman": {
       "source": "NPR News",
@@ -46560,7 +46560,7 @@
       "author": "Greg Miller",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:03:52.073307+00:00"
+      "retrieved_at": "2026-12-13T11:20:24.712013+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/zelensky-addresses-relationship-with-trump-amid-russia-war-tensions/": {
       "source": "WashPost Politics",
@@ -46570,7 +46570,7 @@
       "author": "Brianna Sacks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:44.834923+00:00"
+      "retrieved_at": "2026-12-13T11:21:19.286237+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/blast-explosives-factory-serbia-kills-11-injures-1600/": {
       "source": "WashPost World",
@@ -46580,7 +46580,7 @@
       "author": "Dhruti Shah, Noah Robertson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:03:56.242384+00:00"
+      "retrieved_at": "2026-12-13T11:20:28.768275+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/rallies-worldwide-honor-jacky-liang-chinese-chef-who-was-killed-ny-subway/": {
       "source": "WashPost World",
@@ -46590,7 +46590,7 @@
       "author": "Brianna Sacks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:03:58.322588+00:00"
+      "retrieved_at": "2026-12-13T11:20:30.743540+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/israelis-take-streets-after-election-eisenkot-support-protest/": {
       "source": "WashPost World",
@@ -46600,7 +46600,7 @@
       "author": "Lior Soroka",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:00.304272+00:00"
+      "retrieved_at": "2026-12-13T11:20:32.736601+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/ron-prosor-tapped-new-israeli-ambassador-us-by-gadi-eisenkot/": {
       "source": "WashPost National",
@@ -46610,7 +46610,7 @@
       "author": "Lior Soroka",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:31.103865+00:00"
+      "retrieved_at": "2026-12-13T11:23:03.298532+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/car-bomb-kills-ukrainian-military-officers-kyiv/": {
       "source": "WashPost World",
@@ -46620,7 +46620,7 @@
       "author": "David   Stern, Kostiantyn Khudov",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:04.252087+00:00"
+      "retrieved_at": "2026-12-13T11:20:36.673038+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/holidays-declared-iran-amount-public-sector-shutdown-under-us-pressure/": {
       "source": "WashPost World",
@@ -46630,7 +46630,7 @@
       "author": "Susannah George, Setare Talebzade",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:06.246018+00:00"
+      "retrieved_at": "2026-12-13T11:20:38.667951+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/major-irregularities-were-found-taylor-farms-plant-linked-cyclospora-outbreak/": {
       "source": "WashPost World",
@@ -46640,7 +46640,7 @@
       "author": "Terrence McCoy",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:08.203153+00:00"
+      "retrieved_at": "2026-12-13T11:20:40.641006+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/uk-investigates-alleged-breach-public-figures-passport-data/": {
       "source": "WashPost World",
@@ -46650,7 +46650,7 @@
       "author": "Dhruti Shah, Maegan Vazquez",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:10.176949+00:00"
+      "retrieved_at": "2026-12-13T11:20:42.631554+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/": {
       "source": "WashPost World",
@@ -46660,7 +46660,7 @@
       "author": "Mary Ilyushina",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:12.148522+00:00"
+      "retrieved_at": "2026-12-13T11:20:44.588763+00:00"
     },
     "https://www.washingtonpost.com/world/interactive/2026/12/11/10-headlines-that-defined-stormy-four-years-under-netanyahu/": {
       "source": "WashPost World",
@@ -46670,7 +46670,7 @@
       "author": "Steve Hendrix",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:14.274199+00:00"
+      "retrieved_at": "2026-12-13T11:20:46.572269+00:00"
     },
     "https://www.washingtonpost.com/national-security/2026/12/11/military-issues-then-abruptly-rescinds-wartime-order-restricting-uniform-wear/": {
       "source": "WashPost Politics",
@@ -46680,7 +46680,7 @@
       "author": "Dan Lamothe, Alex Horton",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:22.618568+00:00"
+      "retrieved_at": "2026-12-13T11:21:57.023753+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/pope-calls-clerics-go-beyond-legal-obligations-report-abuse/": {
       "source": "WashPost World",
@@ -46690,7 +46690,7 @@
       "author": "Anthony Faiola",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:18.186757+00:00"
+      "retrieved_at": "2026-12-13T11:20:50.501385+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/israels-new-prime-minister-challenge-is-just-beginning/": {
       "source": "WashPost World",
@@ -46700,7 +46700,7 @@
       "author": "Gerry Shih",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:20.158818+00:00"
+      "retrieved_at": "2026-12-13T11:20:52.501789+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/us-embassy-closes-temporarily-after-major-missile-attack-kyiv/": {
       "source": "WashPost World",
@@ -46710,7 +46710,7 @@
       "author": "David   Stern, Kostiantyn Khudov",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:22.143578+00:00"
+      "retrieved_at": "2026-12-13T11:20:54.465217+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/punch-monkey-who-captured-hearts-around-world-dies-japan/": {
       "source": "WashPost World",
@@ -46720,7 +46720,7 @@
       "author": "Chie Tanaka",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:24.305081+00:00"
+      "retrieved_at": "2026-12-13T11:20:56.508142+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/israels-next-government-will-look-nothing-like-netanyahus/": {
       "source": "WashPost World",
@@ -46740,7 +46740,7 @@
       "author": "Rick Maese",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:42.858588+00:00"
+      "retrieved_at": "2026-12-13T11:21:17.240943+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/democrats-split-over-decision-pass-spending-bill-without-limits-iran-war/": {
       "source": "WashPost Politics",
@@ -46750,7 +46750,7 @@
       "author": "Noah Robertson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:46.819487+00:00"
+      "retrieved_at": "2026-12-13T11:21:21.249565+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/trump-set-arrive-florida-visit-that-will-extend-into-new-year/": {
       "source": "WashPost Politics",
@@ -46760,7 +46760,7 @@
       "author": "Katherine Doyle, Michael Birnbaum, Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:48.788848+00:00"
+      "retrieved_at": "2026-12-13T11:21:23.231276+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/vance-doubles-down-populist-agenda-republicans-try-chart-path-forward/": {
       "source": "WashPost National",
@@ -46770,7 +46770,7 @@
       "author": "Brianna Sacks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:33.077389+00:00"
+      "retrieved_at": "2026-12-13T11:23:05.274952+00:00"
     },
     "https://www.washingtonpost.com/national-security/2026/12/12/prosecutors-urge-life-sentence-luigi-mangione-calling-him-terrorist/": {
       "source": "WashPost Politics",
@@ -46780,7 +46780,7 @@
       "author": "Jeremy Roebuck",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:52.744821+00:00"
+      "retrieved_at": "2026-12-13T11:21:27.189872+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/key-house-democrat-vows-accountability-after-judges-report-pressure-deport/": {
       "source": "WashPost Politics",
@@ -46790,7 +46790,7 @@
       "author": "John Woodrow Cox",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:54.662983+00:00"
+      "retrieved_at": "2026-12-13T11:21:29.158394+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/slow-moving-senate-braces-big-class-freshmen-demanding-change/": {
       "source": "WashPost Politics",
@@ -46800,7 +46800,7 @@
       "author": "Theodoric Meyer",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:56.684238+00:00"
+      "retrieved_at": "2026-12-13T11:21:31.224420+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/will-democrats-have-any-women-candidates-2028/": {
       "source": "WashPost Politics",
@@ -46810,7 +46810,7 @@
       "author": "Alec Dent",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:58.774773+00:00"
+      "retrieved_at": "2026-12-13T11:21:35.196523+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/look-trumps-proposed-redesign-area-around-lincoln-memorial/": {
       "source": "WashPost Politics",
@@ -46820,7 +46820,7 @@
       "author": "Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:00.745611+00:00"
+      "retrieved_at": "2026-12-13T11:21:33.215301+00:00"
     },
     "https://www.washingtonpost.com/national-security/2026/12/11/trump-appointee-state-department-charged-with-stealing-government-data/": {
       "source": "WashPost Politics",
@@ -46830,7 +46830,7 @@
       "author": "Jeremy Roebuck",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:02.706655+00:00"
+      "retrieved_at": "2026-12-13T11:21:37.270529+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/supreme-court-hear-case-trumps-us-attorney-picks/": {
       "source": "WashPost National",
@@ -46840,7 +46840,7 @@
       "author": "Jeremy Roebuck, Justin Jouvenal",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:57.172218+00:00"
+      "retrieved_at": "2026-12-13T11:23:30.218979+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/trump-orders-accelerated-ai-effort-protect-against-cyberattacks/": {
       "source": "WashPost Politics",
@@ -46850,7 +46850,7 @@
       "author": "Cat Zakrzewski",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:06.680787+00:00"
+      "retrieved_at": "2026-12-13T11:21:41.227391+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/more-first-time-us-passport-applicants-can-now-apply-online/": {
       "source": "WashPost Politics",
@@ -46860,7 +46860,7 @@
       "author": "Andrew deGrandpre",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:08.660098+00:00"
+      "retrieved_at": "2026-12-13T11:21:43.181783+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/democrats-plan-early-move-block-trump-ballroom-key-lawmaker-says/": {
       "source": "WashPost Politics",
@@ -46870,7 +46870,7 @@
       "author": "Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:10.652393+00:00"
+      "retrieved_at": "2026-12-13T11:21:45.161571+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/rep-elect-constantino-heard-insulting-reporter-audio-released-by-newspaper/": {
       "source": "WashPost Politics",
@@ -46880,7 +46880,7 @@
       "author": "Emily Kennard",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:12.659994+00:00"
+      "retrieved_at": "2026-12-13T11:21:47.134811+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/pentagon-cant-punish-sen-mark-kelly-message-troops/": {
       "source": "WashPost National",
@@ -46890,7 +46890,7 @@
       "author": "Jeremy Roebuck, Matthew Choi",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:07:03.099195+00:00"
+      "retrieved_at": "2026-12-13T11:23:36.400266+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/letitia-james-says-she-wont-run-senate-democrats-clear-way-aoc/": {
       "source": "WashPost Politics",
@@ -46900,7 +46900,7 @@
       "author": "Tim Craig",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:16.564351+00:00"
+      "retrieved_at": "2026-12-13T11:21:51.113680+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/fight-over-how-fund-trumps-projects/": {
       "source": "WashPost Politics",
@@ -46910,7 +46910,7 @@
       "author": "Amber Phillips",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:18.583082+00:00"
+      "retrieved_at": "2026-12-13T11:21:53.086855+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/house-passes-farm-aid-bill-delay-federal-snap-cuts/": {
       "source": "WashPost Politics",
@@ -46920,7 +46920,7 @@
       "author": "Mariana Alfaro, Jarrell Dillard",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:20.631444+00:00"
+      "retrieved_at": "2026-12-13T11:21:55.067799+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/pete-buttigieg-quickly-sold-out-12-venues-his-17-city-book-tour/": {
       "source": "WashPost Politics",
@@ -46930,7 +46930,7 @@
       "author": "Erin Cox",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:24.594685+00:00"
+      "retrieved_at": "2026-12-13T11:21:58.986151+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/national-trust-presses-trump-administration-proposal-sell-red-cross-property/": {
       "source": "WashPost Politics",
@@ -46940,7 +46940,7 @@
       "author": "Jonathan O'Connell",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:26.570363+00:00"
+      "retrieved_at": "2026-12-13T11:22:00.983949+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/democrats-demand-doj-explain-why-tiktok-money-diverted-trump-construction-projects/": {
       "source": "WashPost Politics",
@@ -46950,7 +46950,7 @@
       "author": "Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:28.502574+00:00"
+      "retrieved_at": "2026-12-13T11:22:02.965461+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/ufo-scare-swept-dc-military-quietly-logged-sightings-too/": {
       "source": "WashPost Politics",
@@ -46960,7 +46960,7 @@
       "author": "Natalie Allison",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:32.470569+00:00"
+      "retrieved_at": "2026-12-13T11:22:06.917671+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/cook-political-report-says-2027-governor-races-red-states-are-competitive/": {
       "source": "WashPost Politics",
@@ -46970,7 +46970,7 @@
       "author": "Maegan Vazquez",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:34.451586+00:00"
+      "retrieved_at": "2026-12-13T11:22:08.886246+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/americans-want-compromise-2027-especially-trump-poll-finds/": {
       "source": "WashPost Politics",
@@ -47000,7 +47000,7 @@
       "author": "Christy Bieber",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:51.281709+00:00"
+      "retrieved_at": "2026-12-13T11:22:23.450491+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/": {
       "source": "WashPost National",
@@ -47010,7 +47010,7 @@
       "author": "Jarrell Dillard",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:35.136147+00:00"
+      "retrieved_at": "2026-12-13T11:23:07.358812+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/12/inside-self-driving-labs-racing-discover-new-materials/": {
       "source": "WashPost National",
@@ -47020,7 +47020,7 @@
       "author": "Rachel Brazil | Knowable Magazine",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:41.160476+00:00"
+      "retrieved_at": "2026-12-13T11:23:13.565084+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/12/hidden-homeownership-costs-catch-first-time-buyers-off-guard/": {
       "source": "WashPost Business",
@@ -47030,7 +47030,7 @@
       "author": "Natasha Etzel",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:57.332445+00:00"
+      "retrieved_at": "2026-12-13T11:22:29.405387+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/12/freezing-your-kids-credit-can-prevent-identity-theft-its-not-easy/": {
       "source": "WashPost Business",
@@ -47040,7 +47040,7 @@
       "author": "Michelle Singletary",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:59.277293+00:00"
+      "retrieved_at": "2026-12-13T11:22:31.343547+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/11/senate-rushes-avert-shutdown/": {
       "source": "WashPost Business",
@@ -47050,7 +47050,7 @@
       "author": "Jarrell Dillard, Mica Soellner",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:01.274926+00:00"
+      "retrieved_at": "2026-12-13T11:22:33.352950+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/11/fed-governor-lisa-cook-fears-firing-hearing-is-setup-prosecution/": {
       "source": "WashPost Business",
@@ -47060,7 +47060,7 @@
       "author": "Steve Thompson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:03.235467+00:00"
+      "retrieved_at": "2026-12-13T11:22:35.339584+00:00"
     },
     "https://www.washingtonpost.com/business/interactive/2026/12/11/see-how-much-more-holiday-travel-could-cost-you-this-year/": {
       "source": "WashPost National",
@@ -47080,7 +47080,7 @@
       "author": "Maegan Vazquez, Katherine Doyle, Dan Simmons",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:27.121209+00:00"
+      "retrieved_at": "2026-12-13T11:22:59.258575+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/mosque-shooting-victim-was-his-first-day-volunteer-security-guard/": {
       "source": "WashPost National",
@@ -47090,7 +47090,7 @@
       "author": "Dan Simmons, Michelle Boorstein, Maegan Vazquez",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:29.103624+00:00"
+      "retrieved_at": "2026-12-13T11:23:01.249497+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/tis-season-higher-holiday-travel-prices-find-out-how-much-more-youll-pay/": {
       "source": "WashPost National",
@@ -47100,7 +47100,7 @@
       "author": "Leslie Shapiro",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:37.151829+00:00"
+      "retrieved_at": "2026-12-13T11:23:09.366060+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/fundraiser-jacky-liangs-family-surpasses-12m-breaking-2026-records/": {
       "source": "WashPost National",
@@ -47110,7 +47110,7 @@
       "author": "Dhruti Shah",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:39.179210+00:00"
+      "retrieved_at": "2026-12-13T11:23:11.495907+00:00"
     },
     "https://www.washingtonpost.com/immigration/2026/12/12/ice-detainees-staging-hunger-strikes-protests-decry-conditions-advocates-say/": {
       "source": "WashPost National",
@@ -47120,7 +47120,7 @@
       "author": "Arelis R. Hernández",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:43.249593+00:00"
+      "retrieved_at": "2026-12-13T11:23:15.704049+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/texass-new-democratic-attorney-general-says-he-wants-depoliticize-agency/": {
       "source": "WashPost National",
@@ -47130,7 +47130,7 @@
       "author": "Molly Hennessy-Fiske",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:45.210237+00:00"
+      "retrieved_at": "2026-12-13T11:23:17.854057+00:00"
     },
     "https://www.washingtonpost.com/obituaries/2026/12/12/prodding-inspiring-mary-lynne-mcgovern-believed-student-success/": {
       "source": "WashPost National",
@@ -47140,7 +47140,7 @@
       "author": "Laura Meckler",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:47.172060+00:00"
+      "retrieved_at": "2026-12-13T11:23:19.820517+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/california-town-pounded-by-rising-pacific-ponders-when-retreat/": {
       "source": "WashPost National",
@@ -47150,7 +47150,7 @@
       "author": "Hannah Knowles",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:49.156400+00:00"
+      "retrieved_at": "2026-12-13T11:23:21.880388+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/when-supreme-court-stopped-florida-recount-making-george-w-bush-president/": {
       "source": "WashPost National",
@@ -47160,7 +47160,7 @@
       "author": "Violet Jira",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:51.152942+00:00"
+      "retrieved_at": "2026-12-13T11:23:23.956808+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/13-year-old-accused-stomping-man-death-sparks-calls-harsher-penalties-children/": {
       "source": "WashPost National",
@@ -47170,7 +47170,7 @@
       "author": "Amy B Wang",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:53.140084+00:00"
+      "retrieved_at": "2026-12-13T11:23:26.044714+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/11/milwaukee-police-respond-incident-near-islamic-center/": {
       "source": "WashPost National",
@@ -47180,7 +47180,7 @@
       "author": "Dan Simmons, Maegan Vazquez, Jarrett Ley, Michelle Boorstein, Tim Craig",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:55.147555+00:00"
+      "retrieved_at": "2026-12-13T11:23:28.073576+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/11/mapmaker-went-missing-century-ago-officials-say-they-found-him/": {
       "source": "WashPost National",
@@ -47190,7 +47190,7 @@
       "author": "Hannah Knowles",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:59.151078+00:00"
+      "retrieved_at": "2026-12-13T11:23:32.281092+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/11/us-decertify-10-organ-donation-groups-largest-ever-crackdown/": {
       "source": "WashPost National",
@@ -47200,7 +47200,7 @@
       "author": "Daniel Wu",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:07:01.113199+00:00"
+      "retrieved_at": "2026-12-13T11:23:34.323048+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/11/cdc-raises-measles-death-toll-17-resolving-contentious-debate-over-data/": {
       "source": "WashPost National",
@@ -47210,7 +47210,7 @@
       "author": "Rachel Roubein, Lena H. Sun",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:07:05.082510+00:00"
+      "retrieved_at": "2026-12-13T11:23:38.480800+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/10/mamdani-celebrate-new-trash-containers-with-free-tattoos/": {
       "source": "WashPost National",
@@ -47220,7 +47220,7 @@
       "author": "Ethan Beck",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:07:07.074702+00:00"
+      "retrieved_at": "2026-12-13T11:23:40.472826+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/11/study-patients-successfully-stop-treating-stage-4-breast-cancer/": {
       "source": "WashPost National",
@@ -47230,7 +47230,7 @@
       "author": "Elie Dolgin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:07:09.029516+00:00"
+      "retrieved_at": "2026-12-13T11:23:42.528036+00:00"
     },
     "https://www.washingtonpost.com/religion/2026/12/11/another-shaker-has-died-leaving-just-two-world/": {
       "source": "WashPost National",
@@ -47240,7 +47240,7 @@
       "author": "Maegan Vazquez",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:07:11.006540+00:00"
+      "retrieved_at": "2026-12-13T11:23:44.636060+00:00"
     },
     "https://www.washingtonpost.com/obituaries/2026/12/11/onetime-wunderkind-aide-democrats-capitol-hill-is-dead-45/": {
       "source": "WashPost National",
@@ -49530,7 +49530,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:07:28.564713+00:00"
+      "retrieved_at": "2026-12-13T11:24:00.706546+00:00"
     },
     "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/": {
       "source": "Space News",
@@ -49540,7 +49540,7 @@
       "author": "Sandra Erwin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:07:32.648849+00:00"
+      "retrieved_at": "2026-12-13T11:24:04.915541+00:00"
     },
     "https://spacenews.com/a-new-test-for-space-force-acquisition/": {
       "source": "Space News",
@@ -49550,7 +49550,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:07:36.679795+00:00"
+      "retrieved_at": "2026-12-13T11:24:09.025466+00:00"
     },
     "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14": {
       "source": "Space.com",
@@ -51530,7 +51530,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:08:31.965981+00:00"
+      "retrieved_at": "2026-12-13T11:25:14.419937+00:00"
     },
     "https://thehill.com/homenews/campaign/6277077-moskowitz-considers-florida-senate-run/": {
       "source": "The Hill",
@@ -51540,7 +51540,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:08:36.418350+00:00"
+      "retrieved_at": "2026-12-13T11:25:19.671658+00:00"
     },
     "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/": {
       "source": "The Hill",
@@ -51550,7 +51550,7 @@
       "author": "Caroline Vakil",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:08:40.887279+00:00"
+      "retrieved_at": "2026-12-13T11:25:25.043390+00:00"
     },
     "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/": {
       "source": "The Hill",
@@ -51560,7 +51560,7 @@
       "author": "Julia Mueller",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:08:45.533450+00:00"
+      "retrieved_at": "2026-12-13T11:25:30.271297+00:00"
     },
     "https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/": {
       "source": "The Hill",
@@ -51570,7 +51570,7 @@
       "author": "Julia Mueller",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:08:50.366655+00:00"
+      "retrieved_at": "2026-12-13T11:25:35.516328+00:00"
     },
     "https://thehill.com/homenews/administration/6277037-vance-criticizes-school-tablets/": {
       "source": "The Hill",
@@ -51580,7 +51580,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:08:55.794232+00:00"
+      "retrieved_at": "2026-12-13T11:25:40.661328+00:00"
     },
     "https://thehill.com/homenews/administration/6277003-vance-declares-end-globalism/": {
       "source": "The Hill",
@@ -51590,7 +51590,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:09:00.537417+00:00"
+      "retrieved_at": "2026-12-13T11:25:45.235906+00:00"
     },
     "https://thehill.com/video-clips/sunday-shows/6276940-sunday-shows-congress-agenda-trump-g20/": {
       "source": "The Hill",
@@ -51600,7 +51600,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:09:05.409564+00:00"
+      "retrieved_at": "2026-12-13T11:25:50.403430+00:00"
     },
     "https://thehill.com/homenews/administration/6276512-live-trump-army-navy-government-shutdown/": {
       "source": "The Hill",
@@ -51610,7 +51610,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:09:10.226422+00:00"
+      "retrieved_at": "2026-12-13T11:25:55.287417+00:00"
     },
     "https://thehill.com/policy/technology/6276943-bill-gates-weekly-cyberattacks-nightmare-scenario/": {
       "source": "The Hill",
@@ -51620,7 +51620,7 @@
       "author": "Suryatapa Chakraborty",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:09:15.144434+00:00"
+      "retrieved_at": "2026-12-13T11:26:00.211625+00:00"
     },
     "https://thehill.com/homenews/education/6272500-public-school-closures-local-economy/": {
       "source": "The Hill",
@@ -51630,7 +51630,7 @@
       "author": "Lexi Lonas Cochran",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:09:20.384091+00:00"
+      "retrieved_at": "2026-12-13T11:26:05.405619+00:00"
     },
     "https://thehill.com/homenews/house/6265873-live-results-louisiana-house-runoff-firment-moore/": {
       "source": "The Hill",
@@ -51640,7 +51640,7 @@
       "author": "The Hill Staff",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:09:25.177273+00:00"
+      "retrieved_at": "2026-12-13T11:26:10.394379+00:00"
     },
     "https://thehill.com/homenews/house/6265872-live-results-louisana-house-runoff-miguez-banks/": {
       "source": "The Hill",
@@ -52210,7 +52210,7 @@
       "author": "TNN",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:10:20.024783+00:00"
+      "retrieved_at": "2026-12-13T11:27:06.485903+00:00"
     },
     "https://timesofindia.indiatimes.com/sports/more-sports/wrestling/delhi-high-court-allows-vinesh-phogat-to-participate-in-haryana-state-trials-weigh-in/articleshow/136696495.cms": {
       "source": "Times of India",
@@ -52250,7 +52250,7 @@
       "author": "SUDEEPT MISHRA",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:10:29.557416+00:00"
+      "retrieved_at": "2026-12-13T11:27:16.163627+00:00"
     },
     "https://timesofindia.indiatimes.com/world/rest-of-world/a-south-african-couple-lost-access-across-their-neighbours-land-in-2025-because-a-right-of-way-dating-to-1998-was-missing-from-his-deed-a-court-has-ordered-the-error-corrected-and-their-access-restored/articleshow/136686141.cms": {
       "source": "Times of India",
@@ -52270,7 +52270,7 @@
       "author": "PRACHI KUMAWAT",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:10:34.432739+00:00"
+      "retrieved_at": "2026-12-13T11:27:21.228715+00:00"
     },
     "https://timesofindia.indiatimes.com/india/sanatan-dharma-or-partition-op-rajbhar-demands-akhilesh-yadavs-stance-on-jinnah-remark/articleshow/136695651.cms": {
       "source": "Times of India",
@@ -52290,7 +52290,7 @@
       "author": "TNN",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:10:39.173667+00:00"
+      "retrieved_at": "2026-12-13T11:27:26.057060+00:00"
     },
     "https://timesofindia.indiatimes.com/world/us/a-us-pilot-set-a-world-record-in-2010-by-flying-for-more-than-13-hours-beneath-57-helium-balloons-16-years-later-he-used-over-600-balloons-to-lift-a-house-into-the-sky-but-fell-short-of-his-own-record/articleshow/136682405.cms": {
       "source": "Times of India",
@@ -52400,7 +52400,7 @@
       "author": "HADI KHAN",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:10:43.951394+00:00"
+      "retrieved_at": "2026-12-13T11:27:30.978708+00:00"
     },
     "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/21000-runs-600-sixes-can-rohit-sharma-create-history-five-records-the-hitman-could-achieve-against-sri-lanka/articleshow/136694835.cms": {
       "source": "Times of India",
@@ -52450,7 +52450,7 @@
       "author": "NIKHIL SHARMA",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:10:00.587483+00:00"
+      "retrieved_at": "2026-12-13T11:26:46.332481+00:00"
     },
     "https://timesofindia.indiatimes.com/world/middle-east/death-to-arabs-slogans-at-israel-protest-against-eisenkot-govt-netanyahu-warns-were-just-getting-started/articleshow/136693972.cms": {
       "source": "Times of India",
@@ -53940,7 +53940,7 @@
       "author": "Michael Birnbaum",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:38.930350+00:00"
+      "retrieved_at": "2026-12-13T11:21:13.273224+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/13/white-house-has-seen-significant-turnover-staff-since-midterms/": {
       "source": "WashPost Politics",
@@ -53950,7 +53950,7 @@
       "author": "Isaac Arnsdorf, Natalie Allison",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:40.892599+00:00"
+      "retrieved_at": "2026-12-13T11:21:15.252149+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/13/heres-how-find-best-deals-used-car-right-now/": {
       "source": "WashPost Business",
@@ -53960,7 +53960,7 @@
       "author": "John Csiszar",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:47.234221+00:00"
+      "retrieved_at": "2026-12-13T11:22:19.480358+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/13/6-retirement-expenses-you-may-be-underestimating/": {
       "source": "WashPost Business",
@@ -53970,7 +53970,7 @@
       "author": "Maurie Backman, Christy Bieber",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:05:49.338928+00:00"
+      "retrieved_at": "2026-12-13T11:22:21.502228+00:00"
     },
     "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/": {
       "source": "Wired",
@@ -54190,7 +54190,7 @@
       "author": "RAJEEV SINGH",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:10:05.408412+00:00"
+      "retrieved_at": "2026-12-13T11:26:51.148333+00:00"
     },
     "https://timesofindia.indiatimes.com/technology/tech-news/majority-of-billionaires-who-have-signed-giving-pledge-a-written-promise-to-give-most-of-their-wealth-to-charity-during-their-lifetimes-or-after-they-die-say-they-are-inspired-or-influenced-by-/articleshow/136694638.cms": {
       "source": "Times of India",
@@ -54230,7 +54230,7 @@
       "author": "MADHU RASALA",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:10:10.294678+00:00"
+      "retrieved_at": "2026-12-13T11:26:56.396227+00:00"
     },
     "https://timesofindia.indiatimes.com/defence/news/pak-drones-were-phuljhari-rajnath-yogi-launch-indias-first-military-drone-tech-hub/articleshow/136697971.cms": {
       "source": "Times of India",
@@ -54250,7 +54250,7 @@
       "author": "SWATI DESHPANDE",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:10:15.100852+00:00"
+      "retrieved_at": "2026-12-13T11:27:01.432040+00:00"
     },
     "https://timesofindia.indiatimes.com/world/us/a-texas-woman-was-awarded-the-family-home-in-her-divorce-but-ordered-to-pay-her-former-husband-99799-50-appeals-judges-upheld-the-payment-and-his-right-to-keep-a-coinbase-account-funded-by-his-inheritance/articleshow/136686584.cms": {
       "source": "Times of India",
@@ -54330,7 +54330,7 @@
       "author": "BAGISH JHA",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:10:24.935351+00:00"
+      "retrieved_at": "2026-12-13T11:27:11.243939+00:00"
     },
     "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/": {
       "source": "Japan Times",
@@ -54440,7 +54440,7 @@
       "author": "Jeffrey Gettleman, Lynsey Chutel and Amelia Nierenberg",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:00:55.285131+00:00"
+      "retrieved_at": "2026-12-13T11:17:09.056963+00:00"
     },
     "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html": {
       "source": "NYT World",
@@ -54470,7 +54470,7 @@
       "author": "Madaleine Rubin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:00:59.982129+00:00"
+      "retrieved_at": "2026-12-13T11:17:13.577744+00:00"
     },
     "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html": {
       "source": "NYT US",
@@ -54510,7 +54510,7 @@
       "author": "Nicholas Confessore, Christina Shaman, June Kim, Edward Vega, Adrianne Jeffries and Sutton Raphael",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:01:04.011876+00:00"
+      "retrieved_at": "2026-12-13T11:17:17.556973+00:00"
     },
     "https://www.nytimes.com/2026/12/13/science/artemis-ii-moon-science-results.html": {
       "source": "NYT Science",
@@ -54530,7 +54530,7 @@
       "author": "Lora Kelley",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:01:30.010031+00:00"
+      "retrieved_at": "2026-12-13T11:17:43.189931+00:00"
     },
     "https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html": {
       "source": "NYT Business",
@@ -54780,7 +54780,7 @@
       "author": "Perry Stein",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:34.898442+00:00"
+      "retrieved_at": "2026-12-13T11:21:09.191160+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/13/nancy-pelosi-exits-congress-titan-with-message-her-party/": {
       "source": "WashPost Politics",
@@ -54790,7 +54790,7 @@
       "author": "Karen Tumulty",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:04:36.970914+00:00"
+      "retrieved_at": "2026-12-13T11:21:11.316342+00:00"
     },
     "https://www.washingtonpost.com/obituaries/2026/12/13/father-who-taught-his-son-sail-without-him-other-lives-weve-lost/": {
       "source": "WashPost National",
@@ -54800,7 +54800,7 @@
       "author": "The Washington Post readers",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:22.918630+00:00"
+      "retrieved_at": "2026-12-13T11:22:55.135048+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/13/mother-braces-ai-doomsday-can-she-prepare-her-kids/": {
       "source": "WashPost National",
@@ -54810,7 +54810,7 @@
       "author": "Danielle Paquette",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T11:06:25.096758+00:00"
+      "retrieved_at": "2026-12-13T11:22:57.300145+00:00"
     },
     "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby": {
       "source": "Space.com",
@@ -54861,6 +54861,186 @@
       "text": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
       "summary": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. This website uses the security service for security purposes.",
       "retrieved_at": "2026-12-13T11:11:01.229165+00:00"
+    },
+    "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss": {
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "date": "Sun, 13 Dec 2026 10:38:08 GMT",
+      "author": "",
+      "text": "Smoke continues to rise from the site of a deadly blast at a Serbian explosives factory on Saturday which killed 13 people and injured nearly 1,800 others.\n\nThe cause of the explosion has not yet been determined, but Serbia's acting defence minister said he has not ruled out the possibility of \"sabotage\".\n\nThe country's security council is set to meet later on Sunday while residents have not yet been allowed to return to their homes.\n\nThe BBC's Europe correspondent Nick Beake reports from near the scene.\n\nThis house in Mackworth, Derby, has been decorated for yet another year to raise money for charity.\n\nEd Slater is back working in rugby - in a job he describes as 'life-changing' in a different way.\n\nYork writer Pippa Stacey wants more disabled people in the media.\n\nGreat Western Railway joins Great British Railways and will be owned by the taxpayer\n\nA school has teamed up with a Salvation Army seniors club in Gateshead to spread some Christmas kindness.\n\nA stunt performer recreated the scene from the iconic film by flying a house over California.\n\nMore than 1.8 million complaints about neighbour noise have been lodged with local authorities across the UK in the past five years, a BBC investigation has found.\n\nCampaigners marched through Motherwell town centre against plans to demolish the local theatre.\n\nStray cats found living under a hospital generator have been rescued after being nurtured by staff.\n\nProfessional footballers face double the risk of developing motor neurone disease over their lifetime as the average person, according to new research.\n\nAndy Burnham dismisses criticisms that he doesn't take big decisions on a number of issues.\n\nAnthony Joshua and Tyson Fury's clash is set to decide who claims bragging rights.\n\n'My daughter would still be alive if she'd had MenB vaccine'\n\nA&E corridor care in Nottingham worse in England\n\nNetwork Rail has given the green light for plans to lower the road under Britain's \"most bashed\" bridge.\n\nPassport details appearing to belong to the Duke and Duchess of Sussex, French President Emmanuel Macron, former UK PM Boris Johnson and others were leaked.\n\nThousands of boxing fans are arriving in Cardiff for the hotly-anticipated superfight between Anthony Joshua and Tyson Fury.\n\nBadly damaged cars and debris were strewn along the street after the bus crashed into a building.\n\nEleven men plead guilty to illegally dumping and burning waste near Chippenham.\n\nDaniel Loates is jailed for 36 weeks after stealing items from Asda and a Tesco Express in Wisbech.\n\nCopyright 2026 BBC. All rights reserved. The BBC is not responsible for the content of external sites. Read about our approach to external linking.",
+      "summary": "Serbian's acting defence minister says he has not ruled out the possibility of'sabotage' The country's security council is set to meet later on Sunday while residents have not yet been allowed to return to their homes. A school has teamed up with a Salvation Army seniors club in Gateshead to spread some Christmas kindness.",
+      "retrieved_at": "2026-12-13T11:16:57.196623+00:00"
+    },
+    "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss": {
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "date": "Sun, 13 Dec 2026 03:36:30 GMT",
+      "author": "",
+      "text": "Canada and India have reached a milestone in their trade relationship, their leaders said on Saturday, as they concluded negotiations on an agreement to cut or wipe out tariffs on almost all goods traded between the countries.\n\n\"This agreement is historic in the speed in which it was negotiated, in the scope of markets that it opens, and the opportunities it will create for generations of Indian and Canadians,\" Canadian Prime Minister Mark Carney said.\n\nRelations between the countries have been strained in recent years.\n\nBut as Canada's relationship with the US, one of its top trading partners, deteriorates, Carney has turned to building alliances with other powers.\n\n\"And also it's historic, I believe, in the signal that it sends to the world of the value of openness, diversity, and democracy,\" Carney also said in a joint news conference with Indian Prime Minister Narendra Modi.\n\nWhile the negotiations have concluded, the deal - known as the a new Comprehensive Economic Partnership Agreement (CEPA) - has yet to be finalised and signed.\n\nAccording to Carney, tariffs would be reduced or eliminated on 95% of the goods and services traded between the two countries.\n\nModi, meanwhile, said the agreement would help the countries reach a goal of achieving C$70bn ($49bn, £38bn) in trade by 2030.\n\n\"India also believes that the world today needs not new blocs, but new partnerships - partnerships that strengthen the strategic autonomy of nations,\" Modi said.\n\nAt the news conference, the two leaders also announced the creation of a joint security task force, an agreement to exchange classified information, and multiple other partnerships on energy, climate change and diplomacy.\n\nOn Friday, Modi kicked off his first official visit to Canada since 2015, a major step in repairing ruptured ties between the countries.\n\nFollowing allegations that Indian government agents were linked to the 2023 targeted killing of a Sikh separatist leader on Canadian soil, trade talks between Ottawa and Delhi froze and diplomacy chilled.\n\nBut under Carney, relations between Ottawa and Delhi now appear to be thawing, with Canadian officials describing India as a \"trusted partner\".\n\nOn Saturday, the prime minister's office said that in 2025, India was Canada's seventh-largest goods and services trading partner.\n\nCarney also spoke at the conference about India's booming population and economy, saying it was experiencing a transformation.\n\n\"And with this new agreement and other agreements that we strike, and will strike, Canada will become a full participant in this historic transformation,\" he said.",
+      "summary": " Canada and India reach a milestone in their trade relationship, their leaders say. They concluded negotiations on an agreement to cut or wipe out tariffs on almost all goods traded between the countries. Relations between the two countries have been strained in recent years.",
+      "retrieved_at": "2026-12-13T11:17:01.633850+00:00"
+    },
+    "https://www.theguardian.com/us-news/ng-interactive/2026/dec/13/republicans-presidential-run-2028": {
+      "source": "Guardian US",
+      "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/13/republicans-presidential-run-2028",
+      "title": "Which Republicans might run for president in 2028?",
+      "date": "Sun, 13 Dec 2026 11:00:03 GMT",
+      "author": "David Smith Visuals by Andrew Witherspoon and Ashley Kirk",
+      "text": "While the debates and primaries are months away, the Guardian has put together an early – and imperfect – guide to who might run and what their positioning might be\n\nA new portrait recently appeared on the presidential walk of fame at the White House: an empty frame with the words: “Who will be next? 2029-2033.”\n\nIt is a question that millions of people will be asking over the next two years as the US contemplates its post-Donald Trump era and the Republican party seeks a new standard bearer.\n\nIn the coming months, a host of Republicans are expected to declare their candidacy for the most powerful job in the world, flip pork chops at the Iowa state fair, meet and greet voters in faraway places and do battle with each other on the debate stage.\n\nAll will face a dilemma: whether to embrace Trump, reject the unpopular president or walk a delicate tightrope between those two extremes. It will be hard to win the nomination without his Maga base but impossible to win the presidency without a broader coalition including more female, African American and Latino voters.\n\nEither way, Republicans face an existential crisis as they contemplate life after Trump, whose cult of personality has reshaped the party and who seems unlikely to be a passive observer as the succession battle unfolds.\n\nHere is Washington bureau chief David Smith’s very early, very speculative guide to the likely runners and riders for 2028. When the facts change, David will change his mind.\n\nDonald Trump has dominated the Republican party for a decade, not least because of the loyalists – some would say sycophants – who back his far-right, racially divisive policies to the hilt. Now the battle is on among them to inherit the populist Maga crown.\n\nSome Republicans will be seeking the Goldilocks zone: not too hot on Trump but not too cold either. They need the white working-class voters that the president brought into the party’s electoral coalition but must also appeal to Americans alienated by his extremism.\n\nNot even the 6 January 2021 insurrection could break Trump’s grip on the Republican party. But his lame-duck status, historically low approval rating and midterm elections disaster could open a new lane for candidates to say it is respectfully time to move on.",
+      "summary": " The Guardian has put together an early guide to who might run and what their positioning might be. A new portrait recently appeared on the presidential walk of fame at the White House: “Who will be next? 2029-2033’ It is a question that millions of people will be asking over the next two years",
+      "retrieved_at": "2026-12-13T11:17:58.529025+00:00"
+    },
+    "https://www.theguardian.com/us-news/2026/dec/13/progressive-democrats-presidential-race-2028": {
+      "source": "Guardian US",
+      "link": "https://www.theguardian.com/us-news/2026/dec/13/progressive-democrats-presidential-race-2028",
+      "title": "With AOC declining to run, who’s the great progressive hope for president in 2028?",
+      "date": "Sun, 13 Dec 2026 11:00:02 GMT",
+      "author": "David Smith in Washington",
+      "text": "Zohran Mamdani (though legally barred), Abdul El-Sayed and Bernie Sanders (again) are oft mentioned as contenders\n\nC\nould Ugandan-born Zohran Mamdani find a legal workaround? Could Abdul El-Sayed pull it off despite never before holding elected office? Or is there still a chance for Bernie Sanders at the sprightly age of 85?\n\nThese are straws that progressives were grasping at this week after their star player decided to sit out the 2028 presidential election. Alexandria Ocasio-Cortez, a 37-year-old congresswoman from New York, announced that she would be running for the US Senate rather than the White House.\n\nIt was a bittersweet announcement for many on the left who welcome the prospect of Senator Ocasio-Cortez but, despite some headline-grabbing victories in recent years, are now preparing for the biggest race of all without an obvious standard bearer.\n\nSome even called the office of New York’s mayor, Mamdani, pleading with his staff to seek ways of circumventing the constitution, which stipulates that only a natural-born citizen can serve as president. To critics, it looked less like a strategy than a panic attack.\n\n“It seems as though the far left has walked into this new cycle with not nearly the strategy needed to back up the noise they’re making,” said Charlotte Clymer, a writer and Democratic strategist based in Washington. “It’s been widely known that Representative Ocasio-Cortez was seriously considering running for the Senate rather than president and yet it is abundantly clear in the past few days that the far left, and particularly the DSA [Democratic Socialists of America], had no contingency plan.”\n\nSanders, a democratic socialist and independent senator from Vermont, was the lodestar for leftwing economic populists in the 2016 and 2020 presidential elections and his influence was felt in parts of Joe Biden’s policy agenda. Ocasio-Cortez, often seen on the campaign trail with Sanders, was widely regarded as his heir apparent.\n\nShe was joined in the House of Representatives by “the squad” of fellow progressives, pushing the party toward more aggressive action on healthcare, economic inequality, the climate crisis, corporate power and military funding for Israel.\n\nThis year, democratic socialists scored notable victories in mayoral races and congressional primaries in what became known as the “Mamdani effect”. Donald Trump’s attempts to portray them as “communists” during the midterms fell flat, eclipsed by voter concerns over high gas prices and an unpopular war in Iran.\n\nThe momentum seemed unstoppable. But despite the left’s hopes of shaking up the party’s hierarchy, both Chuck Schumer and Hakeem Jeffries, the Senate and House Democratic leaders, respectively, won their post-midterm leadership elections comfortably. Then came Ocasio-Cortez’s decision to forgo a presidential run in favour of the Senate seat in New York that Schumer will vacate in two years’ time.\n\nHer move prompted febrile online chatter about who will inherit the torch from Sanders. El-Sayed, Mamdani and Sanders himself all ruled out wildly improbable bids. Senator Elizabeth Warren said: “I’m not running.” Asked whether progressives would still find a strong presidential candidate, Warren replied: “I certainly hope so. It’s certainly the time for it.”\n\nModerates celebrated Ocasio-Cortez’s decision, arguing it improves their chances of reclaiming the White House by reducing the risk of a ⁠divisive primary fight and depriving Republicans ⁠of a prominent target.\n\nThey were quick to point out that moderates scored striking victories in Republican-leaning states during the midterms, including a nearly 20-point Senate victory in North Carolina by Roy Cooper, a 5.4-point win in Kansas by Adam Hamilton (the state’s first Democratic Senate victory since 1932) and a 4.4-point win in South Carolina by Annie Andrews.\n\nMatt Bennett, co-founder of the thinktank Third Way and a former official in the Bill Clinton White House, said: “Moderates made the majority. The overwhelming percentage of new members coming to Congress are moderates in both chambers.”\n\nHe argues that the media coverage devoted to progressives such as El-Sayed, compared with centrists such as Cooper, was hugely disproportionate.\n\nBennett added: “The biggest tell here is that the left, for the first time in more than a decade, isn’t likely to have an A-list candidate for president, which suggests that they don’t have a huge amount of confidence that their brand of politics is what Democratic primary voters are looking for, or what the general electorate is looking for. Because if they did, surely someone would emerge, and at the moment, it does not appear that anyone will.”\n\nClymer also points to the arithmetic of the incoming Congress as proof that centrists hold the upper hand, noting that the moderate Blue Dog Coalition had grown from 10 to 23 members in the House, while the centre-left New Democrat Coalition expanded from 115 to 143.\n\nThe Congressional Progressive caucus, meanwhile, has said it will welcome more than 25 new members, expanding its ranks to at least 105. Six DSA-backed candidates also won House seats in safely Democratic districts.\n\nClymer said: “The DSA comes in with six new members compared to the Blue Dogs and the New Democrats and they seem to do nothing right now but sabre-rattle and threaten and try to cajole but they don’t have even close to the numbers to back it up. All of us here in DC who observe politics have noticed how impotent the far left is at the moment.”\n\nClymer added: “I’ve been encouraging potential Democratic candidates for 2028 privately to avoid the DSA with a 10ft pole. They are a sinking ship. They are the Titanic. They are the kind of movement that will bring down any viable 2028 presidential candidate because of their lack of focus and incompetence and toxicity.”\n\nSign up to Breaking News US\n\nGet the most important news as it breaks\n\nafter newsletter promotion\n\nOn the left, however, strategists reject the narrative of progressive decline. Instead, they argue that even if moderates run the party machinery, progressives have already won the battle of ideas – and that Ocasio-Cortez’s absence from the presidential race may actually force the rest of the field to compete for populist voters.\n\nAdam Green, a cofounder of the Progressive Change Campaign Committee, who had urged Ocasio-Cortez to run for president, disputes the distinction between “progressive” and “moderate”, pointing to a dataset his team compiled from thousands of hours of 2026 campaign footage. It showed that 13 out of 13 incoming Senate Democrats campaigned against datacentres and 12 out of 13 called for limits on private equity in housing, while two-thirds of House and Senate battleground winners talked about monopoly issues.\n\nGreen said: “The distance between Annie Andrews and Adam Hamilton and Abdul El-Sayed is minimal compared to the difference between all of them collectively and Chuck Schumer. If people want to call James Talarico a moderate as he campaigns against billionaire power and talks about structural change in a way that Elizabeth Warren did in 2020, sure. Moderates are winning by adopting our issues. That’s cool. That means we really won.”\n\nJoseph Geevarghese, executive director of Our Revolution, a group born out of Sanders’ 2016 run, echoed that sentiment. In the 2026 midterms, he said, “we established that progressive messaging and progressive policy positions can win, and win big.\n\n“When Chuck Schumer and Hakeem Jeffries laid out their governing vision, it was anchored in progressive policy positions. So even if the old guard is still in leadership, they are singing out of our songbook. They are recognising that the centre of gravity has moved left.”\n\nIn Geevarghese’s view, Ocasio-Cortez’s decision could even benefit the movement. “We want the policies to be adopted by as many candidates as possible,” he said.\n\n“We actually want as many people as possible talking about how to get universal healthcare, how to expand childcare, how to raise the wage. We want to set the terms of debate. In some ways AOC’s stepping out of the race creates an opportunity for that race to the top on the issues that we care about.”\n\nSome on the left are nowcasting around for alternatives such as labor leaders such as Shawn Fain or Sarah Nelson. If there is an obvious candidate already positioning himself in the progressive lane, it is the congressman Ro Khanna of California – although opinions on his prospects vary sharply.\n\nNorman Solomon, cofounder and national director of the progressive advocacy group RootsAction, said Khanna “does check virtually every significant progressive box”. He continued: “Bernie Sanders was in single digits when he launched in 2015 and the political establishment gave him virtually no chance other than being an annoyance to Hillary Clinton.\n\n“Already after the AOC announcement, as Ro Khanna has gotten more and more media attention, the political elites and the corporate media are unfriendly, because ideologically the corporate media and certainly the Democratic party leadership in Congress are inhospitable to what Ro Khanna has to say.”\n\nBut John Zogby, an author and pollster, observed that while Khanna is “probably the only one genuinely in that lane, he doesn’t seem to have captured any traction”.\n\nZogby, who has watched Democratic primaries come and go for decades, urged patience on the left. “The name isn’t so obvious now but then it’s December. Somebody will rise, because there is a vacuum.”",
+      "summary": " Alexandria Ocasio-Cortez announced she would be running for the US Senate. Left strategists reject narrative of progressive decline. They argue that even if moderates run the party machinery, progressives have already won the battle of ideas.",
+      "retrieved_at": "2026-12-13T11:18:03.167890+00:00"
+    },
+    "https://www.aljazeera.com/sports/liveblog/2026/12/13/live-arsenal-vs-bournemouth-premier-league?traffic_source=rss": {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/13/live-arsenal-vs-bournemouth-premier-league?traffic_source=rss",
+      "title": "LIVE: Arsenal vs Bournemouth – Premier League",
+      "date": "Sun, 13 Dec 2026 11:05:33 +0000",
+      "author": "Alexander Hoad,Rohan Sharma",
+      "text": "Al Jazeera Sport’s coverage of a big weekend of football in England’s Premier League continues with live text commentary as Bournemouth make the trip to London to face defending champions Arsenal.\n\nBefore kickoff, you can hit play below to watch our full documentary and learn more about how the global game of football is run.\n\nYou can also read the latest on the crisis engulfing FIFA President Gianni Infantino in advance of the FIFA elections in March.\n\nHello, welcome and thanks for joining our live coverage of Arsenal vs Bournemouth in the English Premier League (EPL).\n\nChampions Arsenal are seeking to get back to winning ways after a six-match run without a victory – four of those were draws in their last four Premier League games.\n\nVictory today would restore a six-point cushion at the top of the table following closest-challengers Manchester City’s draw at home to Chelsea on Saturday night.\n\nBournemouth’s fine 12-match unbeaten streak came to an end last weekend and they have now suffered back-to-back defeats, but a victory here would haul them right back into the race for the Champions League.\n\nI’m Alex Hoad, and I’ll bring you the build-up, analysis and photo coverage of the day while Rohan Sharma will bring you the team news and the live text commentary of the match.",
+      "summary": " Arsenal face Bournemouth in the English Premier League on Saturday night. Arsenal are six points clear of Bourn Cherries after a six-match run without a win. Bournheim's fine 12-match unbeaten streak came to an end last weekend.",
+      "retrieved_at": "2026-12-13T11:18:13.898130+00:00"
+    },
+    "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss": {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
+      "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
+      "date": "Sun, 13 Dec 2026 10:53:09 +0000",
+      "author": "Caolán Magee",
+      "text": "Iranian Foreign Minister Abbas Araghchi has arrived in Tripoli, the first such visit to Libya in 15 years, amid a wider diplomatic push by Tehran to deepen its ties across Africa.\n\nHe will then travel to Niger for talks with officials from the Alliance of Sahel States, made up of Burkina Faso, Mali and Niger.\n\nThe diplomatic push comes during the US-Israel war on Iran as Tehran continues to restrict shipping through the Strait of Hormuz and Washington maintains a naval blockade on Iran’s ports, squeezing its economy.\n\nAnalysts said the visits reflect Tehran’s efforts to counter its international isolation by cultivating alternative trade routes and consolidating its economic and security cooperation with African countries, particularly those that have distanced themselves from Western powers.\n\nBut while Iran’s interests in Libya appear largely commercial, its engagement with the Sahel could also extend to security cooperation and access to strategic natural resources, analysts said. Here’s what we know:\n\nAraghchi arrived in Tripoli on Saturday evening for talks with Libyan officials. The foreign minister is accompanied by a delegation that includes officials in the Iranian Ministry of Foreign Affairs who handle economic diplomacy as well as representatives of the private sector and the Chamber of Commerce who will explore opportunities to expand trade and economic cooperation, our correspondent on the ground reports.\n\nSources within Libya’s internationally recognised Government of National Unity (GNU) told Al Jazeera that Araghchi is scheduled to meet acting Foreign Minister Taher al-Baour and Prime Minister Abdul Hamid Dbeibah on Sunday. He is also expected to meet Presidential Council Chairman Mohamed al-Menfi.\n\nThe last Iranian foreign minister to visit Libya was Ali Akbar Salehi in November 2011, shortly after the overthrow of longtime Libyan leader Muammar Gaddafi. War followed, and Libya has been divided between the government in Tripoli and a rival administration in the east.\n\n“In terms of security interests, Iran has been a minor actor in Libya, where Turkiye, Russia, Egypt and the UAE have all carried far more weight,” Ali Balci, a professor of international relations at Sakarya University in Turkiye, told Al Jazeera.\n\nEfforts to rebuild ties gathered momentum in 2023 when then-Libyan Foreign Minister Najla al-Mangoush visited Tehran, Iran’s embassy in Tripoli resumed operations and Iranian commercial shipping to the Libyan port of Misrata restarted after nearly a decade.\n\nIn November that year, Libyan officials held talks with Iranian diplomats over the supply of building materials and the participation of Iranian companies in Libya’s reconstruction and infrastructure development projects. In May 2024, Dbeibah met Iran’s ambassador to discuss expanding economic and medical cooperation.\n\nAraghchi’s visit also comes two months after he met al-Baour in Baghdad for talks on strengthening bilateral relations.\n\nBalci said the fact that the Iranian delegation consists of business and economic officials suggests the visit is primarily about “market needs” and “strategic resources”, which are becoming particularly important as Iran faces continued international isolation.\n\n“Commercial shipping and trade routes that are harder to sanction” are a plausible aim of the visit, he said.\n\nMeanwhile, for Libya, Balci said, closer ties with Tehran offer an opportunity to diversify its international partnerships and secure “access to cheap Iranian goods and technical services”.\n\nBut there are limits to how far the relationship could develop, particularly in the context of Iran’s war with the United States and tensions with its Arab neighbours.\n\nDuring the June 2025 war on Iran, Libya’s GNU condemned Israeli strikes on Iran and expressed concern over US attacks on Iranian nuclear facilities. However, it also condemned Iran’s attack on Qatar as a violation of international law. It targeted Al Udeid Air Base outside Doha, where US forces are also deployed.\n\n“In October, Tripoli told Tehran that it opposed Iranian attacks on Arab states. It is, therefore, unlikely to side with Iran in the wider conflict,” Balci said.\n\nAfter his visit to Tripoli, Araghchi will travel to Niger’s capital, Niamey, where he will meet senior Nigerien officials and participate in a meeting with members of the Alliance of Sahel States, according to Iran’s Mehr News Agency.\n\nThe alliance was established as a mutual defence pact in September 2023 before developing into a confederation in July 2024.\n\nAll three of its members are governed by military leaders who seized power in a series of coups and have since sought to reduce Western influence in their countries, particularly that of France, whose presence they have denounced as neocolonialism, while cultivating closer ties with Russia and China.\n\nBurkina Faso, Mali and Niger also formally withdrew from the Economic Community of West African States (ECOWAS) in January 2025, further cementing their political realignment away from the West.\n\nBalci said the Sahel states were particularly attractive diplomatic partners for Tehran because of these strained relations with Western powers. “Governments that have already broken with Washington have little to lose from receiving Iran,” he said.\n\nNiger terminated its military cooperation agreement with Washington in 2024, prompting the withdrawal of US troops from the country and the closure of US military operations at two airbases.\n\nTehran has since taken steps to deepen its relations with the region. Iran and Niger signed a cooperation agreement in April 2025. In September this year, Araghchi held talks with Burkinabe Foreign Minister Karamoko Jean-Marie Traore on the sidelines of the United Nations General Assembly in New York.\n\n“For Tehran, a meeting with all three alliance members at once is efficient diplomacy, and it shows at home and abroad that the country is not isolated,” Balci said. “Likely agreements are the standard ones in Iran’s Africa policy: trade and agriculture, health and technical cooperation and possibly security equipment such as drones.”\n\nNiger’s vast uranium deposits are another potential area of Iranian interest. In April 2024, the France-based investigative news outlet Africa Intelligence reported that Iran and Niger had been negotiating the supply of 300 tonnes of yellowcake, a concentrated form of uranium ore, in exchange for Iranian drones and surface-to-air missiles.\n\nAl Jazeera has not independently verified the report. Niger’s military authorities denied reaching a secret uranium agreement with Iran, and no delivery has been confirmed.\n\nBalci cautioned against interpreting Araghchi’s visit as an indication that a uranium deal was imminent.\n\n“With Iran’s nuclear programme at the centre of the current crisis, any such deal would carry high costs for both sides, so I would treat it as an interest and not as an expected outcome,” he said.\n\nRussia – which has expanded its military and political influence across the Sahel in recent years, notably through the Wagner Group and its successor, the Africa Corps – could also play a role in shaping Tehran’s relations with the region.\n\n“Russia matters as a facilitator and as a competitor,” Balci said, pointing to reports that Moscow had helped facilitate contacts between Tehran and Niamey over nuclear matters while also pursuing access to Niger’s uranium deposits itself.\n\n“Iran is the junior outside partner in the Sahel and will work within the space Russia leaves.”",
+      "summary": "Iranian foreign minister Abbas Araghchi has arrived in Tripoli for talks with Libyan officials. He will then travel to Niger for talks. The visit comes amid a wider diplomatic push by Tehran to deepen its ties across Africa.",
+      "retrieved_at": "2026-12-13T11:18:19.173072+00:00"
+    },
+    "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss": {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss",
+      "title": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
+      "date": "Sun, 13 Dec 2026 10:42:33 +0000",
+      "author": "Heba Habib",
+      "text": "China, the world’s biggest oil importer, has probably already burned through its peak oil demand, according to its largest refiner.\n\nSinopec’s research arm said this week that Chinese oil consumption most likely peaked in 2025 and is set to fall by a record 8 percent this year. It had previously expected the peak in 2026 or 2027.\n\nThat China’s oil demand was about to peak was known, analysts suggest. “China has been trying to reduce its reliance on oil for decades,” Shaun Rein, founder and managing director of the China Market Research Group, told Al Jazeera.\n\nStill, the forecast raises hard questions for the countries that sell China its oil, from Saudi Arabia and Iraq to Russia and Brazil, as well as for Iran, whose sales to China have been cut off this year, and Venezuela, whose supplies have fluctuated through 2026.\n\nHere is what we know.\n\nWang Pei, deputy general manager at Sinopec’s Economics and Development Research Institute, told the Reuters news agency last week that the company’s view had shifted within a year.\n\n“Last year, we still thought China’s oil consumption would peak in 2026 or 2027, but this year we are fairly certain that it already peaked in 2025,” Wang said.\n\nThe institute, effectively Sinopec’s in-house think tank, expects China’s oil use to fall to about 716 million tonnes in 2026. It forecasts a small rebound to about 720 million tonnes in 2027, still below the 2025 level.\n\nThe sharpest falls are in road fuels. Sinopec projects petrol consumption to drop by 9.8 percent this year and diesel by 11.9 percent, and says neither will return to 2025 levels. Jet fuel is the only transport fuel still growing, by a forecast 1.3 percent.\n\nWang linked the drop to the US-Israel war on Iran, which began on February 28 and sent crude oil prices soaring as shipping through the Strait of Hormuz was disrupted. High fuel prices pushed more Chinese drivers towards electric vehicles.\n\n“Every crisis accelerates the decline in oil demand, and this one is no exception,” Wang said.\n\nThe forecast follows a similar warning in August, when Sinopec chairman Hou Qijun told analysts in Hong Kong that Chinese demand had “very likely” peaked in 2025.\n\nThomas W O’Donnell, a Berlin, Germany-based energy and geopolitics strategist, however, told Al Jazeera he would take the forecast “with a grain of salt”.\n\nHe pointed to the United States, where oil consumption was said to have peaked in the early 2000s. Demand then fell during the 2008-09 financial crisis and the COVID-19 pandemic, but by last year it was “basically back up to the record consumption” of the early 2000s, he said.\n\n“I suspect that something similar is going on in China,” O’Donnell said, adding that Chinese economic activity has not fully recovered from the pandemic.\n\nChina has been the engine of global oil demand growth for most of this century, and it remains the world’s largest crude importer.\n\nIt bought a record 11.6 million barrels per day (bpd) of crude in 2025, according to the US Energy Information Administration (EIA). Much of that went into strategic stockpiles while prices were at their lowest since 2020.\n\nThat changed after the war began. China’s imports fell to 8.1 million bpd in the second quarter of 2026, one-third lower than in the first quarter. The EIA said lower Chinese demand helped soften the rise in global prices.\n\nRein said the slowdown is the result of long-term policy, not just the war. He said China has installed about 2.5 terawatts of solar, hydro and wind capacity, and has added five times as much wind power as the US this year.\n\n“The big thing is that right now about 60 to 70 percent of new auto sales are actually new energy vehicles, so they’re not using ICE engines any more,” he said, using the acronym for internal combustion engines.\n\n“This is a big move by China to reduce pollution and reduce reliance on imports of oil from other countries.”\n\nRein said both those motives run deep.\n\nSmog in Beijing and other cities in 2012 and 2013 was so severe, he said, that “people were angry and questioning the legitimacy” of the Communist Party of China. President Xi Jinping made pollution one of his first targets after taking power in late 2012.\n\nEnergy security is the other driver. “I think there’s a real fear in China about having too many of their supply chains be at risk from American sanctions or American warmongering,” Rein said.\n\nO’Donnell, however, cautioned that there is “hype” around China as an “electro-state”. He said oil fuels about 91 to 92 percent of transport worldwide, down from about 96 percent in the mid-1970s.\n\nBy his estimate, oil fuels about 88 percent of China’s transport, only four or five percentage points below the global average.\n\n“For all the efforts China has made, it perhaps has only led to a decrease in oil consumption of 4 or 5 percent,” he said.\n\nRussia, Saudi Arabia and Iraq have been China’s three biggest suppliers in recent years, with Iran supplying large volumes indirectly, often through Malaysia. The war has redrawn that map.\n\nRussia, which delivers some of its crude by pipeline and so avoids Gulf shipping lanes, has strengthened its position as China’s top supplier. Brazil has also gained ground. Iraq’s sales fell steeply after the US-Israel war on Iran started, when Hormuz traffic was disrupted, before recovering.\n\nIran has been shut out. It has not loaded a crude cargo ship since late August, according to the analytics firm Kpler, under a US naval blockade that resumed in mid-July. Rein estimated that Iran had accounted for about 11 percent of China’s oil needs before the war.\n\nVenezuelan supplies to China also dried up after US forces seized President Nicolas Maduro in Caracas on January 3. Rein said Venezuela accounted for only about 2 percent of China’s needs, “but it’s still an issue”. China is now expected to soon receive its first shipment of Venezuelan oil since Maduro’s ouster.\n\nO’Donnell said China has for years alternated between favouring Saudi Arabia and Russia, “playing them off against each other for price” to avoid depending too heavily on either.\n\nHe said Iran sent roughly 2 million bpd, almost all of its oil exports, to China before the war. With no deal between Washington and Tehran in sight, he expects that to leave “a hole in the market at a couple million barrels” for other producers to fill.\n\nPeak demand does not mean China will stop buying soon. Two factors are likely to keep its imports high for some time: stockpiling and refining.\n\nChina’s purchases have already bounced back. Imports rose to about 12.3 million bpd in November, close to pre-war levels, from a low of 7.15 million bpd in June. The consultancy Energy Aspects expects China to have added more than 880,000 bpd to its stocks in November.\n\n“Even if we’ve hit peak oil, China’s going to continue to keep buying oil to put into the stockpiling and for reserves,” Rein said. “It’s still an important part of the economy. You still have a lot of older cars, especially that still use gasoline.”\n\nHe said reserves also give Beijing “better national security” at a time when it wants to “de-risk from the global energy markets”.\n\nThe second factor is refining. China has the world’s largest refining capacity, and its refiners can turn imported crude into fuels and petrochemicals for sale abroad, even as demand at home falls.\n\nRein said that is part of a wider strategy. “China wants to control the top of the value chain in all natural resources,” he said, citing rare earths, copper, lithium, ferrochrome and oil. “That gives them power over other nations.”\n\nRein noted that China exported fuel to the Philippines and other countries at the height of the US-Israel war on Iran, when many ran short. “They’re viewed as a good player for exporting,” he said.\n\nThere are limits, though. Beijing controls fuel exports through a quota system and temporarily banned them earlier this year to protect domestic supply. The bank Goldman Sachs expects China to keep capping fuel exports.\n\nO’Donnell, however, said China could face challenges in its bid to become a major fuel exporter. He said its exports of refined products are “essentially an order of magnitude less” than those of Russia, the US or India have been, and that it would face stiff competition from Indian refiners.\n\nAs Gulf refineries gradually come back online into 2027, he said, “the opportunities for China to do that would not be great”.\n\nIn the short term, stockpiling and refining may cushion the blow for exporters. In the long term, a shrinking Chinese market leaves a gap that no other single buyer can fill.\n\nO’Donnell said exporters are unlikely to feel the pinch soon. Beyond Iran’s lost barrels, he said, US President Donald Trump could reimpose sweeping sanctions on Russian oil, championed by Senators Lindsey Graham and Richard Blumenthal, if efforts to end the Ukraine war fail.\n\nThose measures could cut Russian oil exports “almost completely”, he said. “The other producers, I think, over the next two, three years probably won’t be hurting for market.”\n\nBut the market is already oversupplied. “There was a glut before the Iran war,” he said, and now that crude is flowing at roughly pre-war levels, “the glut returns”.\n\nIf China’s imports fell significantly for a sustained period, O’Donnell said, that would push oil prices down everywhere, even with Iranian crude off the market.\n\n“If China gets a cold or sneezes, the world gets a cold,” he said — a play on the saying that has historically been used for the US economy.\n\nLower prices would hit the Gulf states hardest as they try to recover from the war and build their economies, he said. “That would have a major impact.”\n\nRein took a longer view, warning that the shift may not stop at China’s borders. As Chinese carmakers export electric vehicles around the world, he said, producers “need to understand that it might become peak oil not just in China, but the rest of the world”.\n\nSome “Middle Eastern countries could run into serious problems 20 to 30 years from now if they don’t have new drivers for economic growth”, Rein said.\n\nBut Rein does not expect Beijing’s interest in the Gulf to fade along with its oil demand. China wants a stable Middle East and Africa to secure access to other commodities, he said, and sees the region as a “bulwark against American hegemony”.\n\n“It’s not just about oil,” Rein said. “They’re going to continue to invest and build up relations with the Middle East.”\n\nChina’s buying power already shapes global oil prices. When its imports fell by a third in the second quarter of 2026, the EIA said, the drop helped soften the price spike caused by the war.\n\nA lasting fall in Chinese demand could keep prices lower for longer, easing costs for importing countries while squeezing the producers’ budgets.\n\nRein argued that the shift away from oil is also strengthening Beijing’s hand against Washington. Less dependence on imported crude leaves China less exposed to US sanctions and naval power, while its grip on refining and clean energy supply chains gives it leverage over other nations.\n\nHe said China is increasingly seen as “the steady, stable trade partner” in Asia and the Middle East, and that it helped countries short of fuel during the war.\n\nHe said some Gulf partners now want closer ties with Beijing to offset unpredictable US decision-making, and argued that Washington has been “making mistake after mistake strategically” for a long time.",
+      "summary": " China's oil consumption most likely peaked in 2025, analysts say. China's demand has already burned through its peak oil demand, analysts said. Iran has been shut out since late August, under a US naval blockade that resumed in mid-July.",
+      "retrieved_at": "2026-12-13T11:18:24.258371+00:00"
+    },
+    "https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira?traffic_source=rss": {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira?traffic_source=rss",
+      "title": "UFC 335: Diego Lopes wins ‘BMF’ title with 58-second KO of Charles Oliveira",
+      "date": "Sun, 13 Dec 2026 10:39:11 +0000",
+      "author": "",
+      "text": "Mexico’s Diego Lopes won the UFC’s symbolic BMF title in stunning fashion in Las Vegas, knocking out defending champion Charles Oliveira of Brazil just 58 seconds into Round 1 of the UFC 335 main event.\n\nLopes (29-8 MMA), moving up from featherweight for the lightweight showdown, landed seven of 10 significant strikes and dropped Oliveira with a decisive left hook, ending the bout on Saturday night inside a minute.\n\n“Everyone knows my name now,” Lopes, 31, said afterwards. “I have a lot of respect for Charles. I think, now, my name in the lightweight division is in a good position.”\n\nThe 37-year-old Olivera (37-12-0, 1 NC MMA), a former lightweight champion, has gone 2-2 in his last four bouts.\n\nFormer two-division UFC champion Alex Pereira of Brazil (14-4) earned his first heavyweight victory, knocking out Sergei Pavlovich of Russia (21-4) at 2:28 of Round 2 in the UFC 335 co-main event.\n\nPereira, who fell to Ciryl Gane of France in his divisional debut in June for the interim heavyweight title, scored the bout’s lone knockdown and edged Pavlovich 28-25 on significant strikes before forcing the stoppage.\n\n“This is perfect,” Pereira, 39, said of a potential rematch with Gane.\n\nFormer two-time UFC flyweight champion Brandon Moreno of Mexico (25-10-2) defeated Charles Johnson (20-10) by unanimous decision (29-28, 29-28, 29-28). Moreno leaned on volume striking and an aggressive pace to outwork Johnson across three rounds, out striking him 99-56 in significant strikes (105-81 total) while securing three takedowns.\n\nIn catchweight action, Jared Gordon (22-10-0, 1 NC) earned a unanimous decision victory over fellow veteran King Green (36-19-1, 1 NC) in their short-notice rematch, sweeping all three judges’ scorecards 29-27. Gordon landed 101 total strikes and three takedowns to overcome a 47-40 deficit in significant strikes after Green lost a point for an eye poke.\n\nOpening the UFC 335 main card, rising light heavyweight prospect Damian Pinas of Aruba (12-1) delivered a dominant first-round knockout of short-notice Chile UFC newcomer Chris Ewert (9-3) at 2:31.\n\nPinas, who entered having finished each of his previous 11 professional victories inside eight minutes – including three straight first-round UFC knockouts – unloaded a series of combinations that dropped Ewert before capitalising with follow-up strikes to force the stoppage.\n\nThe event marked the UFC’s 43rd event of the year, its final installment. A five-week hiatus follows before a Fight Night event from Dallas, Texas, kicks off next year’s schedule from the American Airlines Center.",
+      "summary": " Diego Lopes wins UFC 335 main event in Las Vegas by knocking out defending champion Charles Oliveira. Former two-division UFC champion Alex Pereira of Brazil earned his first heavyweight victory. Former flyweight champion Brandon Moreno defeated Charles Johnson (20-10) by unanimous decision (29-28, 29-28) Jared Gordon",
+      "retrieved_at": "2026-12-13T11:18:29.234847+00:00"
+    },
+    "https://thehill.com/homenews/campaign/6276161-jon-ossoff-ga-senate-reelection/": {
+      "source": "The Hill",
+      "link": "https://thehill.com/homenews/campaign/6276161-jon-ossoff-ga-senate-reelection/",
+      "title": "Democrats push Jon Ossoff toward a 2028 presidential run",
+      "date": "Sun, 13 Dec 2026 11:00:00 +0000",
+      "author": "Amie Parnes",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-13T11:25:00.442104+00:00"
+    },
+    "https://thehill.com/homenews/house/6276283-progressives-face-setbacks-ocasio-cortez-van-hollen/": {
+      "source": "The Hill",
+      "link": "https://thehill.com/homenews/house/6276283-progressives-face-setbacks-ocasio-cortez-van-hollen/",
+      "title": "Progressives face reckoning after string of political setbacks",
+      "date": "Sun, 13 Dec 2026 11:00:00 +0000",
+      "author": "Sarah Fortinsky",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-13T11:25:05.137385+00:00"
+    },
+    "https://thehill.com/homenews/senate/6276185-democrats-eye-new-victories/": {
+      "source": "The Hill",
+      "link": "https://thehill.com/homenews/senate/6276185-democrats-eye-new-victories/",
+      "title": "Why Democrats walked away from a bigger year-end spending deal",
+      "date": "Sun, 13 Dec 2026 11:00:00 +0000",
+      "author": "Sarah Davis",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-13T11:25:09.696764+00:00"
+    },
+    "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory": {
+      "source": "France 24",
+      "link": "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory",
+      "title": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
+      "date": "Sun, 13 Dec 2026 11:15:34 GMT",
+      "author": "FRANCE 24",
+      "text": "Your personal data, your options, our responsibility\nWe and our partners use cookies or similar technologies to access and store non-sensitive information such as your IP address.\nThe processing of your personal data allows us, for example, to improve your user experience, monitor audience ratings, offer social networks features, or display personalized advertisements.\nBy clicking \"Accept\", you consent to the use of cookies or similar technologies by France Médias Monde and its partners.\nYou can change your choice or withdraw your consent anytime by clicking \"Customize\" below or the \"Manage my privacy settings\" link available in the menu.\nSee our 229 partners\nWe and our partners do the following data processing based on your consent:store and/or access information on a device, personalised advertising and content, advertising and content measurement, audience research and services development\n\nFrom Hezbollah supporters blocking major roads in and around Beirut to heavy rains and floods in Ecuador, the Israeli parliament voting on a new government and a blast in Serbia that killed hundreds, FRANCE 24 looks back at some of the week’s most striking images.\n\nIssued on: 13/12/2026 - 12:15\n\nKEYWORDS FOR THIS ARTICLE",
+      "summary": " France Médias Monde and its partners use cookies or similar technologies to access and store non-sensitive information such as your IP address. You can change your choice or withdraw your consent anytime by clicking \"Customize\" below or the \"Manage my privacy settings\" link available in the menu.",
+      "retrieved_at": "2026-12-13T11:26:16.711694+00:00"
+    },
+    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/virat-kohli-scripts-history-breaks-sachin-tendulkars-two-major-records-with-a-century-against-sri-lanka/articleshow/136699397.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/virat-kohli-scripts-history-breaks-sachin-tendulkars-two-major-records-with-a-century-against-sri-lanka/articleshow/136699397.cms",
+      "title": "Virat Kohli breaks Tendulkar's two major records with a century against Sri Lanka",
+      "date": "Sun, 13 Dec 2026 16:37:13 +0530",
+      "author": "HIJAM RAJU SINGH",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": " ToI community guidelines are a form of community service. The community service is a form for the community of people who volunteer for the service.",
+      "retrieved_at": "2026-12-13T11:26:25.024077+00:00"
+    },
+    "https://timesofindia.indiatimes.com/city/udaipur/20-year-old-stabbed-to-death-in-udaipur-road-rage-protests-erupt-markets-shut-stones-hurled/articleshow/136698912.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/city/udaipur/20-year-old-stabbed-to-death-in-udaipur-road-rage-protests-erupt-markets-shut-stones-hurled/articleshow/136698912.cms",
+      "title": "20-year-old stabbed to death in Udaipur road rage; protests erupt",
+      "date": "Sun, 13 Dec 2026 16:10:51 +0530",
+      "author": "ANJALI SINGH",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-13T11:26:30.907964+00:00"
+    },
+    "https://timesofindia.indiatimes.com/technology/tech-news/michael-dell-elon-musk-and-other-tech-executives-reply-on-anthropic-cofounder-tom-browns-donation-announcement-to-nearly-20-million-children/articleshow/136696746.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/technology/tech-news/michael-dell-elon-musk-and-other-tech-executives-reply-on-anthropic-cofounder-tom-browns-donation-announcement-to-nearly-20-million-children/articleshow/136696746.cms",
+      "title": "Michael Dell, Elon Musk and other techies reply to Anthropic cofounder’s donation",
+      "date": "Sun, 13 Dec 2026 13:28:24 +0530",
+      "author": "TOI TECH DESK",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": " ToI community guidelines are a form of community service. The community service is a form for the community of people who volunteer for the service.",
+      "retrieved_at": "2026-12-13T11:26:36.252891+00:00"
+    },
+    "https://timesofindia.indiatimes.com/india/dgca-asks-airlines-to-strengthen-it-backup-systems-report-major-outages-within-2-hours/articleshow/136697977.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/india/dgca-asks-airlines-to-strengthen-it-backup-systems-report-major-outages-within-2-hours/articleshow/136697977.cms",
+      "title": "DGCA asks airlines to strengthen IT backup systems, report major outages within 2 hours",
+      "date": "Sun, 13 Dec 2026 15:00:52 +0530",
+      "author": "TRISHA MAHAJAN",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": " ToI community guidelines are a form of community service. The community service is a form for the community of people who volunteer for the service.",
+      "retrieved_at": "2026-12-13T11:26:41.321058+00:00"
+    },
+    "https://www.japantimes.co.jp/news/2026/12/13/japan/politics/china-vice-premier-japan-militarism/": {
+      "source": "Japan Times",
+      "link": "https://www.japantimes.co.jp/news/2026/12/13/japan/politics/china-vice-premier-japan-militarism/",
+      "title": "China will not allow Japanese militarism revival: vice premier",
+      "date": "Sun, 13 Dec 2026 18:24:00 +0900",
+      "author": "No Author",
+      "text": "BEIJING – China will never allow the revival of Japanese militarism, Chinese Vice Premier Liu Guozhong said in an address at a memorial ceremony marking the 89th anniversary of the Nanjing incident perpetrated by the former Imperial Japanese Army on Sunday.\n\nThe remark was an apparent warning against the administration of Prime Minister Sanae Takaichi, which is working to strengthen the country’s defense capabilities.\n\nAddressing the ceremony held in Nanjing in the eastern China province of Jiangsu, Liu also said that the harmful influence of militarism still persists and is spreading covertly.\n\nHe criticized right wing forces for denying Japan’s past aggression and even trying to glorify it, and stressed that new militarism must be firmly suppressed. China has accused the Takaichi administration of pursuing what it calls “new militarism.”\n\nChina designated Dec. 13, when the incident broke out in 1937, as a national day of mourning in 2014 and has held an annual memorial ceremony since then. Chinese President Xi Jinping has not attended the ceremony since 2017.\n\nThe Japanese Embassy in Beijing urged Japanese nationals living in the country to remain vigilant, saying that they need to be particularly cautious about growing anti-Japanese sentiment.",
+      "summary": "Chinese Vice Premier Liu Guozhong said in an address at a memorial ceremony marking the 89th anniversary of the Nanjing incident. Liu said the harmful influence of militarism still persists and is spreading covertly.",
+      "retrieved_at": "2026-12-13T11:27:37.401902+00:00"
+    },
+    "https://www.scmp.com/news/hong-kong/society/article/3377896/lonely-tired-and-confiding-ai-youngsters-struggle-sleep-isolation": {
+      "source": "South China Morning Post",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3377896/lonely-tired-and-confiding-ai-youngsters-struggle-sleep-isolation",
+      "title": "Lonely, tired and confiding in AI: youngsters struggle with sleep, isolation",
+      "date": "Sun, 13 Dec 2026 11:17:50 +0000",
+      "author": "Roetta Wang",
+      "text": "Survey finds 49 per cent of young people in Hong Kong feel socially isolated and 75 per cent are short on sleep, with many saying they have lost control over their lives\n\nNearly half of Hong Kong youngsters feel lonely while three in four say they do not get enough sleep, a large-scale survey has found.\n\nThe survey, released by the Chinese YMCA of Hong Kong on Sunday, found that 49.2 per cent of respondents sometimes or often felt socially isolated. Some said they lacked companionship, felt ignored or had no one to confide in.\n\nOverall, 76.4 per cent said they were short on sleep. Some 43.8 per cent said they stayed up late by choice despite being able to go to bed earlier and six in 10 spent more than 30 minutes on electronic devices in the hour before bedtime.",
+      "summary": "Survey finds 49 per cent of young people in Hong Kong feel socially isolated. 75 per cent are short on sleep, with many saying they have lost control over their lives. Three in four say they do not get enough sleep, survey finds.",
+      "retrieved_at": "2026-12-13T11:27:43.288831+00:00"
     }
   }
 }
