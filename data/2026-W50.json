@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "count": 5460,
+  "count": 5475,
   "articles": {
     "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss": {
       "source": "BBC World",
@@ -2880,7 +2880,7 @@
       "author": "Eli Tan, Christina Shaman, Chris Whitworth, David Jouppi and Rylan Scherer",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:27:21.043365+00:00"
+      "retrieved_at": "2026-12-13T10:44:28.084955+00:00"
     },
     "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html": {
       "source": "NYT Tech",
@@ -2910,7 +2910,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:27:25.680553+00:00"
+      "retrieved_at": "2026-12-13T10:44:32.100759+00:00"
     },
     "https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang/heres-the-latest": {
       "source": "NYT Tech",
@@ -6510,7 +6510,7 @@
       "author": "Martin Rowson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:28:42.823609+00:00"
+      "retrieved_at": "2026-12-13T10:45:02.247417+00:00"
     },
     "https://www.theguardian.com/us-news/2026/dec/08/what-counts-as-a-measles-death-us-group-says-state-officials-should-make-the-call": {
       "source": "Guardian Health",
@@ -7040,7 +7040,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:28:54.778191+00:00"
+      "retrieved_at": "2026-12-13T10:45:13.883003+00:00"
     },
     "https://cnn.it/411KYN7": {
       "source": "CNN World",
@@ -7080,7 +7080,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:28:59.362850+00:00"
+      "retrieved_at": "2026-12-13T10:45:18.431833+00:00"
     },
     "https://www.cnn.com/2023/04/03/politics/chinese-spy-balloon/index.html": {
       "source": "CNN World",
@@ -7930,7 +7930,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:29:05.174756+00:00"
+      "retrieved_at": "2026-12-13T10:45:24.377006+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/apple-wireless-charging/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7940,7 +7940,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:29:09.917491+00:00"
+      "retrieved_at": "2026-12-13T10:45:29.024708+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/india-h1b-visa-trump-nandan-nilekani/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7950,7 +7950,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:29:14.148998+00:00"
+      "retrieved_at": "2026-12-13T10:45:33.068240+00:00"
     },
     "http://money.cnn.com/2017/02/13/pf/taxes/switzerland-tax-referendum-vote/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7960,7 +7960,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:29:18.249142+00:00"
+      "retrieved_at": "2026-12-13T10:45:37.226189+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/stocks-all-time-highs-donald-trump-janet-yellen-fed/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7970,7 +7970,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:29:22.434272+00:00"
+      "retrieved_at": "2026-12-13T10:45:41.285775+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/apple-stock-record/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7980,7 +7980,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:29:26.807706+00:00"
+      "retrieved_at": "2026-12-13T10:45:45.351104+00:00"
     },
     "http://money.cnn.com/2017/02/13/news/economy/nafta-canada-trudeau-trump-mexico/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -7990,7 +7990,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:29:31.172145+00:00"
+      "retrieved_at": "2026-12-13T10:45:49.450842+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/verizon-stock-unlimited-data-plan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8000,7 +8000,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:29:35.414899+00:00"
+      "retrieved_at": "2026-12-13T10:45:53.495279+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/oil-prices-opec-deal/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8010,7 +8010,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:29:39.588901+00:00"
+      "retrieved_at": "2026-12-13T10:45:57.586887+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/tesla-uae-elon-musk/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8020,7 +8020,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:29:43.911894+00:00"
+      "retrieved_at": "2026-12-13T10:46:01.740852+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/uber-ola-india-pranay-jivrajka/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8030,7 +8030,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:29:48.042950+00:00"
+      "retrieved_at": "2026-12-13T10:46:05.811357+00:00"
     },
     "http://money.cnn.com/2017/02/11/media/fake-news-apple-ceo-tim-cook/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8040,7 +8040,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:29:52.282956+00:00"
+      "retrieved_at": "2026-12-13T10:46:09.844609+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/companies/trump-brand-sears-kmart/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8050,7 +8050,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:29:56.628433+00:00"
+      "retrieved_at": "2026-12-13T10:46:14.002802+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/thailand-bamboo-cassava-packaging-universal-biopack/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8060,7 +8060,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:30:00.788847+00:00"
+      "retrieved_at": "2026-12-13T10:46:18.045296+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/companies/nike-equality-lebron-serena/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8070,7 +8070,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:30:04.947084+00:00"
+      "retrieved_at": "2026-12-13T10:46:22.059729+00:00"
     },
     "http://money.cnn.com/2017/02/12/media/lego-batman-movie-steven-mnuchin/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8080,7 +8080,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:30:09.165022+00:00"
+      "retrieved_at": "2026-12-13T10:46:26.096956+00:00"
     },
     "http://money.cnn.com/2017/02/08/news/economy/greece-imf-bailout-eurozone/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8090,7 +8090,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:30:13.332103+00:00"
+      "retrieved_at": "2026-12-13T10:46:30.173030+00:00"
     },
     "http://money.cnn.com/2017/02/12/technology/verizon-unlimited-data-plan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8100,7 +8100,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:30:17.979472+00:00"
+      "retrieved_at": "2026-12-13T10:46:34.226617+00:00"
     },
     "http://money.cnn.com/2017/02/10/news/economy/visa-ban-rural-doctor-shortage/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8110,7 +8110,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:30:22.234457+00:00"
+      "retrieved_at": "2026-12-13T10:46:38.403517+00:00"
     },
     "http://money.cnn.com/2017/02/10/investing/stocks-united-states-trump-europe-china-japan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -8120,7 +8120,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:30:26.594436+00:00"
+      "retrieved_at": "2026-12-13T10:46:42.553032+00:00"
     },
     "http://edition.cnn.com/2008/TECH/space/12/04/nasa.mars.delay/index.html?eref=edition_space": {
       "source": "CNN Space",
@@ -8150,7 +8150,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:30:31.370078+00:00"
+      "retrieved_at": "2026-12-13T10:46:47.239619+00:00"
     },
     "http://edition.cnn.com/2008/TECH/space/11/26/aliens.tarter/index.html?eref=edition_space": {
       "source": "CNN Space",
@@ -8510,7 +8510,7 @@
       "author": "Chris Alcantara, Eric Lau, Nick Mourtoupalas",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:23.293830+00:00"
+      "retrieved_at": "2026-12-13T10:48:35.992340+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/07/schumer-goes-out-top-unlike-many-aging-leaders/": {
       "source": "WashPost Politics",
@@ -12940,7 +12940,7 @@
       "author": "Craft Prospect",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:34:42.111055+00:00"
+      "retrieved_at": "2026-12-13T10:51:01.473581+00:00"
     },
     "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/": {
       "source": "Space News",
@@ -12950,7 +12950,7 @@
       "author": "AdaCore",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:34:46.130221+00:00"
+      "retrieved_at": "2026-12-13T10:51:05.489138+00:00"
     },
     "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/": {
       "source": "Space News",
@@ -12960,7 +12960,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:34:50.107627+00:00"
+      "retrieved_at": "2026-12-13T10:51:09.488811+00:00"
     },
     "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/": {
       "source": "Space News",
@@ -12970,7 +12970,7 @@
       "author": "Terran Orbital",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:34:54.068268+00:00"
+      "retrieved_at": "2026-12-13T10:51:13.509195+00:00"
     },
     "https://spacenews.com/basalt-space-why-were-here/": {
       "source": "Space News",
@@ -12980,7 +12980,7 @@
       "author": "Basalt Space",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:34:58.109057+00:00"
+      "retrieved_at": "2026-12-13T10:51:17.507051+00:00"
     },
     "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/": {
       "source": "Space News",
@@ -12990,7 +12990,7 @@
       "author": "Terran Orbital",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:35:02.078437+00:00"
+      "retrieved_at": "2026-12-13T10:51:21.482506+00:00"
     },
     "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/": {
       "source": "Space News",
@@ -13000,7 +13000,7 @@
       "author": "Osom Studio",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:35:06.021211+00:00"
+      "retrieved_at": "2026-12-13T10:51:25.488570+00:00"
     },
     "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/": {
       "source": "Space News",
@@ -28170,7 +28170,7 @@
       "author": "Amy Harmon",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:27:40.534207+00:00"
+      "retrieved_at": "2026-12-13T10:44:41.137457+00:00"
     },
     "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html": {
       "source": "NYT Business",
@@ -31250,7 +31250,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:34:34.153455+00:00"
+      "retrieved_at": "2026-12-13T10:50:53.300796+00:00"
     },
     "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/": {
       "source": "Space News",
@@ -31260,7 +31260,7 @@
       "author": "AnySignal",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:34:38.136085+00:00"
+      "retrieved_at": "2026-12-13T10:50:57.381411+00:00"
     },
     "https://www.space.com/entertainment/space-movies-shows/spacegodzilla-strikes-earth-in-bombastic-first-trailer-for-godzilla-x-kong-supernova-video": {
       "source": "Space.com",
@@ -44260,7 +44260,7 @@
       "author": "Emmy Martin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:27:16.937076+00:00"
+      "retrieved_at": "2026-12-13T10:44:24.006938+00:00"
     },
     "https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html": {
       "source": "NYT Tech",
@@ -44310,7 +44310,7 @@
       "author": "Marina Koren",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:27:30.239084+00:00"
+      "retrieved_at": "2026-12-13T10:44:36.609042+00:00"
     },
     "https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html": {
       "source": "NYT Science",
@@ -44700,7 +44700,7 @@
       "author": "Nazaneen Ghaffar",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:28:05.279852+00:00"
+      "retrieved_at": "2026-12-13T10:44:50.521351+00:00"
     },
     "https://www.nytimes.com/2026/12/10/climate/agu-annual-meeting.html": {
       "source": "NYT Climate",
@@ -44720,7 +44720,7 @@
       "author": "Colby Smith",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:28:10.029614+00:00"
+      "retrieved_at": "2026-12-13T10:44:55.134030+00:00"
     },
     "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman": {
       "source": "NPR News",
@@ -46560,7 +46560,7 @@
       "author": "Greg Miller",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:30:44.884546+00:00"
+      "retrieved_at": "2026-12-13T10:47:00.536654+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/zelensky-addresses-relationship-with-trump-amid-russia-war-tensions/": {
       "source": "WashPost Politics",
@@ -46570,7 +46570,7 @@
       "author": "Brianna Sacks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:35.792253+00:00"
+      "retrieved_at": "2026-12-13T10:47:50.625634+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/blast-explosives-factory-serbia-kills-11-injures-1600/": {
       "source": "WashPost World",
@@ -46580,7 +46580,7 @@
       "author": "Dhruti Shah, Noah Robertson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:30:49.206056+00:00"
+      "retrieved_at": "2026-12-13T10:47:04.650839+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/rallies-worldwide-honor-jacky-liang-chinese-chef-who-was-killed-ny-subway/": {
       "source": "WashPost World",
@@ -46590,7 +46590,7 @@
       "author": "Brianna Sacks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:30:51.348067+00:00"
+      "retrieved_at": "2026-12-13T10:47:06.694480+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/israelis-take-streets-after-election-eisenkot-support-protest/": {
       "source": "WashPost World",
@@ -46600,7 +46600,7 @@
       "author": "Lior Soroka",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:30:53.434225+00:00"
+      "retrieved_at": "2026-12-13T10:47:08.693623+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/ron-prosor-tapped-new-israeli-ambassador-us-by-gadi-eisenkot/": {
       "source": "WashPost National",
@@ -46610,7 +46610,7 @@
       "author": "Lior Soroka",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:21.958822+00:00"
+      "retrieved_at": "2026-12-13T10:49:34.358633+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/car-bomb-kills-ukrainian-military-officers-kyiv/": {
       "source": "WashPost World",
@@ -46620,7 +46620,7 @@
       "author": "David   Stern, Kostiantyn Khudov",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:30:57.696242+00:00"
+      "retrieved_at": "2026-12-13T10:47:12.830575+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/holidays-declared-iran-amount-public-sector-shutdown-under-us-pressure/": {
       "source": "WashPost World",
@@ -46630,7 +46630,7 @@
       "author": "Susannah George, Setare Talebzade",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:30:59.771815+00:00"
+      "retrieved_at": "2026-12-13T10:47:14.818957+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/12/major-irregularities-were-found-taylor-farms-plant-linked-cyclospora-outbreak/": {
       "source": "WashPost World",
@@ -46640,7 +46640,7 @@
       "author": "Terrence McCoy",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:01.775705+00:00"
+      "retrieved_at": "2026-12-13T10:47:16.797237+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/uk-investigates-alleged-breach-public-figures-passport-data/": {
       "source": "WashPost World",
@@ -46650,7 +46650,7 @@
       "author": "Dhruti Shah, Maegan Vazquez",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:03.917025+00:00"
+      "retrieved_at": "2026-12-13T10:47:18.839490+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/": {
       "source": "WashPost World",
@@ -46660,7 +46660,7 @@
       "author": "Mary Ilyushina",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:06.018520+00:00"
+      "retrieved_at": "2026-12-13T10:47:20.860585+00:00"
     },
     "https://www.washingtonpost.com/world/interactive/2026/12/11/10-headlines-that-defined-stormy-four-years-under-netanyahu/": {
       "source": "WashPost World",
@@ -46670,7 +46670,7 @@
       "author": "Steve Hendrix",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:08.030848+00:00"
+      "retrieved_at": "2026-12-13T10:47:22.840604+00:00"
     },
     "https://www.washingtonpost.com/national-security/2026/12/11/military-issues-then-abruptly-rescinds-wartime-order-restricting-uniform-wear/": {
       "source": "WashPost Politics",
@@ -46680,7 +46680,7 @@
       "author": "Dan Lamothe, Alex Horton",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:15.172695+00:00"
+      "retrieved_at": "2026-12-13T10:48:28.055362+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/pope-calls-clerics-go-beyond-legal-obligations-report-abuse/": {
       "source": "WashPost World",
@@ -46690,7 +46690,7 @@
       "author": "Anthony Faiola",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:12.275724+00:00"
+      "retrieved_at": "2026-12-13T10:47:26.881712+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/israels-new-prime-minister-challenge-is-just-beginning/": {
       "source": "WashPost World",
@@ -46700,7 +46700,7 @@
       "author": "Gerry Shih",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:14.340167+00:00"
+      "retrieved_at": "2026-12-13T10:47:28.862845+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/us-embassy-closes-temporarily-after-major-missile-attack-kyiv/": {
       "source": "WashPost World",
@@ -46710,7 +46710,7 @@
       "author": "David   Stern, Kostiantyn Khudov",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:16.488591+00:00"
+      "retrieved_at": "2026-12-13T10:47:30.822517+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/punch-monkey-who-captured-hearts-around-world-dies-japan/": {
       "source": "WashPost World",
@@ -46720,7 +46720,7 @@
       "author": "Chie Tanaka",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:18.494722+00:00"
+      "retrieved_at": "2026-12-13T10:47:32.799582+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/11/israels-next-government-will-look-nothing-like-netanyahus/": {
       "source": "WashPost World",
@@ -46740,7 +46740,7 @@
       "author": "Rick Maese",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:33.697373+00:00"
+      "retrieved_at": "2026-12-13T10:47:48.631118+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/democrats-split-over-decision-pass-spending-bill-without-limits-iran-war/": {
       "source": "WashPost Politics",
@@ -46750,7 +46750,7 @@
       "author": "Noah Robertson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:37.961416+00:00"
+      "retrieved_at": "2026-12-13T10:47:52.605523+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/trump-set-arrive-florida-visit-that-will-extend-into-new-year/": {
       "source": "WashPost Politics",
@@ -46760,7 +46760,7 @@
       "author": "Katherine Doyle, Michael Birnbaum, Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:40.031972+00:00"
+      "retrieved_at": "2026-12-13T10:47:54.562530+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/vance-doubles-down-populist-agenda-republicans-try-chart-path-forward/": {
       "source": "WashPost National",
@@ -46770,7 +46770,7 @@
       "author": "Brianna Sacks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:23.952826+00:00"
+      "retrieved_at": "2026-12-13T10:49:36.393118+00:00"
     },
     "https://www.washingtonpost.com/national-security/2026/12/12/prosecutors-urge-life-sentence-luigi-mangione-calling-him-terrorist/": {
       "source": "WashPost Politics",
@@ -46780,7 +46780,7 @@
       "author": "Jeremy Roebuck",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:44.283763+00:00"
+      "retrieved_at": "2026-12-13T10:47:58.529291+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/key-house-democrat-vows-accountability-after-judges-report-pressure-deport/": {
       "source": "WashPost Politics",
@@ -46790,7 +46790,7 @@
       "author": "John Woodrow Cox",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:46.302347+00:00"
+      "retrieved_at": "2026-12-13T10:48:00.503464+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/slow-moving-senate-braces-big-class-freshmen-demanding-change/": {
       "source": "WashPost Politics",
@@ -46800,7 +46800,7 @@
       "author": "Theodoric Meyer",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:48.388298+00:00"
+      "retrieved_at": "2026-12-13T10:48:02.458742+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/will-democrats-have-any-women-candidates-2028/": {
       "source": "WashPost Politics",
@@ -46810,7 +46810,7 @@
       "author": "Alec Dent",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:50.509645+00:00"
+      "retrieved_at": "2026-12-13T10:48:04.459524+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/12/look-trumps-proposed-redesign-area-around-lincoln-memorial/": {
       "source": "WashPost Politics",
@@ -46820,7 +46820,7 @@
       "author": "Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:52.504109+00:00"
+      "retrieved_at": "2026-12-13T10:48:06.428363+00:00"
     },
     "https://www.washingtonpost.com/national-security/2026/12/11/trump-appointee-state-department-charged-with-stealing-government-data/": {
       "source": "WashPost Politics",
@@ -46830,7 +46830,7 @@
       "author": "Jeremy Roebuck",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:54.507466+00:00"
+      "retrieved_at": "2026-12-13T10:48:08.403620+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/supreme-court-hear-case-trumps-us-attorney-picks/": {
       "source": "WashPost National",
@@ -46840,7 +46840,7 @@
       "author": "Jeremy Roebuck, Justin Jouvenal",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:48.216053+00:00"
+      "retrieved_at": "2026-12-13T10:50:00.600769+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/trump-orders-accelerated-ai-effort-protect-against-cyberattacks/": {
       "source": "WashPost Politics",
@@ -46850,7 +46850,7 @@
       "author": "Cat Zakrzewski",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:58.731041+00:00"
+      "retrieved_at": "2026-12-13T10:48:12.364025+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/more-first-time-us-passport-applicants-can-now-apply-online/": {
       "source": "WashPost Politics",
@@ -46860,7 +46860,7 @@
       "author": "Andrew deGrandpre",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:00.781808+00:00"
+      "retrieved_at": "2026-12-13T10:48:14.337575+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/democrats-plan-early-move-block-trump-ballroom-key-lawmaker-says/": {
       "source": "WashPost Politics",
@@ -46870,7 +46870,7 @@
       "author": "Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:02.879371+00:00"
+      "retrieved_at": "2026-12-13T10:48:16.297662+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/rep-elect-constantino-heard-insulting-reporter-audio-released-by-newspaper/": {
       "source": "WashPost Politics",
@@ -46880,7 +46880,7 @@
       "author": "Emily Kennard",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:04.875701+00:00"
+      "retrieved_at": "2026-12-13T10:48:18.230335+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/pentagon-cant-punish-sen-mark-kelly-message-troops/": {
       "source": "WashPost National",
@@ -46890,7 +46890,7 @@
       "author": "Jeremy Roebuck, Matthew Choi",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:54.340162+00:00"
+      "retrieved_at": "2026-12-13T10:50:06.577487+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/letitia-james-says-she-wont-run-senate-democrats-clear-way-aoc/": {
       "source": "WashPost Politics",
@@ -46900,7 +46900,7 @@
       "author": "Tim Craig",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:09.023252+00:00"
+      "retrieved_at": "2026-12-13T10:48:22.154632+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/fight-over-how-fund-trumps-projects/": {
       "source": "WashPost Politics",
@@ -46910,7 +46910,7 @@
       "author": "Amber Phillips",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:11.009379+00:00"
+      "retrieved_at": "2026-12-13T10:48:24.100637+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/house-passes-farm-aid-bill-delay-federal-snap-cuts/": {
       "source": "WashPost Politics",
@@ -46920,7 +46920,7 @@
       "author": "Mariana Alfaro, Jarrell Dillard",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:13.006283+00:00"
+      "retrieved_at": "2026-12-13T10:48:26.082864+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/pete-buttigieg-quickly-sold-out-12-venues-his-17-city-book-tour/": {
       "source": "WashPost Politics",
@@ -46930,7 +46930,7 @@
       "author": "Erin Cox",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:17.149876+00:00"
+      "retrieved_at": "2026-12-13T10:48:30.040872+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/national-trust-presses-trump-administration-proposal-sell-red-cross-property/": {
       "source": "WashPost Politics",
@@ -46940,7 +46940,7 @@
       "author": "Jonathan O'Connell",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:19.167146+00:00"
+      "retrieved_at": "2026-12-13T10:48:32.018054+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/democrats-demand-doj-explain-why-tiktok-money-diverted-trump-construction-projects/": {
       "source": "WashPost Politics",
@@ -46950,7 +46950,7 @@
       "author": "Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:21.304346+00:00"
+      "retrieved_at": "2026-12-13T10:48:33.996598+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/ufo-scare-swept-dc-military-quietly-logged-sightings-too/": {
       "source": "WashPost Politics",
@@ -46960,7 +46960,7 @@
       "author": "Natalie Allison",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:25.295208+00:00"
+      "retrieved_at": "2026-12-13T10:48:37.929957+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/cook-political-report-says-2027-governor-races-red-states-are-competitive/": {
       "source": "WashPost Politics",
@@ -46970,7 +46970,7 @@
       "author": "Maegan Vazquez",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:27.439051+00:00"
+      "retrieved_at": "2026-12-13T10:48:39.920297+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/americans-want-compromise-2027-especially-trump-poll-finds/": {
       "source": "WashPost Politics",
@@ -46980,7 +46980,7 @@
       "author": "Dan Balz, Scott Clement",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:29.422224+00:00"
+      "retrieved_at": "2026-12-13T10:48:41.905745+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/11/congress-tries-cram-it-all-years-end/": {
       "source": "WashPost Politics",
@@ -47000,7 +47000,7 @@
       "author": "Christy Bieber",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:44.402175+00:00"
+      "retrieved_at": "2026-12-13T10:48:57.633678+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/": {
       "source": "WashPost National",
@@ -47010,7 +47010,7 @@
       "author": "Jarrell Dillard",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:26.009041+00:00"
+      "retrieved_at": "2026-12-13T10:49:38.363226+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/12/inside-self-driving-labs-racing-discover-new-materials/": {
       "source": "WashPost National",
@@ -47020,7 +47020,7 @@
       "author": "Rachel Brazil | Knowable Magazine",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:32.034569+00:00"
+      "retrieved_at": "2026-12-13T10:49:44.500063+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/12/hidden-homeownership-costs-catch-first-time-buyers-off-guard/": {
       "source": "WashPost Business",
@@ -47030,7 +47030,7 @@
       "author": "Natasha Etzel",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:50.551510+00:00"
+      "retrieved_at": "2026-12-13T10:49:03.533563+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/12/freezing-your-kids-credit-can-prevent-identity-theft-its-not-easy/": {
       "source": "WashPost Business",
@@ -47040,7 +47040,7 @@
       "author": "Michelle Singletary",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:52.638643+00:00"
+      "retrieved_at": "2026-12-13T10:49:05.509747+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/11/senate-rushes-avert-shutdown/": {
       "source": "WashPost Business",
@@ -47050,7 +47050,7 @@
       "author": "Jarrell Dillard, Mica Soellner",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:54.764748+00:00"
+      "retrieved_at": "2026-12-13T10:49:07.473551+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/11/fed-governor-lisa-cook-fears-firing-hearing-is-setup-prosecution/": {
       "source": "WashPost Business",
@@ -47060,7 +47060,7 @@
       "author": "Steve Thompson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:56.776134+00:00"
+      "retrieved_at": "2026-12-13T10:49:09.450885+00:00"
     },
     "https://www.washingtonpost.com/business/interactive/2026/12/11/see-how-much-more-holiday-travel-could-cost-you-this-year/": {
       "source": "WashPost National",
@@ -47080,7 +47080,7 @@
       "author": "Maegan Vazquez, Katherine Doyle, Dan Simmons",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:17.679349+00:00"
+      "retrieved_at": "2026-12-13T10:49:30.203944+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/mosque-shooting-victim-was-his-first-day-volunteer-security-guard/": {
       "source": "WashPost National",
@@ -47090,7 +47090,7 @@
       "author": "Dan Simmons, Michelle Boorstein, Maegan Vazquez",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:19.955802+00:00"
+      "retrieved_at": "2026-12-13T10:49:32.368093+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/tis-season-higher-holiday-travel-prices-find-out-how-much-more-youll-pay/": {
       "source": "WashPost National",
@@ -47100,7 +47100,7 @@
       "author": "Leslie Shapiro",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:28.050260+00:00"
+      "retrieved_at": "2026-12-13T10:49:40.337574+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/fundraiser-jacky-liangs-family-surpasses-12m-breaking-2026-records/": {
       "source": "WashPost National",
@@ -47110,7 +47110,7 @@
       "author": "Dhruti Shah",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:29.990681+00:00"
+      "retrieved_at": "2026-12-13T10:49:42.419036+00:00"
     },
     "https://www.washingtonpost.com/immigration/2026/12/12/ice-detainees-staging-hunger-strikes-protests-decry-conditions-advocates-say/": {
       "source": "WashPost National",
@@ -47120,7 +47120,7 @@
       "author": "Arelis R. Hernández",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:34.025664+00:00"
+      "retrieved_at": "2026-12-13T10:49:46.485200+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/texass-new-democratic-attorney-general-says-he-wants-depoliticize-agency/": {
       "source": "WashPost National",
@@ -47130,7 +47130,7 @@
       "author": "Molly Hennessy-Fiske",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:36.010985+00:00"
+      "retrieved_at": "2026-12-13T10:49:48.481488+00:00"
     },
     "https://www.washingtonpost.com/obituaries/2026/12/12/prodding-inspiring-mary-lynne-mcgovern-believed-student-success/": {
       "source": "WashPost National",
@@ -47140,7 +47140,7 @@
       "author": "Laura Meckler",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:38.071025+00:00"
+      "retrieved_at": "2026-12-13T10:49:50.527021+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/california-town-pounded-by-rising-pacific-ponders-when-retreat/": {
       "source": "WashPost National",
@@ -47150,7 +47150,7 @@
       "author": "Hannah Knowles",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:40.059696+00:00"
+      "retrieved_at": "2026-12-13T10:49:52.508120+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/when-supreme-court-stopped-florida-recount-making-george-w-bush-president/": {
       "source": "WashPost National",
@@ -47160,7 +47160,7 @@
       "author": "Violet Jira",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:42.054194+00:00"
+      "retrieved_at": "2026-12-13T10:49:54.504489+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/12/13-year-old-accused-stomping-man-death-sparks-calls-harsher-penalties-children/": {
       "source": "WashPost National",
@@ -47170,7 +47170,7 @@
       "author": "Amy B Wang",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:44.190846+00:00"
+      "retrieved_at": "2026-12-13T10:49:56.479099+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/11/milwaukee-police-respond-incident-near-islamic-center/": {
       "source": "WashPost National",
@@ -47180,7 +47180,7 @@
       "author": "Dan Simmons, Maegan Vazquez, Jarrett Ley, Michelle Boorstein, Tim Craig",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:46.203772+00:00"
+      "retrieved_at": "2026-12-13T10:49:58.542148+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/11/mapmaker-went-missing-century-ago-officials-say-they-found-him/": {
       "source": "WashPost National",
@@ -47190,7 +47190,7 @@
       "author": "Hannah Knowles",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:50.320657+00:00"
+      "retrieved_at": "2026-12-13T10:50:02.614398+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/11/us-decertify-10-organ-donation-groups-largest-ever-crackdown/": {
       "source": "WashPost National",
@@ -47200,7 +47200,7 @@
       "author": "Daniel Wu",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:52.343945+00:00"
+      "retrieved_at": "2026-12-13T10:50:04.592531+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/11/cdc-raises-measles-death-toll-17-resolving-contentious-debate-over-data/": {
       "source": "WashPost National",
@@ -47210,7 +47210,7 @@
       "author": "Rachel Roubein, Lena H. Sun",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:56.456329+00:00"
+      "retrieved_at": "2026-12-13T10:50:08.538828+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/10/mamdani-celebrate-new-trash-containers-with-free-tattoos/": {
       "source": "WashPost National",
@@ -47220,7 +47220,7 @@
       "author": "Ethan Beck",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:33:58.462596+00:00"
+      "retrieved_at": "2026-12-13T10:50:10.517506+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/11/study-patients-successfully-stop-treating-stage-4-breast-cancer/": {
       "source": "WashPost National",
@@ -47230,7 +47230,7 @@
       "author": "Elie Dolgin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:34:00.467300+00:00"
+      "retrieved_at": "2026-12-13T10:50:12.503742+00:00"
     },
     "https://www.washingtonpost.com/religion/2026/12/11/another-shaker-has-died-leaving-just-two-world/": {
       "source": "WashPost National",
@@ -47240,7 +47240,7 @@
       "author": "Maegan Vazquez",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:34:02.657108+00:00"
+      "retrieved_at": "2026-12-13T10:50:14.475040+00:00"
     },
     "https://www.washingtonpost.com/obituaries/2026/12/11/onetime-wunderkind-aide-democrats-capitol-hill-is-dead-45/": {
       "source": "WashPost National",
@@ -47250,7 +47250,7 @@
       "author": "Amanda Covarrubias",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:34:04.599885+00:00"
+      "retrieved_at": "2026-12-13T10:50:16.447699+00:00"
     },
     "https://www.washingtonpost.com/nation/interactive/2026/12/11/how-long-did-people-really-live-middle-ages-test-your-knowledge/": {
       "source": "WashPost National",
@@ -49530,7 +49530,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:34:22.063278+00:00"
+      "retrieved_at": "2026-12-13T10:50:41.157209+00:00"
     },
     "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/": {
       "source": "Space News",
@@ -49540,7 +49540,7 @@
       "author": "Sandra Erwin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:34:26.135154+00:00"
+      "retrieved_at": "2026-12-13T10:50:45.238814+00:00"
     },
     "https://spacenews.com/a-new-test-for-space-force-acquisition/": {
       "source": "Space News",
@@ -49550,7 +49550,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:34:30.106801+00:00"
+      "retrieved_at": "2026-12-13T10:50:49.239671+00:00"
     },
     "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14": {
       "source": "Space.com",
@@ -51530,7 +51530,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:35:19.593656+00:00"
+      "retrieved_at": "2026-12-13T10:51:44.461072+00:00"
     },
     "https://thehill.com/homenews/campaign/6277077-moskowitz-considers-florida-senate-run/": {
       "source": "The Hill",
@@ -51540,7 +51540,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:35:23.990303+00:00"
+      "retrieved_at": "2026-12-13T10:51:48.984623+00:00"
     },
     "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/": {
       "source": "The Hill",
@@ -51550,7 +51550,7 @@
       "author": "Caroline Vakil",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:35:28.880416+00:00"
+      "retrieved_at": "2026-12-13T10:51:53.682430+00:00"
     },
     "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/": {
       "source": "The Hill",
@@ -51560,7 +51560,7 @@
       "author": "Julia Mueller",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:35:33.412040+00:00"
+      "retrieved_at": "2026-12-13T10:51:58.829435+00:00"
     },
     "https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/": {
       "source": "The Hill",
@@ -51570,7 +51570,7 @@
       "author": "Julia Mueller",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:35:38.240885+00:00"
+      "retrieved_at": "2026-12-13T10:52:03.504916+00:00"
     },
     "https://thehill.com/homenews/administration/6277037-vance-criticizes-school-tablets/": {
       "source": "The Hill",
@@ -51580,7 +51580,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:35:42.952263+00:00"
+      "retrieved_at": "2026-12-13T10:52:08.484443+00:00"
     },
     "https://thehill.com/homenews/administration/6277003-vance-declares-end-globalism/": {
       "source": "The Hill",
@@ -51590,7 +51590,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:35:47.910700+00:00"
+      "retrieved_at": "2026-12-13T10:52:13.297425+00:00"
     },
     "https://thehill.com/video-clips/sunday-shows/6276940-sunday-shows-congress-agenda-trump-g20/": {
       "source": "The Hill",
@@ -51600,7 +51600,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:35:52.888611+00:00"
+      "retrieved_at": "2026-12-13T10:52:17.821082+00:00"
     },
     "https://thehill.com/homenews/administration/6276512-live-trump-army-navy-government-shutdown/": {
       "source": "The Hill",
@@ -51610,7 +51610,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:35:57.594041+00:00"
+      "retrieved_at": "2026-12-13T10:52:22.803406+00:00"
     },
     "https://thehill.com/policy/technology/6276943-bill-gates-weekly-cyberattacks-nightmare-scenario/": {
       "source": "The Hill",
@@ -51620,7 +51620,7 @@
       "author": "Suryatapa Chakraborty",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:36:02.310580+00:00"
+      "retrieved_at": "2026-12-13T10:52:27.545301+00:00"
     },
     "https://thehill.com/homenews/education/6272500-public-school-closures-local-economy/": {
       "source": "The Hill",
@@ -51630,7 +51630,7 @@
       "author": "Lexi Lonas Cochran",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:36:07.497290+00:00"
+      "retrieved_at": "2026-12-13T10:52:32.408862+00:00"
     },
     "https://thehill.com/homenews/house/6265873-live-results-louisiana-house-runoff-firment-moore/": {
       "source": "The Hill",
@@ -51640,7 +51640,7 @@
       "author": "The Hill Staff",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:36:11.931572+00:00"
+      "retrieved_at": "2026-12-13T10:52:37.446644+00:00"
     },
     "https://thehill.com/homenews/house/6265872-live-results-louisana-house-runoff-miguez-banks/": {
       "source": "The Hill",
@@ -51650,7 +51650,7 @@
       "author": "The Hill Staff",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:36:16.635050+00:00"
+      "retrieved_at": "2026-12-13T10:52:42.070464+00:00"
     },
     "https://thehill.com/homenews/administration/6276903-trump-thanks-xi-for-helping-jacky-liangs-family-travel-to-us-for-funeral/": {
       "source": "The Hill",
@@ -51660,7 +51660,7 @@
       "author": "Ford McCracken",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:36:21.285417+00:00"
+      "retrieved_at": "2026-12-13T10:52:46.575108+00:00"
     },
     "https://thehill.com/opinion/international/6273680-trump-xi-summit-wrongful-detention/": {
       "source": "The Hill",
@@ -51670,7 +51670,7 @@
       "author": "Elizabeth Richards, opinion contributor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:36:25.793653+00:00"
+      "retrieved_at": "2026-12-13T10:52:51.215426+00:00"
     },
     "https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally": {
       "source": "France 24",
@@ -52210,7 +52210,7 @@
       "author": "TNN",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:36:55.724954+00:00"
+      "retrieved_at": "2026-12-13T10:54:18.461085+00:00"
     },
     "https://timesofindia.indiatimes.com/sports/more-sports/wrestling/delhi-high-court-allows-vinesh-phogat-to-participate-in-haryana-state-trials-weigh-in/articleshow/136696495.cms": {
       "source": "Times of India",
@@ -52250,7 +52250,7 @@
       "author": "SUDEEPT MISHRA",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:37:05.773062+00:00"
+      "retrieved_at": "2026-12-13T10:54:28.213753+00:00"
     },
     "https://timesofindia.indiatimes.com/world/rest-of-world/a-south-african-couple-lost-access-across-their-neighbours-land-in-2025-because-a-right-of-way-dating-to-1998-was-missing-from-his-deed-a-court-has-ordered-the-error-corrected-and-their-access-restored/articleshow/136686141.cms": {
       "source": "Times of India",
@@ -52270,7 +52270,7 @@
       "author": "PRACHI KUMAWAT",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:37:10.320447+00:00"
+      "retrieved_at": "2026-12-13T10:54:32.847548+00:00"
     },
     "https://timesofindia.indiatimes.com/india/sanatan-dharma-or-partition-op-rajbhar-demands-akhilesh-yadavs-stance-on-jinnah-remark/articleshow/136695651.cms": {
       "source": "Times of India",
@@ -52290,7 +52290,7 @@
       "author": "TNN",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:37:15.142160+00:00"
+      "retrieved_at": "2026-12-13T10:54:38.013448+00:00"
     },
     "https://timesofindia.indiatimes.com/world/us/a-us-pilot-set-a-world-record-in-2010-by-flying-for-more-than-13-hours-beneath-57-helium-balloons-16-years-later-he-used-over-600-balloons-to-lift-a-house-into-the-sky-but-fell-short-of-his-own-record/articleshow/136682405.cms": {
       "source": "Times of India",
@@ -52400,7 +52400,7 @@
       "author": "HADI KHAN",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:37:20.034380+00:00"
+      "retrieved_at": "2026-12-13T10:54:42.777972+00:00"
     },
     "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/21000-runs-600-sixes-can-rohit-sharma-create-history-five-records-the-hitman-could-achieve-against-sri-lanka/articleshow/136694835.cms": {
       "source": "Times of India",
@@ -52450,7 +52450,7 @@
       "author": "NIKHIL SHARMA",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:36:35.830080+00:00"
+      "retrieved_at": "2026-12-13T10:53:35.584767+00:00"
     },
     "https://timesofindia.indiatimes.com/world/middle-east/death-to-arabs-slogans-at-israel-protest-against-eisenkot-govt-netanyahu-warns-were-just-getting-started/articleshow/136693972.cms": {
       "source": "Times of India",
@@ -52480,7 +52480,7 @@
       "author": "P NAVEEN",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:37:24.742049+00:00"
+      "retrieved_at": "2026-12-13T10:54:47.378846+00:00"
     },
     "https://timesofindia.indiatimes.com/life-style/food-news/butter-from-thin-air-how-a-us-food-tech-startup-is-turning-co2-into-the-better-butter/articleshow/136693385.cms": {
       "source": "Times of India",
@@ -53940,7 +53940,7 @@
       "author": "Michael Birnbaum",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:29.222044+00:00"
+      "retrieved_at": "2026-12-13T10:47:44.365226+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/13/white-house-has-seen-significant-turnover-staff-since-midterms/": {
       "source": "WashPost Politics",
@@ -53950,7 +53950,7 @@
       "author": "Isaac Arnsdorf, Natalie Allison",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:31:31.665772+00:00"
+      "retrieved_at": "2026-12-13T10:47:46.506989+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/13/heres-how-find-best-deals-used-car-right-now/": {
       "source": "WashPost Business",
@@ -53960,7 +53960,7 @@
       "author": "John Csiszar",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:42.353581+00:00"
+      "retrieved_at": "2026-12-13T10:48:55.651158+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/13/6-retirement-expenses-you-may-be-underestimating/": {
       "source": "WashPost Business",
@@ -53970,7 +53970,7 @@
       "author": "Maurie Backman, Christy Bieber",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:32:40.173914+00:00"
+      "retrieved_at": "2026-12-13T10:48:53.496301+00:00"
     },
     "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/": {
       "source": "Wired",
@@ -54190,7 +54190,7 @@
       "author": "RAJEEV SINGH",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:36:41.442837+00:00"
+      "retrieved_at": "2026-12-13T10:54:04.420905+00:00"
     },
     "https://timesofindia.indiatimes.com/technology/tech-news/majority-of-billionaires-who-have-signed-giving-pledge-a-written-promise-to-give-most-of-their-wealth-to-charity-during-their-lifetimes-or-after-they-die-say-they-are-inspired-or-influenced-by-/articleshow/136694638.cms": {
       "source": "Times of India",
@@ -54230,7 +54230,7 @@
       "author": "MADHU RASALA",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:36:46.366278+00:00"
+      "retrieved_at": "2026-12-13T10:54:09.183171+00:00"
     },
     "https://timesofindia.indiatimes.com/defence/news/pak-drones-were-phuljhari-rajnath-yogi-launch-indias-first-military-drone-tech-hub/articleshow/136697971.cms": {
       "source": "Times of India",
@@ -54250,7 +54250,7 @@
       "author": "SWATI DESHPANDE",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:36:51.080874+00:00"
+      "retrieved_at": "2026-12-13T10:54:13.916766+00:00"
     },
     "https://timesofindia.indiatimes.com/world/us/a-texas-woman-was-awarded-the-family-home-in-her-divorce-but-ordered-to-pay-her-former-husband-99799-50-appeals-judges-upheld-the-payment-and-his-right-to-keep-a-coinbase-account-funded-by-his-inheritance/articleshow/136686584.cms": {
       "source": "Times of India",
@@ -54330,7 +54330,7 @@
       "author": "BAGISH JHA",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:37:01.049011+00:00"
+      "retrieved_at": "2026-12-13T10:54:23.448915+00:00"
     },
     "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/": {
       "source": "Japan Times",
@@ -54440,7 +54440,7 @@
       "author": "Jeffrey Gettleman, Lynsey Chutel and Amelia Nierenberg",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:26:27.718346+00:00"
+      "retrieved_at": "2026-12-13T10:44:10.766074+00:00"
     },
     "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html": {
       "source": "NYT World",
@@ -54470,7 +54470,7 @@
       "author": "Madaleine Rubin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:26:47.939583+00:00"
+      "retrieved_at": "2026-12-13T10:44:15.317265+00:00"
     },
     "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html": {
       "source": "NYT US",
@@ -54510,7 +54510,7 @@
       "author": "Nicholas Confessore, Christina Shaman, June Kim, Edward Vega, Adrianne Jeffries and Sutton Raphael",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:27:07.308912+00:00"
+      "retrieved_at": "2026-12-13T10:44:19.391140+00:00"
     },
     "https://www.nytimes.com/2026/12/13/science/artemis-ii-moon-science-results.html": {
       "source": "NYT Science",
@@ -54530,7 +54530,7 @@
       "author": "Lora Kelley",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-13T10:27:45.167131+00:00"
+      "retrieved_at": "2026-12-13T10:44:45.677757+00:00"
     },
     "https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html": {
       "source": "NYT Business",
@@ -54601,6 +54601,156 @@
       "text": "Alex Carey and Pat Cummins went on a dogged go-slow on Sunday to deny New Zealand a first Test win in Australia since 2011, with the opening clash at Perth fizzling out to a “hard, tough” draw.\n\nAfter the hosts reached lunch on day five at 260-6 in their second innings with a 159-run lead, New Zealand needed quick wickets to have time to chase down a target.\n\nBut Carey, whose bat snapped on 24, was stoic in an unbeaten 60 off 202 balls while captain Cummins saw off 151 deliveries – the most he has faced in a Test – for his 16 not out to frustrate the bowlers.\n\nOnly two wickets fell on the final day with Will O’Rourke taking 5-44 in a Test highlighted by gritty centuries from Australian debutant Jack Clayton (144) and New Zealand pair Henry Nicholls (125) and Tom Blundell (100).\n\n“Some really good stuff. Really good debut matches for Jack and Corey [Rocchiccioli],” said Cummins.\n\n“We probably in the first innings would have liked to push that a little bit further, and then in the field we could have hung on to a few more chances.\n\n“But a hard, tough five days. I think a draw is a fair result.”\n\nIn a blow for Australia, off-spinner Rocchiccioli, in the side for the axed Nathan Lyon, has been ruled out for the rest of the series with an injured finger.\n\nThe hosts started the day at 185-4 with an 84-run lead. Green was not out 19 and Inglis on five in a near-empty stadium.\n\nOpeners Travis Head (24) and Matt Renshaw (15) departed cheaply on Saturday, before Clayton (65) and Steve Smith (44) ensured Australia reeled in the visitors’ 101-run first-innings lead.\n\nCarey and Cummins made just 33 runs between lunch and tea as they played for the draw after Cameron Green (48) and Josh Inglis (11) were dismissed in the first session.\n\nWith no result possible, captains Tom Latham and Cummins shook hands 50 minutes after the break with Australia on 307-6 in their second innings, leading by 206.\n\n“When you get close, I guess you always wonder what if,” said Latham.\n\n“But I thought we did a fantastic job and obviously dragged things out with the bat.\n\n“We managed to build partnerships and even the efforts today and yesterday to give ourselves an opportunity heading into the fifth day is what you want, but unfortunately it wasn’t meant to be.”\n\nNew Zealand posted 480 in their first innings, replying to Australia’s 379.\n\nInglis never looked comfortable and lived on a knife-edge.\n\nHe was dropped on five by Latham and was fortunate to escape an edge on seven that narrowly missed first slip and raced to the boundary.\n\nHis luck ran out on 11 when he guided a simple catch to substitute fielder Will Young at backward point off O’Rourke.\n\nA watchful Green took five overs to get off the mark with a four, but then began playing his shots to steer Australia closer to safety.\n\nHe looked destined for a half-century, but glanced O’Rourke to Latham at leg gully just before lunch.\n\nAt the other end, Carey was almost run out on 14 and survived a huge shout for lbw on 21.\n\nIn a bizarre moment, his bat snapped when he was defending against Nathan Smith on 24, with a bemused Carey left holding the handle and the rest of the blade midway down the pitch.\n\nCummins was peppered with bouncers when he came in, taking a nasty blow to the chest, but gritted his teeth and weathered 25 balls before his first run.\n\nCarey reached his 15th half-century off 116 balls.\n\nNew Zealand also have injury concerns heading into the second Test in Adelaide on Thursday, with quick bowler Matt Henry absent from Australia’s second innings with a back problem.",
       "summary": " New Zealand held by Australia in their second innings at Perth to draw with Australia at 260-6. Alex Carey and Pat Cummins made just 33 runs between lunch and tea as they played for the draw. New Zealand posted 480 in their first innings, replying to Australia’s 379.",
       "retrieved_at": "2026-12-13T10:28:48.253979+00:00"
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss": {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss",
+      "title": "Escaped tiger captured after eight-day hunt in India",
+      "date": "Sun, 13 Dec 2026 10:15:02 +0000",
+      "author": "",
+      "text": "Escaped tiger captured after eight-day hunt in India\n\nA 12-year-old tiger who escaped from a wildlife centre in southern India has been recaptured after being tranquillised, Tamil Nadu’s forest minister Ranjith Kumar said, ending an eight-day search.\n\nFollow Al Jazeera English:\n\nYour browser does not support the audio element.",
+      "summary": " The tiger escaped from a wildlife centre in southern India. It was captured after an eight-day hunt in India. The 12-year-old tiger was tranquillised after being tranquillized.",
+      "retrieved_at": "2026-12-13T10:45:07.980604+00:00"
+    },
+    "https://www.wired.com/story/dyson-holiday-sale-december-2026/": {
+      "source": "Wired",
+      "link": "https://www.wired.com/story/dyson-holiday-sale-december-2026/",
+      "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
+      "date": "Sun, 13 Dec 2026 10:45:00 +0000",
+      "author": "Molly Higgins",
+      "text": "All products featured on WIRED are independently selected by our editors. However, we may receive compensation from retailers and/or from purchases of products through these links.\n\nEVERYONE WANTS A Dyson, but everyone hates Dyson prices. We love the brand's powerful vacuum cleaners and hair care tools, but high-end products come with high-end price tags that may be out of your holiday budget. Fear not—these Dyson sales came just in time for gifting season, and I promise you'll earn major brownie points if you give any of these WIRED-tested (and loved) Dyson gadgets this holiday season.\n\nTwo of our favorite Dyson hair tools and cordless vacuums are on sale right now at up to $290 off. Plus you can get an additional 20 percent off with promo code AFFILIATE20 through December 16.\n\nDYSON (STRAIGHT + WAVY)\n\nDYSON (CURLY + COILY)\n\nWe love that this hair tool comes in two versions: one for straight and wavy hair and another with a diffuser for curly and coily hair, so you can tailor your gift to the recipient’s hair type. During testing, we also loved that this wand doesn't have a steep learning curve like other models we've tried. It's simple to use, with a rotating switch at the top of the barrel to change airflow depending on where you’re curling. It has customizable drying and temperature settings and multiple barrel sizes, and it leaves hair feeling smooth, with no flyaways in sight.\n\nIt's $150 off right now, but you can take an additional 20 percent off with Dyson promo code AFFILIATE20 (through December 16).\n\nNo contest—this is one of the best hair dryers on the market, and a favorite among the WIRED Reviews team. (Read our full review here.) It has almost everything you could want: three speed settings, three heat settings, and Dyson’s signature strong airflow for fast drying without damaging your hair. This gift would be great for someone who struggles with their hair or scalp health but needs tools to manage their mane on the daily.\n\nIt's packed with smart features like Scalp Protect Mode, which uses a time-of-flight (ToF) sensor and an infrared beam to detect when the dryer is too close to your scalp, automatically lowering the temperature accordingly. There’s also the Pause Detect feature, which uses a motion-sensing accelerometer to know when you set the dryer down, reducing airflow and noise when not in use. It can also detect which of the five attachments you’re using and automatically adjust settings for optimal performance.\n\nIt's $80 off right now, but when you use promo code AFFILIATE20, you can take an additional 20 percent off the discount price (through December 16).\n\nI love this Dyson cordless vacuum—it's cheaper than newer models and has both a Digital Motorbar for carpets and a Fluffy Optic cleaner head for hardwood or noncarpeted floors. If you know someone whose vacuum is on the fritz or is still tethered to a corded model, this gift would change their life. I gave my mom a Dyson vacuum for Christmas a few years ago, and it's still her favorite gift she's ever gotten (and confirmed me as her favorite child; don't tell my siblings).\n\nThere is a helpful LCD screen that tells you battery life, operational mode, and the number of particles and particle sizes the vacuum is sucking up. Plus, this model comes bundled with the car cleaning kit, which adds a mini soft dusting brush, a stubborn dirt brush, and a quick-release extension hose for reaching deep car corners. If the giftee is like me and doesn't have a car, they'll still find these attachments useful for cleaning hard-to-reach places like stairs and behind furniture.\n\nUse promo code AFFILIATE20 through December 16 for an additional 20 percent off the $290 discount.\n\nWe recommend the V8 Cyclone if you're on a tighter budget but still want to gift a fancy Dyson. This model still has 150 air-watts of suction power, up to 60 minutes of run time, and a click-in battery that can be easily swapped for a fresh one (or charged off of the vacuum). Plus, this model, like many of Dyson's vacuums, is great for pet owners because it separates and filters dander and microscopic particles, and the Motorbar cleaner head works to pick up hair without getting tangled or wrapped in the brush bar as you clean.\n\nThis vacuum is $150 off right now, but use Dyson promo code AFFILIATE20 through December 16 for an additional 20 percent off.\n\nPower up with unlimited access to WIRED. Get best-in-class reporting and exclusive subscriber content that's too important to ignore. Subscribe Today.",
+      "summary": " Two of our favorite Dyson hair tools and cordless vacuums are on sale right now at up to $290 off. The V8 Cyclone has 150watts of air-ction and has a quick-release extension hose for reaching deep car corners. The Dyson vacuum is a great gift for pet owners because",
+      "retrieved_at": "2026-12-13T10:50:29.730645+00:00"
+    },
+    "https://fortune.com/2026/12/13/former-citadel-trader-washwise-dry-shampoo-for-clothes/": {
+      "source": "Fortune",
+      "link": "https://fortune.com/2026/12/13/former-citadel-trader-washwise-dry-shampoo-for-clothes/",
+      "title": "Ex-Citadel trader put up to $140K of her savings into a $29 ‘dry shampoo for clothes.’ Four months in, she has $500K in sales",
+      "date": "Sun, 13 Dec 2026 10:21:00 +0000",
+      "author": "Bilin Lin",
+      "text": "Like plenty of people, Maria Cabral Menezes had a chair piled high with clothes. She would wear a shirt to dinner and come home feeling it was still too clean to wash but not quite fresh enough to hang back in her closet. So onto the chair it went.\n\nLooking at the pile, she wondered whether she could do for clothes what dry shampoo does for hair and get one more wear out of a shirt between washes.\n\nMenezes, a Wharton alum who worked at J.P. Morgan before joining Citadel as an equities trader, had left the firm by the end of 2025. She said she already had the idea when she left. During her non-compete period, she began meeting with manufacturers and building a team.\n\nShe put between $120,000 and $140,000 of her own savings behind the idea, and said she hasn’t paid herself since.\n\nIn August, she launched WashWise with a $29 spray. “We want to be like the Dyson, but for laundry,” she told Fortune.\n\nWithin four months of its launch, WashWise hit $500,000 in gross sales, according to the company. The three-person startup says it has raised $1.6 million in pre-seed funding.\n\nTo sell the spray, Menezes said, she’s taken a skill she learned trading stocks and applied it to advertising: testing each ad with a small budget, then spending more on the ones that sell bottles.\n\nFor Menezes, the problem followed her on business trips. She might pack one blazer for a conference and want to wear it two days in a row. Freshening it up could mean reaching for Febreze to tackle odors and Downy to smooth out wrinkles. She wanted a single spray that could do both and lightly clean the fabric, too.\n\nAs Menezes looked into the laundry business, she found a highly concentrated market. Brands owned by three companies, P&G, Church & Dwight, and Henkel, accounted for roughly 88% of the $11.3 billion in U.S. laundry detergent sales tracked by Circana in the 52 weeks ended Nov. 3, 2024, based on brand sales figures published by HAPPI.\n\n“But no one’s really trying to change the chore, the actual chore of doing laundry,” Menezes said. A company might introduce a new fragrance or offer detergent in sheets. Its customer still had to do a load of laundry.\n\nShoppers have been trimming that chore themselves. Last year, Procter & Gamble’s then-CEO said customers were running fewer loads each week to save on detergent.\n\nHer answer was WashWise’s Reset Spray. Along with smoothing wrinkles and leaving clothes smelling fresh, the spray contains a small dose of detergent to lightly clean the fabric, Menezes said.\n\nAsked how it could clean a garment without a rinse, she pointed to dry cleaning as a familiar example of using a solvent to clean fabric. In WashWise’s formula, some ingredients trap odor molecules, while a separate enzyme blend breaks down traces of sweat and body oils. “So picture like a ring around a molecule,” she said.\n\nWashWise isn’t the only brand chasing the idea. Day2, a dry-wash spray sold in U.K. supermarkets, makes a similar pitch.\n\nSo far, Menezes said, WashWise’s core customer looks much like she did on Wall Street: a busy executive going from meetings to a flight, with an expensive wardrobe to look after. But she’s also heard from parents who buy the spray for their college students because they have a pretty good idea how often their kids do laundry.\n\nThe spray can freshen up the shirt you wore to dinner. If your pasta ended up on that shirt, though, you’ll still need a stain remover, Menezes said.\n\nSending PR packages to influencers is standard practice for brands, but Menezes thinks the novelty has worn off. When a creator unboxes 50 of them in one video, “there’s no special element to it,” she said.\n\nOne of the more counterintuitive ways Menezes thinks a brand can improve its online advertising is by getting a few dozen people together in person and building a community. When guests share something from these intimate gatherings, each introduces the brand to a different circle of people.\n\nMenezes believes those interactions give ad platforms fresh clues about who might be interested in the spray. Someone who has never heard of WashWise might see a friend’s post from a workout event and tap through to the company’s Instagram profile.\n\nBefore Reset Spray went on sale, WashWise invited about 80 smaller influencers it knew to an outdoor workout in the Hamptons. Guests could try the spray after exercising and take a bottle home. They could also browse a marketplace featuring products from other female founders Menezes had met while building the business.\n\nBy launch day, WashWise had a waitlist of people who had followed its progress for months. The company says it generated $10,000 in sales in its first two days.\n\nAlthough it’s difficult to isolate the effect of any one gathering, Menezes said she’s seen ad performance improve after a successful event. “You feel it as a founder,” she said.\n\nAs for the ads themselves, Menezes wants to give people a reason to keep watching.\n\nOne of WashWise’s best-performing ads, she said, came from an impromptu product demonstration over lunch after a SoulCycle event. The waiter serving her table had a sweaty, wrinkled shirt and dinner plans after work. She offered to spray his shirt and smooth it out.\n\n“Oh, this is the most action I’ve had in a while,” he joked as she patted him down, Menezes recalled.\n\nWashWise ran the clip with a question asking viewers if they knew dry shampoo for clothes existed. For a product people might never have heard of, the idea was to “induce curiosity,” Menezes said.\n\n“You need to sell on the website, but for someone to even get to your website, they want to be entertained,” she said.\n\nMarketing is a priority for the three-person startup. Alongside Menezes, WashWise employs a head of marketing and a head of community. The team reviews ad performance every day.\n\n“I’m trying to spend the least amount of money to figure out if an ad is going to be successful and drive sales as fast as possible, and then deploy a lot of capital to the ones that hit the mark and do a great job,” she said.\n\nA $29 bottle of “dry shampoo for clothes” sounds like something you’d pick up at Nordstrom or Bloomingdale’s. But WashWise’s biggest sales channel after its own website is Amazon, No. 1 on the 2026 Fortune 500. Since WashWise started selling there in October, Amazon has accounted for an average of 40% of its daily revenue, according to the company.\n\nWhen Menezes considered where else to sell the spray, she thought about a more familiar purchase. Where do people go when they run out of laundry detergent? For shoppers who already buy household supplies on Amazon, it’s easy to reorder the same heavy bottle and have it delivered to their door.\n\nMenezes wanted WashWise to be where people already shopped. Sundays are the company’s biggest sales days, she said, a pattern she attributes to people stocking up for the week.\n\nWashWise ran the numbers and found little difference between its margins on Amazon and those on its own website, Menezes said.\n\nShe also believes WashWise’s Meta ads drive sales on Amazon, even when they link to the company’s own website. After seeing an ad on Instagram, “most people, believe it or not, will go immediately to Amazon to check if you’re there. And if you’re there, they’ll buy it on Amazon,” she said.\n\nMenezes started asking for money before she had a bottle of laundry spray she could hand an investor. What she had was a pitch deck and a network from Wall Street. She passed the deck around and heard “no” so many times that she started to wonder if she’d raise anything at all.\n\nA contact who had no plans to invest might know a founder who’d built a consumer brand. That founder might introduce her to someone who’d written them a check. Cold emails to venture capital firms got her less far. They wanted sales numbers she didn’t have yet. She had more luck talking to other founders, angel investors, and family offices.\n\nAfter talking to some 300 to 400 people, WashWise had raised $1.6 million. Its backers include Jack Abraham of Atomic, Brian Tate of Oats Overnight, and Alex Jekowsky of Cents.\n\nOne investor had already tried the spray and watched orders come in as the warehouse shipped the bottles. The warehousing partner put up its own cash, and people connected to WashWise’s manufacturing have invested, too.\n\n“Our warehouse is invested in our business. We have influencers who love our product and share about it that are incentivized and actually invested in the business,” Menezes said. “The opportunity to actually invest in the business is the easiest way that you can have anyone want to make you win.”\n\nThat comes in handy when a shipment is late or she needs to ask about bringing down shipping costs. As Menezes sees it, the people on the other end of that call have their own money riding on how well WashWise does.\n\nBuy a pair of shoes and someone might offer you polish. Menezes figured the same logic could work for jeans. If you’re already buying denim, why not pick up something to help take care of it? In November, WashWise started selling Reset Spray on American Eagle’s website, according to the company.\n\nThe same idea carried over to WashWise’s partnership with solidcore. The workout studio already offered deodorant and dry shampoo. This gave clients something to use on their clothes after a workout. After a pitch deck and several calls, Reset Spray became a restroom amenity at solidcore’s Manhattan West studio, according to WashWise.\n\nThe company also plans to debut on QVC in 2027.\n\nThese days, Menezes keeps a bottle in her bag, even when she goes out to dinner. At one recent dinner, she met the COO of another fitness studio chain. It’s one thing to tell someone you make dry shampoo for clothes. It’s another to reach into your bag and hand them a bottle.\n\n“If you have a CPG business, you can’t leave the house without samples,” she said.",
+      "summary": " WashWise is a three-person startup that sells dry shampoo for clothes. The company says it has raised $1.6 million in pre-seed funding. The spray contains a small dose of detergent to lightly clean the fabric.",
+      "retrieved_at": "2026-12-13T10:51:36.236909+00:00"
+    },
+    "https://www.france24.com/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon": {
+      "source": "France 24",
+      "link": "https://www.france24.com/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon",
+      "title": "French Green Party members approve alliance with far-left Mélenchon",
+      "date": "Sun, 13 Dec 2026 10:44:32 GMT",
+      "author": "FRANCE 24",
+      "text": "A majority of France's Green Party members approved a coalition agreement with the far-left France Unbowed party led by Jean-Luc Mélenchon, Greens leader Marine Tondelier announced on Sunday.\n\nAt a press conference in Paris, Tondelier revealed that 67 percent of voters approved the alliance in a vote conducted from Thursday to Sunday.\n\nThe results cement an agreement between Tondelier and Mélenchon last month after 12 days of negotiations.\n\nREAD MORE\nFrench far-left candidate Mélenchon opens door to alliance with rival Greens candidate\n\n\"I am proud to announce that the members of the Green Party voted on Sunday – with 67 percent of the votes cast – to approve the coalition agreement signed with France Unbowed,\" said Tondelier.\n\n\"We shared a strong awareness that what is at stake is the most dangerous election of our lifetime – one unlike any other, because everything about our current situation is historic,\" she said, justifying the agreement, which effectively ends her own candidacy for the upcoming presidential election.\n\n\"Regarding our demands – or even our uncompromising stance – we have 'red lines', and those remain in place\", she assured those members who had expressed reservations about the proposed coalition – some of whom had even threatened to leave the movement.\n\nREAD MORE\nWho pays when French politicians misbehave?\n\nFrench President Emmanuel Macron is constitutionally barred from seeking a third consecutive term.\n\nTondelier launched her own presidential bid last year and campaigned while pregnant before withdrawing from the race as her poll numbers remained flat.\n\nFrance Unbowed on Sunday hailed the Greens' \"historic\" decision to back its leader Mélenchon in the 2027 presidential race. \"France Unbowed welcomes the historic decision of the Greens for 2027\", the party said in a statement posted on X by its national coordinator, Manuel Bompard.\n\nThe vote came as Mélenchon – currently on a trip to the French Antilles – is once again facing accusations of anti-Semitism, following revelations by French investigative website Mediapart on conspiracy-theory-related messages shared on the far-left leader's Facebook accounts.\n\nMediapart reported that at least four such posts had appeared since June on Mélenchon's official ​Facebook page, including ‌one suggesting Jews believed they controlled the world and ⁠another invoking a conspiracy theory about Jewish bankers. The posts were subsequently deleted, although some remained online ‌for several hours.\n\nThe outlet also identified two posts on Mélenchon's personal Facebook ⁠account, including one sharing a video of US Vice President JD Vance discussing alleged links between sex offender Jeffrey Epstein and Israeli ​intelligence.\n\nMélenchon has denied the accusations. \"Sad to see Mediapart relaying the campaign of accusations of anti-Semitism against me,\" he wrote on ​social media, adding a link to his website that carried a detailed response from his press team.\n\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\n\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\n\nBut the revelations increased the acrimonious divisions within the French left-of-centre camp in a race that has seen far-right candidate Marine Le Pen leading in opinion polls while the moderate Socialist Party's Raphaël Glucksmann trails behind David Lisnard, an upstart far-right libertarian who draws inspiration from Argentina's chainsaw-wielding President Javier Milei,\n\nREAD MORE\nFrench right-wing presidential hopeful Lisnard holds key campaign rally\n\nWithin the Greens Party, there have been divisions between Tondelier and former presidential candidate Yannick Jadot, who has accused the Greens leader of betraying France's ecologists.\n\nFrance Unbowed and the Greens agree on most domestic issues, but foreign policy has been a source of dispute between the two parties on topics including European integration, NATO and the Ukraine war.\n\nUnder the agreement, the Greens and France Unbowed party will also campaign together in the legislative elections for the National Assembly that will follow the presidential election.\n\n(FRANCE 24 with AFP, AP and Reuters)",
+      "summary": " 67 percent of voters approved the alliance in a vote conducted from Thursday to Sunday. The results cement an agreement between Tondelier and Mélenchon last month after 12 days of negotiations. The vote came as MélenChon is once again facing accusations of anti-Semitism.",
+      "retrieved_at": "2026-12-13T10:52:57.310059+00:00"
+    },
+    "https://www.france24.com/en/south-korea-s-female-gamers-challenge-male-dominated-esports": {
+      "source": "France 24",
+      "link": "https://www.france24.com/en/south-korea-s-female-gamers-challenge-male-dominated-esports",
+      "title": "South Korea’s female gamers challenge male-dominated esports",
+      "date": "Sun, 13 Dec 2026 10:16:59 GMT",
+      "author": "FRANCE24",
+      "text": "Your personal data, your options, our responsibility\nWe and our partners use cookies or similar technologies to access and store non-sensitive information such as your IP address.\nThe processing of your personal data allows us, for example, to improve your user experience, monitor audience ratings, offer social networks features, or display personalized advertisements.\nBy clicking \"Accept\", you consent to the use of cookies or similar technologies by France Médias Monde and its partners.\nYou can change your choice or withdraw your consent anytime by clicking \"Customize\" below or the \"Manage my privacy settings\" link available in the menu.\nSee our 229 partners\nWe and our partners do the following data processing based on your consent:store and/or access information on a device, personalised advertising and content, advertising and content measurement, audience research and services development\n\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\n\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\n\nIssued on: 13/12/2026 - 11:16\n\nAs esports continue to grow into a global phenomenon, competitive gaming remains largely male-dominated. But in South Korea, a new generation of women is looking to change that. Our correspondents visited a training camp in Seoul, where female gamers are honing their skills and taking their competitive ambitions to the next level.\n\nKEYWORDS FOR THIS ARTICLE",
+      "summary": " France Médias Monde and its partners use cookies or similar technologies to access and store non-sensitive information such as your IP address. You can change your choice or withdraw your consent anytime by clicking \"Customize\" below or the \"Manage my privacy settings\" link available in the menu.",
+      "retrieved_at": "2026-12-13T10:53:01.618126+00:00"
+    },
+    "https://timesofindia.indiatimes.com/india/sanjay-jha-takes-over-as-jdu-chief-succeeds-ex-bihar-cm-nitish-kumar/articleshow/136698969.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/india/sanjay-jha-takes-over-as-jdu-chief-succeeds-ex-bihar-cm-nitish-kumar/articleshow/136698969.cms",
+      "title": "Sanjay Jha takes over as JD(U) chief, succeeds ex-Bihar CM Nitish Kumar",
+      "date": "Sun, 13 Dec 2026 16:15:06 +0530",
+      "author": "RAJEEV SINGH",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": " ToI community guidelines are a form of community service. The community service is a form for the community of people who volunteer for the service.",
+      "retrieved_at": "2026-12-13T10:53:09.806168+00:00"
+    },
+    "https://timesofindia.indiatimes.com/india/rat-poison-for-traitor-udhayanidhis-effigies-hung-outside-dmk-hq-across-chennai/articleshow/136698890.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/india/rat-poison-for-traitor-udhayanidhis-effigies-hung-outside-dmk-hq-across-chennai/articleshow/136698890.cms",
+      "title": "Rat poison for 'traitor': Udhayanidhi's effigies hung outside DMK HQ, across Chennai",
+      "date": "Sun, 13 Dec 2026 16:11:08 +0530",
+      "author": "PRANJAL PANDEY",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": " ToI community guidelines are a form of community service. The community service is a form for the community of people who volunteer for the service.",
+      "retrieved_at": "2026-12-13T10:53:15.530733+00:00"
+    },
+    "https://timesofindia.indiatimes.com/india/massive-sacrilege-mann-targets-bjp-akali-dal-over-gujarat-gurdwara-demolition/articleshow/136698774.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/india/massive-sacrilege-mann-targets-bjp-akali-dal-over-gujarat-gurdwara-demolition/articleshow/136698774.cms",
+      "title": "Gujarat gurdwara demolition sparks row: Mann targets BJP, Rahul Gandhi to visit site",
+      "date": "Sun, 13 Dec 2026 15:55:58 +0530",
+      "author": "VIVEK DUBEY",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": " ToI community guidelines are a form of community service. The community service is a form for the community of people who volunteer for the service.",
+      "retrieved_at": "2026-12-13T10:53:21.227398+00:00"
+    },
+    "https://timesofindia.indiatimes.com/technology/tech-news/tyler-winklevoss-the-twin-who-once-sued-mark-zuckerberg-for-stealing-facebook-is-now-defending-him-against-anthropic-ceo-dario-amodei-says-ai-is-so-complex-that-not-even-jensen-or-zuck-can-understand-it-only-/articleshow/136695818.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/technology/tech-news/tyler-winklevoss-the-twin-who-once-sued-mark-zuckerberg-for-stealing-facebook-is-now-defending-him-against-anthropic-ceo-dario-amodei-says-ai-is-so-complex-that-not-even-jensen-or-zuck-can-understand-it-only-/articleshow/136695818.cms",
+      "title": "Only Dario can': Winklevoss twin who sued Zuckerberg defends him from Anthropic CEO",
+      "date": "Sun, 13 Dec 2026 12:24:40 +0530",
+      "author": "TOI TECH DESK",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": " ToI community guidelines are a form of community service. The community service is a form for the community of people who volunteer for the service.",
+      "retrieved_at": "2026-12-13T10:53:26.142884+00:00"
+    },
+    "https://timesofindia.indiatimes.com/world/us/a-california-surgeon-and-his-wife-split-about-8-million-in-property-after-a-24-year-marriage-but-a-judge-permanently-ended-her-right-to-seek-spousal-support-an-appeals-court-has-reversed-that-decision/articleshow/136126705.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-california-surgeon-and-his-wife-split-about-8-million-in-property-after-a-24-year-marriage-but-a-judge-permanently-ended-her-right-to-seek-spousal-support-an-appeals-court-has-reversed-that-decision/articleshow/136126705.cms",
+      "title": "US couple split $8m after 24 years of marriage; wife's support rights revived",
+      "date": "Sun, 13 Dec 2026 15:54:58 +0530",
+      "author": "TOI WORLD DESK",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": " ToI community guidelines are a form of community service. The community service is a form for the community of people who volunteer for the service.",
+      "retrieved_at": "2026-12-13T10:53:31.017600+00:00"
+    },
+    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/players-must-pay-hefty-compensation-ashwin-reacts-as-mitchell-marsh-swaps-ipl-for-psl/articleshow/136698834.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/players-must-pay-hefty-compensation-ashwin-reacts-as-mitchell-marsh-swaps-ipl-for-psl/articleshow/136698834.cms",
+      "title": "'Players must pay hefty compensation': Ashwin reacts as Marsh swaps IPL for PSL",
+      "date": "Sun, 13 Dec 2026 16:04:05 +0530",
+      "author": "HIJAM RAJU SINGH",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": " ToI community guidelines are a form of community service. The community service is a form for the community of people who volunteer for the service.",
+      "retrieved_at": "2026-12-13T10:53:40.691138+00:00"
+    },
+    "https://timesofindia.indiatimes.com/world/middle-east/eisenkot-moves-to-probe-october-7-failures-under-netanyahu/articleshow/136698943.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/world/middle-east/eisenkot-moves-to-probe-october-7-failures-under-netanyahu/articleshow/136698943.cms",
+      "title": "Eisenkot moves to probe October 7 failures under Netanyahu",
+      "date": "Sun, 13 Dec 2026 16:07:55 +0530",
+      "author": "ARYAN SINGH",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": " ToI community guidelines are a form of community service. The community service is a form for the community of people who volunteer for the service.",
+      "retrieved_at": "2026-12-13T10:53:45.863392+00:00"
+    },
+    "https://timesofindia.indiatimes.com/world/us/meet-priyanka-naithani-the-27-year-old-entrepreneur-who-teamed-up-with-her-mother-to-make-compostable-plastics-break-down-from-within-their-us-startup-secured-300000-and-she-made-forbes-30-under-30/articleshow/136676972.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/world/us/meet-priyanka-naithani-the-27-year-old-entrepreneur-who-teamed-up-with-her-mother-to-make-compostable-plastics-break-down-from-within-their-us-startup-secured-300000-and-she-made-forbes-30-under-30/articleshow/136676972.cms",
+      "title": "Priyanka Naithani builds startup with mother, raises $300k, makes Forbes list",
+      "date": "Sun, 13 Dec 2026 16:00:00 +0530",
+      "author": "TOI WORLD DESK",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": " ToI community guidelines are a form of community service. The community service is a form for the community of people who volunteer for the service.",
+      "retrieved_at": "2026-12-13T10:53:50.466576+00:00"
+    },
+    "https://timesofindia.indiatimes.com/world/europe/intellexa-founder-tells-greek-court-intelligence-service-bought-and-operated-predator-spyware-a-claim-that-directly-contradicts-the-governments-account-of-the-scandal/articleshow/136674427.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/world/europe/intellexa-founder-tells-greek-court-intelligence-service-bought-and-operated-predator-spyware-a-claim-that-directly-contradicts-the-governments-account-of-the-scandal/articleshow/136674427.cms",
+      "title": "Intellexa founder claims Greek intelligence bought and operated Predator spyware",
+      "date": "Sun, 13 Dec 2026 15:58:00 +0530",
+      "author": "TOI WORLD DESK",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": " ToI community guidelines are a form of community service. The community service is a form for the community of people who volunteer for the service.",
+      "retrieved_at": "2026-12-13T10:53:55.108521+00:00"
+    },
+    "https://timesofindia.indiatimes.com/science/wildlife/a-marine-biologist-in-brazil-filmed-a-tiny-octopus-laying-eggs-inside-a-discarded-aluminium-can-in-2019-years-of-observations-now-show-the-species-using-plastic-bottles-as-homes-as-its-natural-shell-shelters-disappear/articleshow/136675317.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/science/wildlife/a-marine-biologist-in-brazil-filmed-a-tiny-octopus-laying-eggs-inside-a-discarded-aluminium-can-in-2019-years-of-observations-now-show-the-species-using-plastic-bottles-as-homes-as-its-natural-shell-shelters-disappear/articleshow/136675317.cms",
+      "title": "Tiny octopuses turn to plastic bottles as their natural shell shelters disappear",
+      "date": "Sun, 13 Dec 2026 15:56:16 +0530",
+      "author": "TOI SCIENCE DESK",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": " ToI community guidelines are a form of community service. The community service is a form for the community of people who volunteer for the service.",
+      "retrieved_at": "2026-12-13T10:53:59.774515+00:00"
     }
   }
 }
