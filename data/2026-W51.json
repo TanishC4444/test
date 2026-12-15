@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "count": 8060,
+  "count": 8089,
   "articles": {
     "http://money.cnn.com/2017/02/13/news/economy/mexico-trump-us-corn/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -10,7 +10,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:21:17.647565+00:00"
+      "retrieved_at": "2026-12-15T20:41:13.247106+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/apple-wireless-charging/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -20,7 +20,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:21:22.818765+00:00"
+      "retrieved_at": "2026-12-15T20:41:18.030573+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/india-h1b-visa-trump-nandan-nilekani/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -30,7 +30,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:21:27.209602+00:00"
+      "retrieved_at": "2026-12-15T20:41:22.218107+00:00"
     },
     "http://money.cnn.com/2017/02/13/pf/taxes/switzerland-tax-referendum-vote/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -40,7 +40,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:21:31.512999+00:00"
+      "retrieved_at": "2026-12-15T20:41:26.482047+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/stocks-all-time-highs-donald-trump-janet-yellen-fed/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -50,7 +50,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:21:35.868167+00:00"
+      "retrieved_at": "2026-12-15T20:41:30.741823+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/apple-stock-record/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -60,7 +60,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:21:40.269801+00:00"
+      "retrieved_at": "2026-12-15T20:41:34.970339+00:00"
     },
     "http://money.cnn.com/2017/02/13/news/economy/nafta-canada-trudeau-trump-mexico/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -70,7 +70,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:21:44.505165+00:00"
+      "retrieved_at": "2026-12-15T20:41:39.186078+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/verizon-stock-unlimited-data-plan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -80,7 +80,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:21:48.832976+00:00"
+      "retrieved_at": "2026-12-15T20:41:43.417220+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/oil-prices-opec-deal/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -90,7 +90,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:21:53.222675+00:00"
+      "retrieved_at": "2026-12-15T20:41:47.647279+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/tesla-uae-elon-musk/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -100,7 +100,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:21:57.505604+00:00"
+      "retrieved_at": "2026-12-15T20:41:51.881986+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/uber-ola-india-pranay-jivrajka/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -110,7 +110,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:22:01.865174+00:00"
+      "retrieved_at": "2026-12-15T20:41:56.138480+00:00"
     },
     "http://money.cnn.com/2017/02/11/media/fake-news-apple-ceo-tim-cook/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -120,7 +120,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:22:06.241981+00:00"
+      "retrieved_at": "2026-12-15T20:42:00.345372+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/companies/trump-brand-sears-kmart/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -130,7 +130,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:22:10.589105+00:00"
+      "retrieved_at": "2026-12-15T20:42:04.570216+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/thailand-bamboo-cassava-packaging-universal-biopack/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -140,7 +140,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:22:14.954710+00:00"
+      "retrieved_at": "2026-12-15T20:42:08.833628+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/companies/nike-equality-lebron-serena/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -150,7 +150,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:22:19.339501+00:00"
+      "retrieved_at": "2026-12-15T20:42:13.061958+00:00"
     },
     "http://money.cnn.com/2017/02/12/media/lego-batman-movie-steven-mnuchin/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -160,7 +160,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:22:23.666190+00:00"
+      "retrieved_at": "2026-12-15T20:42:17.265915+00:00"
     },
     "http://money.cnn.com/2017/02/08/news/economy/greece-imf-bailout-eurozone/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -170,7 +170,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:22:28.002302+00:00"
+      "retrieved_at": "2026-12-15T20:42:21.498038+00:00"
     },
     "http://money.cnn.com/2017/02/12/technology/verizon-unlimited-data-plan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -180,7 +180,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:22:32.356800+00:00"
+      "retrieved_at": "2026-12-15T20:42:25.800958+00:00"
     },
     "http://money.cnn.com/2017/02/10/news/economy/visa-ban-rural-doctor-shortage/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -190,7 +190,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:22:36.617124+00:00"
+      "retrieved_at": "2026-12-15T20:42:30.101696+00:00"
     },
     "http://money.cnn.com/2017/02/10/investing/stocks-united-states-trump-europe-china-japan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -200,7 +200,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:22:40.977941+00:00"
+      "retrieved_at": "2026-12-15T20:42:34.345398+00:00"
     },
     "http://edition.cnn.com/2008/TECH/space/12/02/planetsalign.irpt/index.html?eref=edition_space": {
       "source": "CNN Space",
@@ -210,7 +210,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:22:46.071025+00:00"
+      "retrieved_at": "2026-12-15T20:42:39.101694+00:00"
     },
     "https://www.cnn.com/collections/intl-trump-040223/": {
       "source": "CNN World",
@@ -220,7 +220,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:21:06.614759+00:00"
+      "retrieved_at": "2026-12-15T20:41:02.409548+00:00"
     },
     "https://www.cnn.com/collections/intl-ukraine-030423/": {
       "source": "CNN World",
@@ -230,7 +230,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:21:11.291194+00:00"
+      "retrieved_at": "2026-12-15T20:41:07.617814+00:00"
     },
     "https://www.washingtonpost.com/politics/interactive/2025/trump-appointee-tracker/": {
       "source": "WashPost Politics",
@@ -12970,7 +12970,7 @@
       "author": "Craft Prospect",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:28:09.394570+00:00"
+      "retrieved_at": "2026-12-15T20:48:22.507959+00:00"
     },
     "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/": {
       "source": "Space News",
@@ -12980,7 +12980,7 @@
       "author": "AdaCore",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:28:13.690195+00:00"
+      "retrieved_at": "2026-12-15T20:48:26.714073+00:00"
     },
     "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/": {
       "source": "Space News",
@@ -12990,7 +12990,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:28:17.898342+00:00"
+      "retrieved_at": "2026-12-15T20:48:30.914512+00:00"
     },
     "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/": {
       "source": "Space News",
@@ -13000,7 +13000,7 @@
       "author": "Terran Orbital",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:28:22.162295+00:00"
+      "retrieved_at": "2026-12-15T20:48:35.178284+00:00"
     },
     "https://spacenews.com/basalt-space-why-were-here/": {
       "source": "Space News",
@@ -28170,7 +28170,7 @@
       "author": "Amy Harmon",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:20:01.690171+00:00"
+      "retrieved_at": "2026-12-15T20:40:02.796966+00:00"
     },
     "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html": {
       "source": "NYT Business",
@@ -31250,7 +31250,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:28:00.932016+00:00"
+      "retrieved_at": "2026-12-15T20:48:14.084044+00:00"
     },
     "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/": {
       "source": "Space News",
@@ -31260,7 +31260,7 @@
       "author": "AnySignal",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:28:05.212348+00:00"
+      "retrieved_at": "2026-12-15T20:48:18.290662+00:00"
     },
     "https://www.space.com/entertainment/space-movies-shows/spacegodzilla-strikes-earth-in-bombastic-first-trailer-for-godzilla-x-kong-supernova-video": {
       "source": "Space.com",
@@ -44720,7 +44720,7 @@
       "author": "Colby Smith",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:20:46.899548+00:00"
+      "retrieved_at": "2026-12-15T20:40:46.904533+00:00"
     },
     "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman": {
       "source": "NPR News",
@@ -49530,7 +49530,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:27:48.151882+00:00"
+      "retrieved_at": "2026-12-15T20:48:01.283458+00:00"
     },
     "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/": {
       "source": "Space News",
@@ -49540,7 +49540,7 @@
       "author": "Sandra Erwin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:27:52.531837+00:00"
+      "retrieved_at": "2026-12-15T20:48:05.617915+00:00"
     },
     "https://spacenews.com/a-new-test-for-space-force-acquisition/": {
       "source": "Space News",
@@ -49550,7 +49550,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:27:56.721173+00:00"
+      "retrieved_at": "2026-12-15T20:48:09.873511+00:00"
     },
     "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14": {
       "source": "Space.com",
@@ -56810,7 +56810,7 @@
       "author": "Taz Ali",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:23:31.232836+00:00"
+      "retrieved_at": "2026-12-15T20:43:24.177468+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/": {
       "source": "WashPost Politics",
@@ -56820,7 +56820,7 @@
       "author": "Lior Soroka, Sammy Westfall",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:21.226652+00:00"
+      "retrieved_at": "2026-12-15T20:45:18.763261+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/": {
       "source": "WashPost World",
@@ -56880,7 +56880,7 @@
       "author": "Dan Merica",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:14.651805+00:00"
+      "retrieved_at": "2026-12-15T20:45:11.818408+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/13/jd-vance-tells-business-leaders-era-globalism-is-over/": {
       "source": "WashPost Politics",
@@ -56890,7 +56890,7 @@
       "author": "Victoria Bisset",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:16.842698+00:00"
+      "retrieved_at": "2026-12-15T20:45:14.153592+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/13/trumps-state-union-that-pelosi-famously-tore-up-will-be-her-new-institute/": {
       "source": "WashPost Politics",
@@ -56900,7 +56900,7 @@
       "author": "Maegan Vazquez",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:19.042771+00:00"
+      "retrieved_at": "2026-12-15T20:45:16.393170+00:00"
     },
     "https://www.washingtonpost.com/technology/2026/12/13/biden-era-commerce-secretary-accuses-lutnick-dereliction-duty-nvidia/": {
       "source": "WashPost Politics",
@@ -62800,7 +62800,7 @@
       "author": "Michael Anthony Adams, Alessandro Pavone, Ahmed Baider, Mark Boyer and Jon Hazell",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:18:23.784813+00:00"
+      "retrieved_at": "2026-12-15T20:38:22.880963+00:00"
     },
     "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html": {
       "source": "NYT World",
@@ -64290,7 +64290,7 @@
       "author": "John Otis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:26:56.354769+00:00"
+      "retrieved_at": "2026-12-15T20:46:57.533975+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/pilot-who-dropped-pro-democracy-leaflets-over-cuba-arrested-while-walking-dog/": {
       "source": "WashPost National",
@@ -64300,7 +64300,7 @@
       "author": "Terrence McCoy",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:26:58.538946+00:00"
+      "retrieved_at": "2026-12-15T20:46:59.840794+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/": {
       "source": "WashPost World",
@@ -64310,7 +64310,7 @@
       "author": "Lior Soroka",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:23:17.801221+00:00"
+      "retrieved_at": "2026-12-15T20:43:10.925783+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/14/blast-serbian-tnt-plant-feeds-europes-fears-russian-attacks/": {
       "source": "WashPost World",
@@ -64320,7 +64320,7 @@
       "author": "Steve Hendrix, Greg Miller",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:23:19.988524+00:00"
+      "retrieved_at": "2026-12-15T20:43:13.136615+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/14/uk-lawmakers-urge-review-prince-harrys-security-british-media-report/": {
       "source": "WashPost World",
@@ -64330,7 +64330,7 @@
       "author": "Victoria Bisset",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:23:22.272774+00:00"
+      "retrieved_at": "2026-12-15T20:43:15.336749+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/14/microsoft-outage-affects-flights-india/": {
       "source": "WashPost Business",
@@ -64340,7 +64340,7 @@
       "author": "Victoria Bisset",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:52.074396+00:00"
+      "retrieved_at": "2026-12-15T20:45:52.233571+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/": {
       "source": "WashPost World",
@@ -64350,7 +64350,7 @@
       "author": "Suzan Haidamous, Mohamad  El Chamaa",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:23:26.745109+00:00"
+      "retrieved_at": "2026-12-15T20:43:19.707019+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/14/deadly-earthquake-kills-least-61-northwest-china/": {
       "source": "WashPost World",
@@ -64360,7 +64360,7 @@
       "author": "Joshua Yang, Rudy Lu, Huiyee Chiew",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:23:28.883612+00:00"
+      "retrieved_at": "2026-12-15T20:43:21.964878+00:00"
     },
     "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/": {
       "source": "WashPost Politics",
@@ -64370,7 +64370,7 @@
       "author": "Perry Stein",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:31.573619+00:00"
+      "retrieved_at": "2026-12-15T20:44:28.553237+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/g-20-opening-marked-by-disagreements-over-ukraine-russia/": {
       "source": "WashPost Politics",
@@ -64380,7 +64380,7 @@
       "author": "Michael Birnbaum, Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:33.802681+00:00"
+      "retrieved_at": "2026-12-15T20:44:30.737967+00:00"
     },
     "https://www.washingtonpost.com/politics/interactive/2026/11/30/supreme-courts-biggest-cases-2026-2027-term/": {
       "source": "WashPost National",
@@ -64390,7 +64390,7 @@
       "author": "Justin Jouvenal, Julian  Mark, Aadit Tambe, Eric Lau",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:26:49.700647+00:00"
+      "retrieved_at": "2026-12-15T20:46:50.876240+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/": {
       "source": "WashPost National",
@@ -64400,7 +64400,7 @@
       "author": "Katie Mettler, Hannah Knowles",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:26:47.513681+00:00"
+      "retrieved_at": "2026-12-15T20:46:48.609266+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/trump-signs-trade-deal-with-vietnam/": {
       "source": "WashPost Politics",
@@ -64410,7 +64410,7 @@
       "author": "Riley Beggin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:38.377438+00:00"
+      "retrieved_at": "2026-12-15T20:44:35.313956+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/speaker-johnson-says-hes-weighing-impact-he-could-have-outside-congress/": {
       "source": "WashPost National",
@@ -64420,7 +64420,7 @@
       "author": "Mariana Alfaro",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:27:00.805796+00:00"
+      "retrieved_at": "2026-12-15T20:47:02.130123+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/supreme-court-declines-challenge-ten-commandments-classrooms/": {
       "source": "WashPost National",
@@ -64430,7 +64430,7 @@
       "author": "Justin Jouvenal, Michelle Boorstein, Julian  Mark",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:27:03.094469+00:00"
+      "retrieved_at": "2026-12-15T20:47:04.500689+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/trump-keeps-getting-accused-breaking-law-his-construction-projects/": {
       "source": "WashPost Politics",
@@ -64440,7 +64440,7 @@
       "author": "Amber Phillips",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:45.137279+00:00"
+      "retrieved_at": "2026-12-15T20:44:42.177439+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/us-canada-unfinished-trade-deal-highlights-lack-g-20-agreements/": {
       "source": "WashPost Politics",
@@ -64450,7 +64450,7 @@
       "author": "Michael Birnbaum",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:47.632899+00:00"
+      "retrieved_at": "2026-12-15T20:44:44.465662+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/white-house-ballroom-donors-pressed-allegations-favorable-treatment/": {
       "source": "WashPost Politics",
@@ -64460,7 +64460,7 @@
       "author": "Jonathan O'Connell",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:49.899287+00:00"
+      "retrieved_at": "2026-12-15T20:44:46.961121+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/trump-gets-an-arch-florida-if-not-washington/": {
       "source": "WashPost Politics",
@@ -64470,7 +64470,7 @@
       "author": "Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:52.210041+00:00"
+      "retrieved_at": "2026-12-15T20:44:49.249795+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/ron-desantis-rules-out-senate-run-amid-speculation-over-white-house-bid/": {
       "source": "WashPost Politics",
@@ -64480,7 +64480,7 @@
       "author": "Cate Cadell",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:54.475839+00:00"
+      "retrieved_at": "2026-12-15T20:44:51.513623+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/washington-post-wants-hear-people-who-bought-trump-crypto-coins/": {
       "source": "WashPost Politics",
@@ -64490,7 +64490,7 @@
       "author": "Meryl Kornfield",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:56.765187+00:00"
+      "retrieved_at": "2026-12-15T20:44:53.721228+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/trump-suggests-ivanka-or-melania-un-ambassador-ivanka-rules-herself-out/": {
       "source": "WashPost Politics",
@@ -64500,7 +64500,7 @@
       "author": "Taz Ali",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:59.035201+00:00"
+      "retrieved_at": "2026-12-15T20:44:56.010860+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/whos-coming-g-20-summit-whos-missing/": {
       "source": "WashPost Politics",
@@ -64510,7 +64510,7 @@
       "author": "Taz Ali",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:01.249114+00:00"
+      "retrieved_at": "2026-12-15T20:44:58.297946+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/2028-presidential-primary-is-looking-very-male/": {
       "source": "WashPost Politics",
@@ -64520,7 +64520,7 @@
       "author": "Dan Merica",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:03.441553+00:00"
+      "retrieved_at": "2026-12-15T20:45:00.585669+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/inside-trump-schumer-relationship/": {
       "source": "WashPost Politics",
@@ -64530,7 +64530,7 @@
       "author": "Mica Soellner",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:05.705608+00:00"
+      "retrieved_at": "2026-12-15T20:45:02.850669+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/trump-hosts-world-leaders-his-resorts-enriching-family-business/": {
       "source": "WashPost Politics",
@@ -64540,7 +64540,7 @@
       "author": "Dan Diamond, Michael Birnbaum",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:08.018199+00:00"
+      "retrieved_at": "2026-12-15T20:45:05.058510+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/democrats-fear-high-profile-losses-have-entrenched-presidential-gender-barrier/": {
       "source": "WashPost Politics",
@@ -64550,7 +64550,7 @@
       "author": "Dan Merica, Liz Goodwin, Mariana Alfaro",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:12.386825+00:00"
+      "retrieved_at": "2026-12-15T20:45:09.614284+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/he-was-key-houses-epstein-investigation-now-he-has-his-sights-set-trump/": {
       "source": "WashPost Politics",
@@ -64560,7 +64560,7 @@
       "author": "Mariana Alfaro",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:10.204376+00:00"
+      "retrieved_at": "2026-12-15T20:45:07.345601+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/14/max-out-your-hsa-triple-tax-perks/": {
       "source": "WashPost Business",
@@ -64570,7 +64570,7 @@
       "author": "Maurie Backman",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:45.417369+00:00"
+      "retrieved_at": "2026-12-15T20:45:45.452868+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/14/jobless-benefit-offices-additional-states-go-dark/": {
       "source": "WashPost National",
@@ -64580,7 +64580,7 @@
       "author": "Lauren Kaori Gurley",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:26:51.881536+00:00"
+      "retrieved_at": "2026-12-15T20:46:53.082289+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/14/whats-warren-buffetts-will/": {
       "source": "WashPost Business",
@@ -64590,7 +64590,7 @@
       "author": "Miriam Waldvogel",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:49.889412+00:00"
+      "retrieved_at": "2026-12-15T20:45:50.020088+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/14/trump-drops-jamie-dimon-jpmorgan-lawsuit-over-post-jan-6-debanking/": {
       "source": "WashPost National",
@@ -64600,7 +64600,7 @@
       "author": "Steve Thompson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:27:12.036831+00:00"
+      "retrieved_at": "2026-12-15T20:47:13.465863+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/14/gift-card-deals-holiday-season-smart-buy-or-spending-trap/": {
       "source": "WashPost Business",
@@ -64610,7 +64610,7 @@
       "author": "Natasha Etzel",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:58.810318+00:00"
+      "retrieved_at": "2026-12-15T20:45:58.889015+00:00"
     },
     "https://www.washingtonpost.com/technology/2026/12/14/americas-newest-elites-promised-give-away-billions-who-deserves-it-most/": {
       "source": "WashPost Business",
@@ -64620,7 +64620,7 @@
       "author": "Nitasha Tiku",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:56.545489+00:00"
+      "retrieved_at": "2026-12-15T20:45:56.705720+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/14/lisa-cook-criminal-investigation-not-active-white-house-panel-says/": {
       "source": "WashPost Business",
@@ -64630,7 +64630,7 @@
       "author": "Steve Thompson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:26:01.095870+00:00"
+      "retrieved_at": "2026-12-15T20:46:01.073247+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/14/im-retail-expert-heres-why-returning-clothes-is-getting-harder/": {
       "source": "WashPost Business",
@@ -64640,7 +64640,7 @@
       "author": "Lauren Beitelspacher | The Conversation",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:26:03.305547+00:00"
+      "retrieved_at": "2026-12-15T20:46:03.339159+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/naizaya-gaddist-teen-accused-liang-subway-death-case-faces-adult-court/": {
       "source": "WashPost National",
@@ -64650,7 +64650,7 @@
       "author": "Amy B Wang",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:26:54.169901+00:00"
+      "retrieved_at": "2026-12-15T20:46:55.265045+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/oklahoma-towns-police-force-quits-after-officer-used-taser-70-year-old/": {
       "source": "WashPost National",
@@ -64660,7 +64660,7 @@
       "author": "Taz Ali",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:27:05.261207+00:00"
+      "retrieved_at": "2026-12-15T20:47:06.704791+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/merriam-webster-reveals-its-2026-word-year-agency/": {
       "source": "WashPost National",
@@ -64670,7 +64670,7 @@
       "author": "Violet Jira",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:27:07.554063+00:00"
+      "retrieved_at": "2026-12-15T20:47:08.993064+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/azealia-banks-show-canceled-after-racist-comments-about-chef-killed-new-york/": {
       "source": "WashPost National",
@@ -64680,7 +64680,7 @@
       "author": "Victoria Bisset",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:27:09.769499+00:00"
+      "retrieved_at": "2026-12-15T20:47:11.260392+00:00"
     },
     "https://www.washingtonpost.com/education/2026/12/14/college-students-are-home-holidays-many-wont-ever-go-back/": {
       "source": "WashPost National",
@@ -64690,7 +64690,7 @@
       "author": "Jon Marcus",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:27:14.194638+00:00"
+      "retrieved_at": "2026-12-15T20:47:15.836108+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/how-14-year-old-is-finding-ways-connect-without-social-media/": {
       "source": "WashPost National",
@@ -64700,7 +64700,7 @@
       "author": "Casey Parks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:27:16.426438+00:00"
+      "retrieved_at": "2026-12-15T20:47:18.042805+00:00"
     },
     "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/": {
       "source": "TechCrunch",
@@ -69430,7 +69430,7 @@
       "author": "Dan Lamothe, Noah Robertson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:29.409837+00:00"
+      "retrieved_at": "2026-12-15T20:44:26.370978+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/trump-holds-g-20-dinner-mar-a-lago-snarling-florida-traffic/": {
       "source": "WashPost Politics",
@@ -69440,7 +69440,7 @@
       "author": "Dan Diamond, Michael Birnbaum",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:24.961897+00:00"
+      "retrieved_at": "2026-12-15T20:44:21.897434+00:00"
     },
     "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/": {
       "source": "TechCrunch",
@@ -69940,7 +69940,7 @@
       "author": "Dan Diamond, Jake Spring",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:27.145287+00:00"
+      "retrieved_at": "2026-12-15T20:44:24.163960+00:00"
     },
     "https://www.bloomberg.com/news/articles/2026-12-15/colombian-government-pledges-to-cut-budget-by-900-million": {
       "source": "Bloomberg Markets",
@@ -70640,7 +70640,7 @@
       "author": "Samantha Schmidt, Anthony Faiola, Helena Carpio",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:23:10.834265+00:00"
+      "retrieved_at": "2026-12-15T20:43:04.084083+00:00"
     },
     "https://www.ft.com/content/f8742877-de1a-4b1b-a0e3-11a919e729c4?syn-25a6b1a6=1": {
       "source": "Financial Times",
@@ -72036,11 +72036,11 @@
       "source": "NYT World",
       "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
       "title": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
-      "date": "Tue, 15 Dec 2026 20:13:10 +0000",
+      "date": "Tue, 15 Dec 2026 20:36:29 +0000",
       "author": "The New York Times",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:17:58.537205+00:00"
+      "retrieved_at": "2026-12-15T20:37:53.208634+00:00"
     },
     "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html": {
       "source": "NYT World",
@@ -72120,7 +72120,7 @@
       "author": "Jack Nicas, Alex Pena, Ben Laffin, Ed Augustin, Diana Karla Hernández and Dariel Pradas",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:18:19.592328+00:00"
+      "retrieved_at": "2026-12-15T20:38:18.672697+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html": {
       "source": "NYT Politics",
@@ -72130,7 +72130,7 @@
       "author": "Dustin Volz and Sheera Frenkel",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:19:42.521311+00:00"
+      "retrieved_at": "2026-12-15T20:39:44.465894+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-doral-resort-leaders-stay.html": {
       "source": "NYT US",
@@ -72230,7 +72230,7 @@
       "author": "Aruni Soni",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:20:28.497922+00:00"
+      "retrieved_at": "2026-12-15T20:40:28.793526+00:00"
     },
     "https://www.nytimes.com/2026/12/15/science/mink-farm-bird-flu-outbreak.html": {
       "source": "NYT Science",
@@ -72240,7 +72240,7 @@
       "author": "David Quammen",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:19:56.780455+00:00"
+      "retrieved_at": "2026-12-15T20:39:58.177799+00:00"
     },
     "https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html": {
       "source": "NYT Science",
@@ -72270,7 +72270,7 @@
       "author": "Evan Gorelick",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:20:32.800143+00:00"
+      "retrieved_at": "2026-12-15T20:40:33.084719+00:00"
     },
     "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html": {
       "source": "NYT Business",
@@ -72350,7 +72350,7 @@
       "author": "Maya Salam",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:20:37.588329+00:00"
+      "retrieved_at": "2026-12-15T20:40:37.897279+00:00"
     },
     "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways": {
       "source": "NPR News",
@@ -73390,7 +73390,7 @@
       "author": "Taz Ali",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:23:04.178395+00:00"
+      "retrieved_at": "2026-12-15T20:42:57.426210+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/15/nigeria-has-most-conflict-deaths-world-after-ukraine-says-report/": {
       "source": "WashPost World",
@@ -73400,7 +73400,7 @@
       "author": "Rael Ombuor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:23:06.327916+00:00"
+      "retrieved_at": "2026-12-15T20:42:59.715113+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/15/planned-military-base-near-hiroshima-city-peace-has-some-uneasy/": {
       "source": "WashPost World",
@@ -73410,7 +73410,7 @@
       "author": "Joshua Yang, Chie Tanaka",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:23:08.550542+00:00"
+      "retrieved_at": "2026-12-15T20:43:01.887000+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/armenian-leader-documents-g20-social-media/": {
       "source": "WashPost Politics",
@@ -73420,7 +73420,7 @@
       "author": "Michael Birnbaum",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:00.212664+00:00"
+      "retrieved_at": "2026-12-15T20:43:57.015446+00:00"
     },
     "https://www.washingtonpost.com/politics/interactive/2026/09/29/how-trumps-sweeping-changes-are-remaking-washington/": {
       "source": "WashPost Politics",
@@ -73430,7 +73430,7 @@
       "author": "Aaron Steckelberg, Leslie Shapiro, Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:02.474997+00:00"
+      "retrieved_at": "2026-12-15T20:43:59.306412+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/gop-senate-margin-narrows-first-incoming-democrat-joins-chamber/": {
       "source": "WashPost Politics",
@@ -73440,7 +73440,7 @@
       "author": "Matthew Choi",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:04.680611+00:00"
+      "retrieved_at": "2026-12-15T20:44:01.601091+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/republican-urges-caution-against-gop-attacks-aoc/": {
       "source": "WashPost Politics",
@@ -73450,7 +73450,7 @@
       "author": "Mica Soellner",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:06.876802+00:00"
+      "retrieved_at": "2026-12-15T20:44:03.803499+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/justice-dept-asks-appeals-court-allow-trumps-arch-citing-risks-harm-death/": {
       "source": "WashPost Politics",
@@ -73460,7 +73460,7 @@
       "author": "Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:08.998138+00:00"
+      "retrieved_at": "2026-12-15T20:44:06.068643+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/trump-tells-world-leaders-he-doesnt-like-or-respect-some-them/": {
       "source": "WashPost Politics",
@@ -73470,7 +73470,7 @@
       "author": "Victoria Bisset",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:11.211963+00:00"
+      "retrieved_at": "2026-12-15T20:44:08.273157+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/talarico-faces-gop-criticism-saying-jesus-would-have-been-detained-by-ice/": {
       "source": "WashPost Politics",
@@ -73480,7 +73480,7 @@
       "author": "Taz Ali",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:13.501188+00:00"
+      "retrieved_at": "2026-12-15T20:44:10.561788+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/most-democratic-voters-say-kamala-harris-shouldnt-run-2028-poll-finds/": {
       "source": "WashPost Politics",
@@ -73490,7 +73490,7 @@
       "author": "Karen Tumulty, Scott Clement",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:15.810609+00:00"
+      "retrieved_at": "2026-12-15T20:44:12.849633+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/democrats-look-inroads-with-maha-supporters/": {
       "source": "WashPost Politics",
@@ -73500,7 +73500,7 @@
       "author": "Dan Merica",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:18.200875+00:00"
+      "retrieved_at": "2026-12-15T20:44:15.140114+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/what-alexandria-ocasio-cortez-learned-about-decision-making-her-ex-life-coach/": {
       "source": "WashPost Politics",
@@ -73510,7 +73510,7 @@
       "author": "Liz Goodwin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:24:20.385759+00:00"
+      "retrieved_at": "2026-12-15T20:44:17.425525+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/15/new-york-times-signs-deal-let-google-use-its-content-ai-products/": {
       "source": "WashPost Business",
@@ -73520,7 +73520,7 @@
       "author": "Scott Nover",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:38.730460+00:00"
+      "retrieved_at": "2026-12-15T20:45:38.713684+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/15/principal-financial-restores-some-account-access-after-extended-outage/": {
       "source": "WashPost Business",
@@ -73530,7 +73530,7 @@
       "author": "Mark Dent",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:41.050405+00:00"
+      "retrieved_at": "2026-12-15T20:45:41.001920+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/15/home-sellers-some-markets-are-offering-buyers-something-extra/": {
       "source": "WashPost Business",
@@ -73540,7 +73540,7 @@
       "author": "John Csiszar",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:34.290902+00:00"
+      "retrieved_at": "2026-12-15T20:45:34.137563+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/15/climate-economist-guide-lowering-home-energy-costs/": {
       "source": "WashPost Business",
@@ -73550,7 +73550,7 @@
       "author": "Michelle Singletary",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:43.228789+00:00"
+      "retrieved_at": "2026-12-15T20:45:43.186222+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/15/victim-milwaukee-mosque-shooting-be-laid-rest/": {
       "source": "WashPost National",
@@ -73560,7 +73560,7 @@
       "author": "Brady Dennis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:26:29.755401+00:00"
+      "retrieved_at": "2026-12-15T20:46:30.099218+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/15/faa-probes-ground-collision-between-passenger-jets-new-york-airport/": {
       "source": "WashPost National",
@@ -73570,7 +73570,7 @@
       "author": "Taz Ali",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:26:32.018850+00:00"
+      "retrieved_at": "2026-12-15T20:46:32.397503+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/15/minnesota-blasts-trump-administration-pausing-disaster-aid/": {
       "source": "WashPost National",
@@ -73580,7 +73580,7 @@
       "author": "Brianna Sacks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:26:34.201515+00:00"
+      "retrieved_at": "2026-12-15T20:46:34.776968+00:00"
     },
     "https://www.washingtonpost.com/education/2026/12/15/they-can-finally-separate-their-student-debt-forgiveness-is-another-matter/": {
       "source": "WashPost National",
@@ -73590,7 +73590,7 @@
       "author": "Danielle Douglas-Gabriel",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:26:36.467412+00:00"
+      "retrieved_at": "2026-12-15T20:46:37.067182+00:00"
     },
     "https://www.washingtonpost.com/religion/2026/12/10/josh-hawley-wants-americans-pray-fast-what-is-he-asking-god/": {
       "source": "WashPost National",
@@ -73600,7 +73600,7 @@
       "author": "Michelle Boorstein",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:26:38.673400+00:00"
+      "retrieved_at": "2026-12-15T20:46:39.353467+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/15/democratic-senate-report-alleges-improper-meddling-by-doj-immigration-courts/": {
       "source": "WashPost National",
@@ -73610,7 +73610,7 @@
       "author": "John Woodrow Cox",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:26:40.963324+00:00"
+      "retrieved_at": "2026-12-15T20:46:41.640907+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/first-flock-drew-ire-now-cities-are-rethinking-all-license-plate-readers/": {
       "source": "WashPost National",
@@ -73620,7 +73620,7 @@
       "author": "Annie Gowen",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:26:43.103310+00:00"
+      "retrieved_at": "2026-12-15T20:46:44.034539+00:00"
     },
     "https://www.washingtonpost.com/weather/2026/12/15/this-year-winter-florida-wont-be-same/": {
       "source": "WashPost National",
@@ -73630,7 +73630,7 @@
       "author": "Ben Noll",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:26:45.330048+00:00"
+      "retrieved_at": "2026-12-15T20:46:46.299505+00:00"
     },
     "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/": {
       "source": "TechCrunch",
@@ -76305,12 +76305,12 @@
     "https://thehill.com/homenews/administration/6280536-live-updates-trump-g20-house-senate/": {
       "source": "The Hill",
       "link": "https://thehill.com/homenews/administration/6280536-live-updates-trump-g20-house-senate/",
-      "title": "Live updates: Trump takes shots at G20 members; House tees up key votes",
-      "date": "Tue, 15 Dec 2026 17:21:52 +0000",
+      "title": "Live updates: House pulls FISA vote; Trump wraps G20 with 'Doral Declaration'",
+      "date": "Tue, 15 Dec 2026 20:05:58 +0000",
       "author": "The Hill staff",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T18:00:33.518248+00:00"
+      "retrieved_at": "2026-12-15T20:49:40.800469+00:00"
     },
     "https://thehill.com/policy/technology/6281931-states-sue-trump-cftc-rule/": {
       "source": "The Hill",
@@ -76930,7 +76930,7 @@
       "author": "TNN",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:30:46.234160+00:00"
+      "retrieved_at": "2026-12-15T20:51:04.745343+00:00"
     },
     "https://timesofindia.indiatimes.com/city/mumbai/mumbais-winter-pollution-surged-47-1-during-2022-23-la-nia-despite-no-comparable-rise-in-emissions-study-finds-changing-wind-patterns-carried-pollutants-from-north-india/articleshow/136765943.cms": {
       "source": "Times of India",
@@ -76940,7 +76940,7 @@
       "author": "CHITTARANJAN TEMBHEKAR",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:30:50.831280+00:00"
+      "retrieved_at": "2026-12-15T20:51:09.171421+00:00"
     },
     "https://timesofindia.indiatimes.com/world/uk/two-british-brothers-inherited-a-247-acre-farm-their-family-had-owned-since-1888-a-judge-has-ruled-that-a-promise-made-at-their-mothers-funeral-in-1997-binds-one-brother-to-leave-his-share-to-the-others-children/articleshow/136763773.cms": {
       "source": "Times of India",
@@ -76990,7 +76990,7 @@
       "author": "TNN",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:31:23.001339+00:00"
+      "retrieved_at": "2026-12-15T20:51:46.255823+00:00"
     },
     "https://timesofindia.indiatimes.com/sports/nhl/news/connor-mcdavid-receives-just-two-minutes-after-a-controversial-hit-on-montreal-canadiens-defenseman-alexandre-carrier-during-nhl-match/articleshow/136764112.cms": {
       "source": "Times of India",
@@ -77080,7 +77080,7 @@
       "author": "AYUSH PANDEY",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:30:55.193128+00:00"
+      "retrieved_at": "2026-12-15T20:51:18.010171+00:00"
     },
     "https://timesofindia.indiatimes.com/city/kochi/kerala-woman-moved-to-uk-for-higher-studies-began-living-with-a-man-hc-urges-her-to-contact-parents-worried-about-her-safety-and-visit-them-occasionally/articleshow/136755714.cms": {
       "source": "Times of India",
@@ -77090,7 +77090,7 @@
       "author": "TOI CITY DESK",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:30:59.634446+00:00"
+      "retrieved_at": "2026-12-15T20:51:22.297093+00:00"
     },
     "https://timesofindia.indiatimes.com/india/chhattisgarh-assembly-protest-what-is-sarva-adivasi-samaj-why-thousands-of-tribal-protesters-storm-the-house/articleshow/136758263.cms": {
       "source": "Times of India",
@@ -77120,7 +77120,7 @@
       "author": "LAIRENLAKPAM WARLI",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:31:04.314550+00:00"
+      "retrieved_at": "2026-12-15T20:51:27.035221+00:00"
     },
     "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ind-vs-sl-2nd-odi-will-mohammed-siraj-get-a-go-at-familiar-chinnaswamy/articleshow/136761388.cms": {
       "source": "Times of India",
@@ -77190,7 +77190,7 @@
       "author": "AYUSH PANDEY",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:31:08.868525+00:00"
+      "retrieved_at": "2026-12-15T20:51:32.519674+00:00"
     },
     "https://timesofindia.indiatimes.com/india/tvs-smashed-offices-ransacked-protesters-run-riot-inside-chhattisgarh-assembly-videos-capture-chaos/articleshow/136758414.cms": {
       "source": "Times of India",
@@ -77210,7 +77210,7 @@
       "author": "TIMESOFINDIA.COM",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:31:13.557145+00:00"
+      "retrieved_at": "2026-12-15T20:51:37.221129+00:00"
     },
     "https://timesofindia.indiatimes.com/city/chandigarh/home-to-malana-manali-kullu-sees-5x-rise-in-built-up-area-in-30-years/articleshow/136738829.cms": {
       "source": "Times of India",
@@ -77220,7 +77220,7 @@
       "author": "ROHIT MULLICK",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:31:17.979114+00:00"
+      "retrieved_at": "2026-12-15T20:51:41.729621+00:00"
     },
     "https://timesofindia.indiatimes.com/sports/cricket/news/now-new-zealand-all-rounder-signs-pakistan-super-league-deal-despite-being-listed-for-ipl-2027-auction/articleshow/136758291.cms": {
       "source": "Times of India",
@@ -78240,7 +78240,7 @@
       "author": "Siobhán O’Grady",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:18:02.937238+00:00"
+      "retrieved_at": "2026-12-15T20:37:57.615857+00:00"
     },
     "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html": {
       "source": "NYT Politics",
@@ -78250,7 +78250,7 @@
       "author": "Michael D. Shear",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:19:33.906088+00:00"
+      "retrieved_at": "2026-12-15T20:39:36.069670+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html": {
       "source": "NYT Politics",
@@ -78260,7 +78260,7 @@
       "author": "Edward Wong",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:19:38.209463+00:00"
+      "retrieved_at": "2026-12-15T20:39:40.281922+00:00"
     },
     "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit/a-un-panel-accuses-putin-of-directing-the-indoctrination-of-ukrainians-in-occupied-areas": {
       "source": "NYT US",
@@ -78270,17 +78270,17 @@
       "author": "Nick Cumming-Bruce",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:18:54.225932+00:00"
+      "retrieved_at": "2026-12-15T20:38:57.342631+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/ken-paff-dead.html": {
       "source": "NYT US",
       "link": "https://www.nytimes.com/2026/12/15/us/ken-paff-dead.html",
       "title": "Ken Paff Has Died. A Lifelong Labor Organizer, He Sought to Reform the Teamsters.",
-      "date": "Tue, 15 Dec 2026 19:58:43 +0000",
+      "date": "Tue, 15 Dec 2026 20:34:01 +0000",
       "author": "Noam Scheiber",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:18:58.556137+00:00"
+      "retrieved_at": "2026-12-15T20:39:01.602599+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/karen-read-police-lawsuit-settlement.html": {
       "source": "NYT US",
@@ -78290,7 +78290,7 @@
       "author": "Jenna Russell",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:19:03.000411+00:00"
+      "retrieved_at": "2026-12-15T20:39:05.837410+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/pennsylvania-trump-national-federal-scholarship-program.html": {
       "source": "NYT US",
@@ -78300,7 +78300,7 @@
       "author": "Dana Goldstein",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:19:07.313389+00:00"
+      "retrieved_at": "2026-12-15T20:39:10.066075+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-scandal.html": {
       "source": "NYT US",
@@ -78310,7 +78310,7 @@
       "author": "Alan Blinder",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:19:11.556681+00:00"
+      "retrieved_at": "2026-12-15T20:39:14.281895+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html": {
       "source": "NYT US",
@@ -78320,7 +78320,7 @@
       "author": "David Ovalle",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:19:15.869042+00:00"
+      "retrieved_at": "2026-12-15T20:39:18.489548+00:00"
     },
     "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird": {
       "source": "Guardian World",
@@ -78530,7 +78530,7 @@
       "author": "Cate Cadell",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:23:01.865223+00:00"
+      "retrieved_at": "2026-12-15T20:42:55.183150+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/nextgen-america-youth-voter-pac-founded-by-tom-steyer-close-lack-funding/": {
       "source": "WashPost Politics",
@@ -78540,7 +78540,7 @@
       "author": "Amy B Wang",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:23:48.977115+00:00"
+      "retrieved_at": "2026-12-15T20:43:45.914362+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/g-20-meeting-trump-has-final-years-his-presidency-mind/": {
       "source": "WashPost Politics",
@@ -78550,7 +78550,7 @@
       "author": "Michael Birnbaum, Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:23:51.170704+00:00"
+      "retrieved_at": "2026-12-15T20:43:48.178861+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/mike-johnson-says-goodbye-house-speakership-farewell-speech/": {
       "source": "WashPost Politics",
@@ -78560,7 +78560,7 @@
       "author": "Mariana Alfaro",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:23:53.427215+00:00"
+      "retrieved_at": "2026-12-15T20:43:50.455499+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/incoming-progressive-house-freshmen-say-they-now-back-jeffries-speaker/": {
       "source": "WashPost Politics",
@@ -78570,7 +78570,7 @@
       "author": "Mariana Alfaro",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:23:55.595884+00:00"
+      "retrieved_at": "2026-12-15T20:43:52.628962+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/15/trump-sit-deposition-bbc-defamation-case-january/": {
       "source": "WashPost Business",
@@ -78580,7 +78580,7 @@
       "author": "Scott Nover",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:36.473301+00:00"
+      "retrieved_at": "2026-12-15T20:45:36.426092+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/15/fda-approves-galleri-blood-test-dozens-cancers/": {
       "source": "WashPost National",
@@ -78590,7 +78590,7 @@
       "author": "Daniel Wu",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:26:27.424270+00:00"
+      "retrieved_at": "2026-12-15T20:46:27.705453+00:00"
     },
     "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/": {
       "source": "TechCrunch",
@@ -79180,7 +79180,7 @@
       "author": "Mira Bhakta",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:29:50.739394+00:00"
+      "retrieved_at": "2026-12-15T20:50:30.009237+00:00"
     },
     "https://thehill.com/homenews/senate/6282436-hawley-resolution-national-prayer-fasting/": {
       "source": "The Hill",
@@ -79540,7 +79540,7 @@
       "author": "Gina Kolata and Rebecca Robbins",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:20:24.160071+00:00"
+      "retrieved_at": "2026-12-15T20:40:24.577872+00:00"
     },
     "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html": {
       "source": "NYT Business",
@@ -79550,7 +79550,7 @@
       "author": "Reed Abelson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:20:19.721137+00:00"
+      "retrieved_at": "2026-12-15T20:40:20.342841+00:00"
     },
     "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro": {
       "source": "NPR News",
@@ -79610,7 +79610,7 @@
       "author": "Amber Phillips",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:23:46.786082+00:00"
+      "retrieved_at": "2026-12-15T20:43:43.654092+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/15/have-you-done-spending-audit-lately-it-may-be-time/": {
       "source": "WashPost Business",
@@ -79620,7 +79620,7 @@
       "author": "Maurie Backman",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:25:32.028399+00:00"
+      "retrieved_at": "2026-12-15T20:45:31.677517+00:00"
     },
     "https://www.theverge.com/tech/1056900/bluesky-post-edit-button": {
       "source": "The Verge",
@@ -79820,7 +79820,7 @@
       "author": "Miranda Nazzaro",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:29:23.683938+00:00"
+      "retrieved_at": "2026-12-15T20:50:03.114464+00:00"
     },
     "https://thehill.com/homenews/administration/6282475-watch-live-donald-trump-press-conference-g20-summit-wrap/": {
       "source": "The Hill",
@@ -79830,17 +79830,17 @@
       "author": "The Hill Staff",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:29:28.144516+00:00"
+      "retrieved_at": "2026-12-15T20:50:07.664628+00:00"
     },
     "https://thehill.com/homenews/senate/6282342-watch-live-susan-collins-farewell-speech-senate-gop/": {
       "source": "The Hill",
       "link": "https://thehill.com/homenews/senate/6282342-watch-live-susan-collins-farewell-speech-senate-gop/",
-      "title": "Watch live: Susan Collins gives farewell speech",
+      "title": "Susan Collins gives farewell speech",
       "date": "Tue, 15 Dec 2026 19:27:00 +0000",
       "author": "The Hill Staff",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:29:32.652041+00:00"
+      "retrieved_at": "2026-12-15T20:50:12.137143+00:00"
     },
     "https://thehill.com/homenews/administration/6282412-mark-meadows-democrats-learch-left-affordabiity/": {
       "source": "The Hill",
@@ -79850,7 +79850,7 @@
       "author": "Finya Swai",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:29:37.131235+00:00"
+      "retrieved_at": "2026-12-15T20:50:16.665158+00:00"
     },
     "https://thehill.com/homenews/house/6282464-watch-live-house-task-force-declassification-federal-secrets-rfk-assassination-files/": {
       "source": "The Hill",
@@ -79860,7 +79860,7 @@
       "author": "The Hill Staff",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:29:41.666742+00:00"
+      "retrieved_at": "2026-12-15T20:50:21.153219+00:00"
     },
     "https://thehill.com/homenews/house/6282500-house-gop-punts-fisa-vote/": {
       "source": "The Hill",
@@ -79870,7 +79870,7 @@
       "author": "Emily Brooks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:29:46.235051+00:00"
+      "retrieved_at": "2026-12-15T20:50:25.560095+00:00"
     },
     "https://www.abc.net.au/news/2026-12-16/act-portable-long-service-leave-scheme-expanded/107500954": {
       "source": "ABC Australia",
@@ -80020,27 +80020,27 @@
       "author": "Ernesto Londoño",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:18:45.676745+00:00"
+      "retrieved_at": "2026-12-15T20:38:48.905584+00:00"
     },
     "https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice/heres-the-latest": {
       "source": "NYT US",
       "link": "https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice/heres-the-latest",
       "title": "Here’s the latest.",
-      "date": "Tue, 15 Dec 2026 19:51:29 +0000",
+      "date": "Tue, 15 Dec 2026 20:20:59 +0000",
       "author": "Ernesto Londoño and Mitch Smith",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:18:49.937929+00:00"
+      "retrieved_at": "2026-12-15T20:38:53.115215+00:00"
     },
     "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html": {
       "source": "NYT Business",
       "link": "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html",
       "title": "Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’",
-      "date": "Tue, 15 Dec 2026 19:51:32 +0000",
+      "date": "Tue, 15 Dec 2026 20:28:00 +0000",
       "author": "Benjamin Mullin and Michael M. Grynbaum",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:20:15.341947+00:00"
+      "retrieved_at": "2026-12-15T20:40:16.016699+00:00"
     },
     "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html": {
       "source": "NYT Climate",
@@ -80050,7 +80050,7 @@
       "author": "Claire Brown",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:20:42.084958+00:00"
+      "retrieved_at": "2026-12-15T20:40:42.240213+00:00"
     },
     "https://www.theguardian.com/us-news/2026/dec/15/san-francisco-cbp-shooting-educator-killed": {
       "source": "Guardian US",
@@ -80310,7 +80310,7 @@
       "author": "Emily Brooks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:29:14.673670+00:00"
+      "retrieved_at": "2026-12-15T20:49:54.113185+00:00"
     },
     "https://thehill.com/homenews/house/6282640-lieu-criticizes-trump-g20/": {
       "source": "The Hill",
@@ -80320,7 +80320,7 @@
       "author": "Mira Bhakta",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:29:19.209510+00:00"
+      "retrieved_at": "2026-12-15T20:49:58.632053+00:00"
     },
     "https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198": {
       "source": "ABC Australia",
@@ -80350,7 +80350,7 @@
       "author": "PRIYANKA JAISWAL",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:30:36.975515+00:00"
+      "retrieved_at": "2026-12-15T20:50:46.875093+00:00"
     },
     "https://www.scmp.com/news/world/united-states-canada/article/3378225/immigration-officer-charged-killing-us-citizen-alex-pretti-during-trump-crackdown": {
       "source": "South China Morning Post",
@@ -80390,7 +80390,7 @@
       "author": "Mitch Smith",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:18:28.493341+00:00"
+      "retrieved_at": "2026-12-15T20:38:32.042175+00:00"
     },
     "https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice/alex-pretti-was-a-nurse-and-legal-gun-owner-who-had-protested-ice": {
       "source": "NYT US",
@@ -80400,17 +80400,17 @@
       "author": "Mitch Smith",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:18:32.861675+00:00"
+      "retrieved_at": "2026-12-15T20:38:36.257482+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/times-papers-archive-175.html": {
       "source": "NYT US",
       "link": "https://www.nytimes.com/2026/12/15/us/times-papers-archive-175.html",
       "title": "The Times Pages You Couldn’t Throw Away",
-      "date": "Tue, 15 Dec 2026 19:58:38 +0000",
+      "date": "Tue, 15 Dec 2026 20:35:09 +0000",
       "author": "Elizabeth Yuan, Shreeya Sinha and Ama Sarpomaa",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:18:37.145297+00:00"
+      "retrieved_at": "2026-12-15T20:38:40.473905+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/agents-raymundo-gutierrez-alex-pretti.html": {
       "source": "NYT US",
@@ -80420,7 +80420,7 @@
       "author": "Ernesto Londoño",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:18:41.400957+00:00"
+      "retrieved_at": "2026-12-15T20:38:44.691288+00:00"
     },
     "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder": {
       "source": "Guardian World",
@@ -80450,7 +80450,7 @@
       "author": "Cate Cadell",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T20:23:44.303458+00:00"
+      "retrieved_at": "2026-12-15T20:43:41.441132+00:00"
     },
     "https://phys.org/news/2026-12-indigenous-stewardship-wildfire-emissions-funding.html": {
       "source": "Phys.org",
@@ -80601,6 +80601,296 @@
       "text": "Washington issues a document endorsed by 17 guest nations and every member except Brasilia and the excluded South Africa",
       "summary": "Washington issues a document endorsed by 17 guest nations and every member except Brasilia and the excluded South Africa. The document is endorsed by the 17 guest countries and every members except Brasili and the excludes South Africa.",
       "retrieved_at": "2026-12-15T20:31:30.012803+00:00"
+    },
+    "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html": {
+      "source": "NYT World",
+      "link": "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html",
+      "title": "Why Modern Wars Last So Long",
+      "date": "Tue, 15 Dec 2026 20:34:19 +0000",
+      "author": "Katrin Bennhold",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T20:38:06.057422+00:00"
+    },
+    "https://www.nytimes.com/2026/12/15/us/alex-pretti-family-minnesota.html": {
+      "source": "NYT US",
+      "link": "https://www.nytimes.com/2026/12/15/us/alex-pretti-family-minnesota.html",
+      "title": "For Alex Pretti’s Parents, a Moment That Took Months to Arrive",
+      "date": "Tue, 15 Dec 2026 20:33:08 +0000",
+      "author": "Jack Healy",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T20:38:27.535579+00:00"
+    },
+    "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss": {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
+      "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+      "date": "Tue, 15 Dec 2026 20:04:26 +0000",
+      "author": "Enes Abuomer",
+      "text": "Less than nine months after Russia launched its full-scale invasion of Ukraine, Ukrainian President Volodymyr Zelenskyy addressed the 2022 Group of 20 (G20) summit, in Bali, Indonesia.\n\nHe repeatedly referred to the gathering as the “G19”, pointedly excluding Russia. Russian President Vladimir Putin was absent.\n\nFour years later, Putin addressed world leaders in Miami via video link at the invitation of United States President Donald Trump, while Zelenskyy was not invited.\n\n“The fact that he’s there and that Zelenskyy is not, frankly, is the headline of this summit, and deservedly so,” Michael Carpenter, who served as senior director for Europe on former US President Joe Biden’s National Security Council, told Al Jazeera.\n\nWith Russia back, this time by screen, questions swirl about whether Russia is emerging from international isolation.\n\nTrump justified his decision by pointing to Russia’s G20 membership and Ukraine’s nonmembership. However, nonmembers, including Poland and Qatar, were invited, while founding member South Africa was excluded.\n\nTrump had urged world leaders to be respectful towards Putin, according to Al Jazeera’s on-the-ground reporting.\n\nWhile absent physically from the summit, Putin sent Foreign Minister Sergey Lavrov to lead Russia’s delegation. No official explanation was given for his absence, but his international travel has been complicated by an International Criminal Court (ICC) arrest warrant issued in March 2023 over the alleged unlawful deportation and transfer of Ukrainian children, making international flight plans increasingly complicated for the Russian premier.\n\nThe US is not a party to the Rome Statute establishing the ICC, and has led a crusade against the international court during Trump’s second term, recently issuing sanctions on the legal body.\n\nMeanwhile, Zelenskyy is scheduled to meet French President Emmanuel Macron in Paris on Wednesday for talks on strengthening Ukraine’s air defences.\n\nRussia has retained its G20 membership throughout the war, despite Western calls for its exclusion. However, Putin has not attended its annual summits in person:\n\nIn 2023, Putin also participated remotely in the BRICS summit in South Africa, a party to the Rome Statute.\n\nRussia was excluded from the G8 in 2014 following its annexation of Crimea. In 2022, it was expelled from the Council of Europe and suspended from the UN Human Rights Council.\n\nWestern sanctions targeted Russia’s financial system, energy exports and access to technology. Thousands of companies, including the likes of Coca-Cola and McDonald’s, withdrew at the time. Many have maintained the exit from the Russian market, resulting in lookalike brands like Stars Coffee, a play on Starbucks, to launch in the Eurasian country.\n\nHowever, according to a December report by the Kyiv School of Economics Institute and B4Ukraine, only 569 companies, or 13 percent of those tracked, had fully exited Russia by November, while 2,400 continued doing business there.\n\nCarpenter described European sanctions as “largely performative”.\n\nTorbjorn Becker, director of the Stockholm Institute of Transition Economics at the Stockholm School of Economics, said corporate withdrawals had impacted Russian production, investment and long-term growth despite sanctions circumvention.\n\n“This is a standard theme with sanctions; it is rarely zero or one but somewhere in between, which is perhaps a bit unsatisfactory but does not make sanctions meaningless,” Becker told Al Jazeera.\n\nPutin said on Monday that Russia’s economy had grown by 11.4 percent compared with 2022.\n\n“This is not a realistic number and based on official Russian statistics that we need to be careful with,” Becker warned.\n\nHe argued that understated inflation exaggerated real growth figures, while weak investment, productivity and labour supply would lead to “a long-term economic stagnation at best”.\n\nTrump hosted Putin in Anchorage, Alaska, in August 2025 for talks that failed to produce a Russia-Ukraine ceasefire. They met again last month in Shenzhen, China.\n\nIn September, 14 US senators raised concerns over Russian participation in three US-hosted G20 ministerial meetings in North Carolina and Texas. Among the officials attending was Russian Finance Minister Anton Siluanov, who is subject to US sanctions.\n\nMichael Bociurkiw, a senior fellow at the Atlantic Council, described Monday’s summit as “almost a replay of what started in Anchorage”.\n\n“It takes two to tango,” Trump said on Monday, referring to Russia and Ukraine. “They can both end that war, and they should end the war.”\n\nEuropean leaders challenged Putin after he denied that Russia had invaded Ukraine.\n\n“The greatest contribution Moscow can make to global growth and peace is to end this war,” Italian Prime Minister Giorgia Meloni said.\n\nAddressing Putin’s complaints about sanctions, Macron said: “It’s very simple to lift those sanctions. You just need to put an end to the war that you started.”\n\nGerman Chancellor Friedrich Merz accused Putin of “playing for time”.\n\nMeanwhile, European Union ministers gave political approval to a 22nd sanctions package targeting Russia’s energy sector, shadow fleet and alternative financial channels.\n\nEuropean leaders maintain a steadfast position condemning Moscow’s invasion of Ukraine but have in recent months supported being involved in direct negotiations facilitated by Washington between Ukraine and Russia. On the sidelines, Lavrov met Norwegian Prime Minister Jonas Gahr Store. Germany’s foreign minister met with Lavrov on the sidelines of the UN General Assembly meeting in September.\n\nIn September, Putin attended the BRICS summit in New Delhi alongside Chinese President Xi Jinping and Indian Prime Minister Narendra Modi.\n\n“A G20 is never going to get consensus around sanctions,” Carpenter said.\n\nAccording to Reuters, China and India are on course to import record volumes of Russian oil in 2026, amid changes in US sanctions policy and disruptions caused by the Iran war. Between January and October, China imported 2.34 million barrels of Russian oil per day, while India imported 1.87 million.\n\nIn the wake of the US-Israel war on Iran and raging energy prices, Washington granted India a 30-day waiver to purchase Russian crude oil and petroleum products already loaded onto vessels. In October, Trump indefinitely waived new sanctions and tariffs targeting major importers of Russian oil and natural gas, including India and China, citing efforts to preserve peace negotiations with Moscow.\n\nBecker said China and India had been “the largest buyers and thus supporters of the Russian economy and budget”.\n\nChina also supplied critical inputs for Russia’s war effort and other economic sectors, he said. Just weeks before Russia invaded Ukraine, Beijing and Moscow characterised their bilateral ties as a “friendship without limits”.\n\n“The fact that the US removes sanctions makes this mechanism even stronger since it reduces the price discount [Russia] has to offer buyers of its oil exports,” Becker said.\n\nOn Monday, the US and India announced an interim trade agreement covering $500bn in Indian purchases of US products, including energy and coal, over five years.\n\nMiami reflects Washington’s renewed willingness to engage with Moscow. But beyond the West, Russia has never been entirely isolated.",
+      "summary": " Putin was not invited to the G20 summit, but was invited to meet Donald Trump. Putin has not attended the G 20 summit in person, but has also attended BRICS summit in South Africa.",
+      "retrieved_at": "2026-12-15T20:40:55.314124+00:00"
+    },
+    "https://www.washingtonpost.com/politics/2026/12/15/warrantless-surveillance-programs-future-question-after-house-pulls-vote/": {
+      "source": "WashPost Politics",
+      "link": "https://www.washingtonpost.com/politics/2026/12/15/warrantless-surveillance-programs-future-question-after-house-pulls-vote/",
+      "title": "Warrantless surveillance program’s future in question after House pulls vote",
+      "date": "Tue, 15 Dec 2026 20:30:00 +0000",
+      "author": "Noah Robertson",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T20:43:39.125195+00:00"
+    },
+    "https://www.washingtonpost.com/immigration/2026/12/15/border-patrol-agent-charged-with-second-degree-murder-alex-pretti-shooting/": {
+      "source": "WashPost National",
+      "link": "https://www.washingtonpost.com/immigration/2026/12/15/border-patrol-agent-charged-with-second-degree-murder-alex-pretti-shooting/",
+      "title": "Border Patrol agent charged with second-degree murder in Alex Pretti shooting",
+      "date": "Tue, 15 Dec 2026 20:21:33 +0000",
+      "author": "David Nakamura, Silvia Foster-Frau",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T20:46:25.370155+00:00"
+    },
+    "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/": {
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "date": "Tue, 15 Dec 2026 20:28:45 +0000",
+      "author": "Tim Fernholz",
+      "text": "When Tuesday Labs asked me to come meet their robot, I almost turned down the invitation.\n\nThe startup has built a small humanoid, named Voxel, that it’s positioning as a domestic assistant. The bot’s first job will be tidying your home, the kind of pick-and-place work that robotic arms do in logistics centers, but for you. The catch? It’s not ready to do that kind of work yet.\n\nWhat Voxel can do — and what Tuesday Labs CEO Ros Shinkle has prioritized — is charm people with its ability to emote in various ways, including dancing, offering fist bumps, and standing around looking downright quizzical. Tuesday hired a Pixar animator to develop the robot’s motions, and the robot is designed to be something that Shinkle wants in her house — and that you might want in yours.\n\nThey may be onto something. Outside San Francisco’s Ferry Building on a chilly Thursday morning, passersby reacted to the teleoperated robot with more interest than I’ve seen at similar public demos featuring small humanoid robots. People wanted to touch it, fist bump it, and take pictures with it. In New York City, where Tuesday Labs is headquartered, other companies ask it to appear at holiday parties. It’s orange plastic shell looks great next to a Christmas tree, a Tuesday engineer tells me.\n\nShinkle recognizes success when she sees people “making bids for the robot’s attention.” The decision to prioritize the character of the robot stemmed from a lesson she learned as an engineer at Boston Dynamics, where she was initially frustrated by people anthropomorphizing the robots she had programmed. She realized that people relating to robots was inevitable — “a decision made by evolution long before we were here.” At Tuesday Labs, she decided to lean into that reality.\n\nStill, the challenge with home robots is that they’re not yet very capable. You might recall the fanfare with which 1X began accepting deposits for its Neo in-home robot last year; as of May, none had shipped, and the company declined to say if any have made it out the door since then. Figure AI released the results of its experiments with humanoid robots doing tasks in homes this summer. The task it performed best, making a bed, was completed just 67% of the time.\n\nAfter Figure released its data in September, another robotics founder, Tony Zhao, pointed out that robots with those success rates weren’t ready for real-world work.\n\nZhao’s robotics startup Sunday launched in-home beta testing this month, deploying its own cutesy robots in about 20 homes. Sunday shared some metrics from the project — its robots folded 1,860 garments across 121 assigned tasks, almost always without teleoperator control. But the company didn’t share a success rate or how long a typical folding task took for the robot to complete. Zhao didn’t respond to TechCrunch’s questions about its deployment.\n\nShinkle understands the skepticism these results engender, but she’s confident that the investment in models across a variety of frontier labs will deliver the software that can power her product, pointing to work at Generalist AI, Nvidia’s latest GR00T models, and how OpenAI’s Astra models have proven to be effective at solving mechanical engineering tasks and controlling robots without specific training.\n\nTuesday is not trying to compete with those labs, but instead wants to build out the right evaluations to make their software work in the field. The startup is already working with a variety of physical AI models on its current Voxel build, and beta tests will start in employee homes in the middle of next year. Shinkle sees Tuesday as a “deploy co” that will “win by meeting our customers at a price point that works for them.”\n\nRight now, that means paying $20,000 for a Voxel robot to be delivered in 2028. For that much money, a potential customer could have professional cleaners in their house twice a week. That illustrates the challenge facing home robotics companies; it might also underscore the importance of making sure the robot adds value through aesthetics or entertainment.\n\nShinkle’s startup began with the name Adagy and an effort to build a teleoperation stack for robots. After emerging from Y Combinator in winter 2024, the company didn’t get the traction it expected and pivoted to focus on the in-home robot itself. The new name was chosen to reflect that ambition, with Shinkle calling Tuesday the “most every-day day.”\n\nShinkle, sporting a tiny robot earring, likes to call Voxel a “gentleman in training” and says his personality is intended to be standoffish, a little weird, and not human-like. She imagines the robot having a little step stool to reach high places. As we watch a skeptical dog investigate the robot, she points out how Voxel’s eyes telegraph its motions before it moves, a design touch designed intended to help people feel more comfortable around the robot\n\nEarlier, Shinkle had told me that a robot has no wants or desires beyond what people project onto it. That’s true, with maybe one exception: After its final photo op, the robot had to call it a morning — Voxel needed to save its batteries for a demo with potential investors.",
+      "summary": " Tuesday Labs CEO Ros Shinkle has built a small humanoid, named Voxel, that it’s positioning as a domestic assistant. The robot is designed to be something that Shinkle wants in her house — and that you might want in yours. The challenge with home robots is that they’re not yet very capable",
+      "retrieved_at": "2026-12-15T20:47:30.467356+00:00"
+    },
+    "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal": {
+      "source": "The Verge",
+      "link": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+      "date": "2026-12-15T15:30:00-05:00",
+      "author": "Sheena Vasani",
+      "text": "The Skylight Calendar 2 makes it easy to manage your household schedule, assign chores, and create grocery lists.\n\nThe Skylight Calendar 2 makes it easy to manage your household schedule, assign chores, and create grocery lists.\n\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\n\nWhether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and Best Buy. You can also buy it directly from Skylight for the same price or for $249.99 if you sign up for the company’s optional $79-a-year Plus subscription, which is free until February 1st. If you’d prefer a larger display, the 27-inch Skylight Calendar Max is also matching its all-time low of $499.99 ($100 off) at Amazon, Walmart, and Best Buy.\n\nThe second-gen Skylight Calendar doubles as a household organization tool, bringing your family’s schedules, grocery lists, and chores together in one place. You can sync it with popular calendar services like Google Calendar, Apple Calendar, and Outlook, and color-coded events make it easy to see who needs to be where and when. The latest model is also snappier and easier on the eyes than its first-gen counterpart, thanks to a brighter 1080p touchscreen and interchangeable magnetic frames that are designed to better match your home decor.\n\nBoth of Skylight’s digital calendars are particularly helpful if you’re trying to establish better routines in the new year. For instance, you can create interactive checklists to encourage your kids to make their bed or perform various chores. You can also enable parental controls to prevent them from deleting tasks, and Skylight’s free mobile app lets you update schedules and shared grocery lists on the go. You can even link multiple calendars across households, which is useful for co-parents or those caring for aging relatives.\n\nWhile all of the features above are available without a subscription, Skylight’s optional Plus subscription ($79 a year) gives you access to additional time-saving tools. With it, you can upload photos of event flyers and have Skylight automatically turn them into calendar entries. The subscription also lets you plan meals, reward kids with stars for completing chores, and use the display as a digital photo frame.\n\nSign up to get the best deals on products we’ve found and tested sent to your inbox.\n\nCreate a free account and sign up for Verge Shopping, our newsletter featuring the best deals on products we’ve tested and recommend.\n\nALREADY HAVE AN ACCOUNT? SIGN IN\n\nBack to Verge Homepage\n\nNO THANKS, KEEP READING\n\nBack to Verge Homepage\n\nYour account is ready. Sign up for Verge Shopping below, and add The Verge Daily if you’d like.\n\nSign up to get the best deals on products we’ve found and tested sent to your inbox.\n\nThis is the title for the native ad",
+      "summary": " The Skylight Calendar 2 makes it easy to manage your household schedule, assign chores, and create grocery lists. The 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and Best Buy. You can also buy it directly from Skylight directly from the company",
+      "retrieved_at": "2026-12-15T20:47:36.827111+00:00"
+    },
+    "https://phys.org/news/2026-12-mammal-decades-colorado-mountains.html": {
+      "source": "Phys.org",
+      "link": "https://phys.org/news/2026-12-mammal-decades-colorado-mountains.html",
+      "title": "First new land mammal from the US in eight decades discovered in Colorado's mountains",
+      "date": "Tue, 15 Dec 2026 15:40:01 EST",
+      "author": "",
+      "text": "We’re checking your connection to prevent automated abuse",
+      "summary": "We're checking your connection to prevent automated abuse. We're checking to prevent automatic abuse. The latest link is being used to prevent abuse by automated phone calls.",
+      "retrieved_at": "2026-12-15T20:47:46.633144+00:00"
+    },
+    "https://phys.org/news/2026-12-exploring-impact-antisemitism-faculty-north.html": {
+      "source": "Phys.org",
+      "link": "https://phys.org/news/2026-12-exploring-impact-antisemitism-faculty-north.html",
+      "title": "Exploring the impact of antisemitism on faculty at North American universities",
+      "date": "Tue, 15 Dec 2026 15:30:04 EST",
+      "author": "",
+      "text": "We’re checking your connection to prevent automated abuse",
+      "summary": "We're checking your connection to prevent automated abuse. We're checking to prevent automatic abuse. The latest link is being used to prevent abuse by automated phone calls.",
+      "retrieved_at": "2026-12-15T20:47:51.169827+00:00"
+    },
+    "https://phys.org/news/2026-12-ocean-surface-affect-ecosystems.html": {
+      "source": "Phys.org",
+      "link": "https://phys.org/news/2026-12-ocean-surface-affect-ecosystems.html",
+      "title": "Even below the ocean's surface, heat waves affect ecosystems",
+      "date": "Tue, 15 Dec 2026 15:30:01 EST",
+      "author": "",
+      "text": "We’re checking your connection to prevent automated abuse",
+      "summary": "We're checking your connection to prevent automated abuse. We're checking to prevent automatic abuse. The latest link is being used to prevent abuse by automated phone calls.",
+      "retrieved_at": "2026-12-15T20:47:55.578900+00:00"
+    },
+    "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss": {
+      "source": "STAT News",
+      "link": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss",
+      "title": "STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
+      "date": "Tue, 15 Dec 2026 20:29:15 +0000",
+      "author": "Adam Feuerstein, Angus Chen, Damian Garde,and Matthew Herper",
+      "text": "This is the web version of STAT’s “ASH in 30” newsletter.\n\nMedical conferences are fun, but also stressful. That’s where the new friends pictured below come in: They were among the puppies that were on the exhibit floor at a special display at ASH. Conference organizers say having dogs at events can help doctors and researchers decompress, and also help animal rescue organizations find homes for the puppies and raise funds.\n\nThis is our last newsletter from New Orleans, but we’ll recap this action-packed ASH at our virtual recap event on Thursday!  We hope to see you there!\n\nTo read the rest of this story subscribe to STAT+.\n\nBy Lei Lei Wu and Matthew Herper\n\nBy Elaine Chen and Lei Lei Wu\n\nBy Adam Feuerstein, Angus Chen, Matthew Herper, and Damian Garde\n\nBy Bob Herman and J. Emory Parker\n\nBy Jason Mast, Jonathan Wosen, and Anil Oza",
+      "summary": "This is the web version of STAT’s ‘ASH in 30’ newsletter. This is our last newsletter from New Orleans, but we’ll recap this action-packed ASH at our virtual recap event on Thursday.",
+      "retrieved_at": "2026-12-15T20:48:43.106199+00:00"
+    },
+    "https://www.bloomberg.com/news/videos/2026-12-15/us-pens-trade-deal-with-vietnam-at-g20-video": {
+      "source": "Bloomberg Markets",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-15/us-pens-trade-deal-with-vietnam-at-g20-video",
+      "title": "US Pens Trade Deal With Vietnam at G20",
+      "date": "Tue, 15 Dec 2026 20:33:58 GMT",
+      "author": "",
+      "text": "To continue, please click the box below to let us know you're not a robot.\n\nPlease make sure your browser supports JavaScript and cookies and that you are not blocking them from loading. For more information you can review our Terms of Service and Cookie Policy.\n\nFor inquiries related to this message please contact our support team and provide the reference ID below.\n\nGet the most important global markets news at your fingertips with a Bloomberg.com subscription.",
+      "summary": " The Daily Discussion is a weekly, weekly look at the most important global markets news. Use the Daily Discussion to help you understand today's featured news stories.",
+      "retrieved_at": "2026-12-15T20:48:51.839082+00:00"
+    },
+    "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-open-interest-12-15-2026-video": {
+      "source": "Bloomberg Markets",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-open-interest-12-15-2026-video",
+      "title": "Oracle’s Cloud Boom Meets Nvidia’s AI Jitters",
+      "date": "Tue, 15 Dec 2026 19:45:09 GMT",
+      "author": "",
+      "text": "To continue, please click the box below to let us know you're not a robot.\n\nPlease make sure your browser supports JavaScript and cookies and that you are not blocking them from loading. For more information you can review our Terms of Service and Cookie Policy.\n\nFor inquiries related to this message please contact our support team and provide the reference ID below.\n\nGet the most important global markets news at your fingertips with a Bloomberg.com subscription.",
+      "summary": " The Daily Discussion is a weekly, weekly look at the most important global markets news. Use the Daily Discussion to help you understand today's featured news stories.",
+      "retrieved_at": "2026-12-15T20:48:56.291251+00:00"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users": {
+      "source": "Bloomberg Tech",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users",
+      "title": "Microsoft’s AI Copilot Passes 80 Million Active Weekly Users",
+      "date": "Tue, 15 Dec 2026 20:12:16 GMT",
+      "author": "Brody Ford",
+      "text": "To continue, please click the box below to let us know you're not a robot.\n\nPlease make sure your browser supports JavaScript and cookies and that you are not blocking them from loading. For more information you can review our Terms of Service and Cookie Policy.\n\nFor inquiries related to this message please contact our support team and provide the reference ID below.\n\nGet the most important global markets news at your fingertips with a Bloomberg.com subscription.",
+      "summary": " The Daily Discussion is a weekly, weekly look at the most important global markets news. Use the Daily Discussion to help you understand today's featured news stories.",
+      "retrieved_at": "2026-12-15T20:49:01.414501+00:00"
+    },
+    "https://fortune.com/2026/12/15/equifax-credit-score-settlement-who-qualifies-how-to-get-paid/": {
+      "source": "Fortune",
+      "link": "https://fortune.com/2026/12/15/equifax-credit-score-settlement-who-qualifies-how-to-get-paid/",
+      "title": "Equifax will pay $100 million over a 2022 credit-score glitch. Here’s who qualifies for up to $280 and how to file by Dec. 28",
+      "date": "Tue, 15 Dec 2026 15:30:45 +0000",
+      "author": "Sydney Lake",
+      "text": "About 4 million people have less than two weeks left to claim part of a $100 million settlement from Equifax over credit data it sent to lenders in 2022. The 4 million figure is the plaintiffs’ attorneys’ estimate. The claim deadline is Dec. 28.\n\nThe class action, In re Equifax Fair Credit Reporting Act Litigation, is in the U.S. District Court for the Northern District of Georgia. It centers on a coding issue Equifax experienced between March 17 and April 8, 2022. The plaintiffs’ lawyers alleged Equifax “miscalculated credit scores” during that stretch. In some cases, they say, Equifax reported scores more than 20 points lower than they should have been, enough for lenders to deny credit or charge higher interest rates.\n\nEquifax denied the allegations and denied violating the Fair Credit Reporting Act when it agreed to the settlement in August.\n\nPlaintiffs currently estimate payments at approximately between $95 and $280, but the actual amount may be higher or lower. It depends on how many valid claims come in and how much of the $100 million is left after court-approved attorneys’ fees and administrative costs.\n\nApplying for credit in spring 2022 doesn’t by itself make someone eligible. The class covers people in the U.S. whose credit score or credit attribute differed from what it should have been because of the coding issue. That applies only to data Equifax reported to a third party in connection with a transaction identified as part of the case.\n\nEligible consumers should have received a notice by email or mail. Getting a notice doesn’t mean payment is automatic: Class members must still file a claim. People who think they qualify but didn’t get a notice should check their spam folder and visit the settlement website. If you can’t find your notice or aren’t sure whether you qualify, call the settlement administrator at 888-808-1542.\n\nTo file online, choose “File Your Claim” on the official settlement website and enter the claim ID and PIN from the notice. Paper claim forms can be downloaded from the site and mailed to Equifax FCRA Litigation, P.O. Box 301132, Los Angeles, CA 90030-1132. Mailed claims must be postmarked by Dec. 28.\n\nJudge Leigh Martin May will hold the final approval hearing on Jan. 22, 2027, in Atlanta. Payments won’t go out until the court grants final approval. The deadline to opt out passed on Nov. 27. Class members who do nothing get no payment but are still bound by the settlement.\n\nThe Equifax deadline falls in the same month as other big consumer payouts. Some iPhone owners have until Dec. 21 to claim part of Apple’s $250 million Siri settlement. Amazon is also sending payments to millions of customers under its $2.5 billion settlement with the FTC.\n\nFor this story, Fortune journalists used generative AI as a research tool. An editor verified the accuracy of the information before publishing.",
+      "summary": " The class action, In re Equifax Fair Credit Reporting Act Litigation, is in the U.S. District Court for the Northern District of Georgia. The settlement centers on a coding issue Equifax experienced between March 17 and April 8, 2022. The claim deadline is Dec. 28.",
+      "retrieved_at": "2026-12-15T20:49:07.788077+00:00"
+    },
+    "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html": {
+      "source": "CNBC Top News",
+      "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+      "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+      "date": "Tue, 15 Dec 2026 20:25:57 GMT",
+      "author": "Tanaya Macheel",
+      "text": "Coinbase on Tuesday listed perpetual futures contracts on 55 stocks – including JPMorgan, McDonald’s, Berkshire Hathaway, Nvidia and Apple – plus the State Street SPDR S&P 500 ETF (SPY) and Invesco QQQ Trust (QQQ).\n\nCoinbase’s new contracts, known as “perps,” provide leveraged long or short exposure and trade 24 hours a day, five days a week. They never expire.\n\nThe move is part of Coinbase’s to reduce its dependence on cryptocurrency trading volumes and potentially increase revenue per customer.\n\nCoinbase\n is bringing stock perpetual futures to its U.S. customers, marking another step in its push beyond traditional crypto trading.\n\nThe company on Tuesday listed perps on 55 stocks – including JPMorgan\n, McDonald’s\n, Berkshire Hathaway\n, Nvidia\n and Apple\n – plus the State Street SPDR S&P 500 ETF (SPY)\n and the Invesco QQQ Trust (QQQ)\n.\n\nPerps are futures contracts without expiration dates that allow traders to speculate on asset prices without owning the underlying securities. Because perps use leverage and extended trading hours, the product may create a lucrative new revenue stream for Coinbase.\n\nCoinbase’s new contracts provide leveraged long or short exposure. They trade 24 hours a day, five days a week “so investors can respond to earnings and other market-moving news outside of traditional trading hours and maintain exposure without having to roll positions,” the company said in a blog post.\n\nOther equity perps listed on Coinbase include Alphabet, Amazon, AMD, Bank of America, Coca-Cola, SpaceX and Tesla.\n\nThis offering is part of a significant push by Coinbase to reduce its dependence on cryptocurrency trading volumes and potentially increase revenue per customer. It ties into an initiative the company calls the “Everything Exchange,” where crypto, equities, derivatives and other financial products all operate under the same roof.\n\nKraken and Kalshi also began offering perps to U.S. traders this year.\n\nThe shift at Coinbase is also part of a wider, ongoing industry change in which crypto-native platforms are expanding into traditional finance, while established financial exchanges and fintechs expand into digital assets and always-on markets.\n\nPerps have been hugely popular among crypto traders for years, largely through offshore platforms. The Trump administration’s crypto-friendly regulatory environment has helped open the door for U.S. investors to access these markets domestically. The Commodity Futures Trading Commission greenlit the trading of equity perps on CFTC-registered exchanges on Nov. 3.\n\nThat same week, the Capital Markets Alliance, a group backed by Cboe Global Markets and Citadel Securities, sued the CFTC in federal court in Manhattan over its approval of single-stock perpetual futures. The group argued that these products should be legally classified as security-based swaps and fall under the jurisdiction of the Securities and Exchange Commission.\n\nAs AI enthusiasm competes for investor capital and markets look ahead to tighter monetary policy in 2027, Coinbase is positioning itself to make money from trading activity across asset classes, rather than relying on a crypto bull market. However, higher interest rates could also dampen investors’ risk appetite.",
+      "summary": "Coinbase on Tuesday listed perpetual futures contracts on 55 stocks – including JPMorgan, McDonald’s, Berkshire Hathaway, Nvidia and Apple – plus the State Street SPDR S&P 500 ETF (SPY) and Invesco QQQ Trust (QQQ) The move is part of a push by Coinbase to reduce its dependence on",
+      "retrieved_at": "2026-12-15T20:49:13.634430+00:00"
+    },
+    "https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html": {
+      "source": "CNBC Top News",
+      "link": "https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html",
+      "title": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
+      "date": "Tue, 15 Dec 2026 20:28:45 GMT",
+      "author": "Greg Iacurci",
+      "text": "IRS Taxpayer Assistance Centers have been “consistently understaffed” since at least fiscal year 2022, according to a Government Accountability Office report published Tuesday.\n\nThese TACs are where the IRS delivers the bulk of in-person help to taxpayers, many of whom are older, low-income or have limited English.\n\nStaffing gaps limit availability of appointments and other services for taxpayers, according to the GAO.\n\nThe Trump administration’s reductions to the federal workforce contributed to the IRS staffing gap, the report said.\n\nThe Internal Revenue Service is struggling to meet demand at its Taxpayer Assistance Centers amid closures and low staffing levels, according to a Government Accountability Office report published Tuesday.\n\nThese centers are where the IRS delivers the bulk — about 99% — of in-person help to taxpayers, according to the GAO, an independent, nonpartisan congressional watchdog.\n\nAbout 2 million people used Taxpayer Assistance Centers in fiscal year 2025, GAO said.\n\nMany of those taxpayers are older, low-income or have limited English, and some lack reliable internet access or prefer direct assistance. The IRS also requires certain taxpayers to resolve issues at TACs, such as identity authentication for ID theft victims who can’t verify via other means.\n\nHowever, Taxpayer Assistance Centers have been “consistently understaffed” since at least fiscal year 2022, when the IRS started tracking staffing levels at the centers, according to the GAO report.\n\nAs of July 2026, the IRS had just 53% of the workers it identified as needed to fully staff TACs, the GAO report said.\n\nThe Trump administration’s “efforts to reduce the size of the federal workforce contributed to this staffing gap,” the report said.\n\nRoughly 25% of TAC staff — or 350 people — left their positions from March 2025 through July 2026, according to the GAO. That was part of a broader Trump administration effort to reduce the federal workforce. Across the whole agency, the IRS has seen a 28% reduction in its workforce, GAO said.\n\nThe IRS reductions largely came from various separation programs offered by the Trump administration, like deferred resignation, voluntary early retirement and voluntary separation incentive payments, the Treasury Inspector General for Tax Administration, a federal watchdog, wrote in a June report.\n\nStaffing gaps limit the availability of appointments and other services for taxpayers, according to the GAO.\n\n“High-demand areas frequently do not have appointments available within 60 days of when a taxpayer calls due to insufficient staff to meet demand,” the report said.\n\nTACs also often lack the capacity to help walk-in customers without an appointment, it said. The share of walk-in visits increased from 1% of total TAC visits to 42% between fiscal years 2023 and 2026, GAO said.\n\nAn IRS official, speaking on background, said Taxpayer Assistance Centers were just one of several avenues for taxpayers to seek help.\n\nThe GAO report included a response from IRS CEO Frank Bisignano. “The [IRS] remains committed to providing accessible, timely, and effective taxpayer service through Taxpayer Assistance Centers, telephone and online assistance, virtual services, and Community Assistance Visit,” Bisignano wrote.\n\n“The goal is to resolve taxpayer issues through the most appropriate service channel,” he wrote.\n\nTaxpayers most commonly sought help from a Taxpayer Assistance Center to resolve fraud or identity theft, GAO said, citing figures from fiscal years 2021 to 2025.\n\nMeanwhile, victims of identity theft face “unconscionable” delays at the IRS, a dynamic contributing to financial hardship for many Americans, the National Taxpayer Advocate, an internal IRS watchdog, wrote in a report to Congress this year.\n\nMore than 500,000 victims of tax-related identity theft are currently awaiting resolution from the IRS, the report said. The agency is currently taking about 20 months — nearly two years — to close their cases, on average, according to the report.\n\nThere were about 350 TACs across the country as of October, GAO said. That’s a 5% decrease from fiscal year 2017, it said.\n\nThe GAO report said the largest number of closures and consolidations happened in fiscal years 2018 and 2025, while new locations opened in 2022 and 2023. These time frames happened under the Trump administrations and the Biden administration, respectively.\n\nAs of April 2026, 276 TACs were understaffed, and another 35 were unstaffed or temporarily closed due to lack of staff, according to the GAO report. Just 42 were fully staffed, it said.",
+      "summary": "IRS Taxpayer Assistance Centers have been “consistently understaffed’s’ since at least fiscal year 2022, report says. The IRS is struggling to meet demand at its Taxpayer assistance centers, the GAO says. About 2 million people used Taxpayer Aid Centers in fiscal year 2025, GAO",
+      "retrieved_at": "2026-12-15T20:49:18.629995+00:00"
+    },
+    "https://thehill.com/policy/healthcare/6282375-fda-cancer-blood-test/": {
+      "source": "The Hill",
+      "link": "https://thehill.com/policy/healthcare/6282375-fda-cancer-blood-test/",
+      "title": "FDA approves first-of-its-kind blood test that can detect multiple cancers",
+      "date": "Tue, 15 Dec 2026 20:37:09 +0000",
+      "author": "Joseph Choi",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T20:49:27.402101+00:00"
+    },
+    "https://thehill.com/blogs/in-the-know/6282287-jason-crow-illegal-orders-video-broadway-few-good-men/": {
+      "source": "The Hill",
+      "link": "https://thehill.com/blogs/in-the-know/6282287-jason-crow-illegal-orders-video-broadway-few-good-men/",
+      "title": "Democrats praised for 'illegal orders' video at Broadway's 'A Few Good Men': 'Donald Trump can't handle the truth'",
+      "date": "Tue, 15 Dec 2026 20:25:01 +0000",
+      "author": "Judy Kurtz",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T20:49:31.930087+00:00"
+    },
+    "https://thehill.com/policy/defense/6282548-senate-drops-laneve-army-nomination/": {
+      "source": "The Hill",
+      "link": "https://thehill.com/policy/defense/6282548-senate-drops-laneve-army-nomination/",
+      "title": "Senate to abandon nomination for Hegseth’s Army chief of staff pick",
+      "date": "Tue, 15 Dec 2026 20:08:30 +0000",
+      "author": "Filip Timotija",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T20:49:36.369290+00:00"
+    },
+    "https://thehill.com/homenews/state-watch/6282778-minnesota-officer-charged-pretti-killing/": {
+      "source": "The Hill",
+      "link": "https://thehill.com/homenews/state-watch/6282778-minnesota-officer-charged-pretti-killing/",
+      "title": "Minnesota brings charges against officer for fatal shooting of Alex Pretti",
+      "date": "Tue, 15 Dec 2026 20:05:03 +0000",
+      "author": "Rebecca Beitsch",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T20:49:45.237662+00:00"
+    },
+    "https://thehill.com/regulation/court-battles/6282535-warner-bros-er-the-pitt-lawsuit/": {
+      "source": "The Hill",
+      "link": "https://thehill.com/regulation/court-battles/6282535-warner-bros-er-the-pitt-lawsuit/",
+      "title": "'The Pitt' vs. 'ER': Warner Bros. asks California Supreme Court to toss lawsuit",
+      "date": "Tue, 15 Dec 2026 20:02:10 +0000",
+      "author": "Ryan Mancini",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T20:49:49.721212+00:00"
+    },
+    "https://www.abc.net.au/news/2026-12-16/heatwave-warning-northern-parts-of-sa/107501048": {
+      "source": "ABC Australia",
+      "link": "https://www.abc.net.au/news/2026-12-16/heatwave-warning-northern-parts-of-sa/107501048",
+      "title": "Parts of SA continue to sizzle in severe heatwave",
+      "date": "Tue, 15 Dec 2026 20:32:17 +0000",
+      "author": "Natarsha Kallios",
+      "text": "BERITA BAHASA INDONESIA\n\nA severe heatwave warning has been issued for South Australia's north and east. (ABC News: Che Chorley)\n\nParts of South Australia's north and east are experiencing severe heat, with temperatures reaching the mid-40s.\n\nA heatwave warning is in place across four districts, with conditions expected to ease later this week.\n\nAustralian Red Cross is reminding people the health risks of heatwave, as overnight temperatures remain elevated.\n\nMost of the northern parts of South Australia continue to swelter through a severe heatwave, as authorities remind residents about health risks when overnight temperatures remain elevated.\n\nThe Bureau of Meteorology has issued a severe heatwave warning for the Flinders, West Coast, North West Pastoral and North East Pastoral regions.\n\nThe warning covers much of the state's north and east, with the mercury set to soar to the high 30s to mid 40s.\n\nElsewhere around the state is also bracing for a hot day today, with Adelaide tipped to reach 39 degree Celsius and some regional areas hitting 40C.\n\nThe bureau's senior meteorologist Sarah Sully said inland parts of the SA had been hit with daytime temperatures in excess of 40C since Saturday.\n\nParts of South Australia's north and east are experiencing a heatwave. (Supplied: Bureau of Meteorology)\n\nCoober Pedy, Leigh Creek, Marree, Oodnadatta and Roxby Downs all reached above 40C during this latest heatwave, with the hottest temperature recorded at Moomba at 46C.\n\nMinimum temperatures over the past few days were high with 32.4C at Marree, 31.4C at Oodnadatta and 29.2C at Coober Pedy.\n\nMs Scully said overnight temperatures were expected to remain elevated, and reminded the public to stay cool.\n\n\"The body should get the opportunity to recover from the heat of the day,\" she said.\n\n\"During heatwaves the body doesn't have that opportunity so we just like to flag that for the community.\n\n\"There are health risks involved for the heatwave conditions.\"\n\nMs Scully said those hot conditions in the state's north would continue until Friday but are showing signs of abating.\n\n\"Conditions have been slightly cooler around the north-west and that's been due to some cloud cover and daily showers and thunderstorms,\" she said.\n\nThe Australian Red Cross is urging people to prepare now ahead of extreme weather forecasts this summer. (ABC News: Ian Cutmore)\n\nBut Ms Scully said a slight relief from the severe heat was on its way to the rest of the state.\n\n\"We've got some cloud cover and showers and storms that'll gradually extend from the north of the state today,\" she said.\n\n\"Some southerly winds on Thursday will drop the temperatures to lower heatwave conditions.\"\n\nAustralian Red Cross's Brad Watson said persistent heat could play all sorts of havoc.\n\n\"It reduces sleep or brings on more effects like weariness at work,\" he said.\n\n\"Mental illness may be exacerbated or we might just not be ourselves.\"\n\nWith records being broken all the time, he said extreme heat was the deadliest natural hazard.\n\n\"It is the one that can cause Australians the most harm and with the most frequency,\" he said.\n\n\"Think ahead, prepare and plan and know the ways that you might be impacted and what resources might be available to you.\"\n\nAll fields are required unless marked optional.\n\nTopic:\nProtests and Demonstrations\n\nTopic:\nAgricultural Crops\n\nSee more ABC coverage in your search results\n\nTopic:\nCyber Security\n\nTopic:\nProperty Prices\n\nTopic:\nFederal Government\n\nTopic:\nClimate Change\n\nTopic:\nCyber Security\n\nTopic:\nProperty Prices\n\nTopic:\nFederal Government\n\nYour home of Australian stories, conversations and events that shape our nation.\n\nThis service may include material from Agence France-Presse (AFP), APTN, Reuters, AAP, CNN and the BBC World Service which is copyright and cannot be reproduced.\n\nGet the latest ABC News delivered to your email inbox\n\nThis site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\n\nStay informed and connected with the ABC. Covering a wide range of topics and brands including News, iview, listen, and more.",
+      "summary": "Parts of South Australia's north and east are experiencing severe heat, with temperatures reaching the mid-40s. A severe heatwave warning has been issued for the Flinders, West Coast, North West Pastoral and North East Pastoral regions. Temperatures are expected to rise to the high 30s to mid 40s today",
+      "retrieved_at": "2026-12-15T20:50:41.260950+00:00"
+    },
+    "https://timesofindia.indiatimes.com/world/canada/a-couple-married-in-new-zealand-and-later-disputed-their-engagement-ring-camera-and-two-pets-in-canada-a-judge-has-now-ruled-that-the-animals-stay-with-the-wife-and-ordered-a-c17316-73-property-and-debt-payment/articleshow/136722199.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/world/canada/a-couple-married-in-new-zealand-and-later-disputed-their-engagement-ring-camera-and-two-pets-in-canada-a-judge-has-now-ruled-that-the-animals-stay-with-the-wife-and-ordered-a-c17316-73-property-and-debt-payment/articleshow/136722199.cms",
+      "title": "Canadian wife keeps pets in divorce row; judge orders CA$17,316 property payment",
+      "date": "Wed, 16 Dec 2026 01:55:00 +0530",
+      "author": "TOI WORLD DESK",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": " ToI community guidelines are a form of community service. The community service is a form for the community of people who volunteer for the service.",
+      "retrieved_at": "2026-12-15T20:50:51.474984+00:00"
+    },
+    "https://timesofindia.indiatimes.com/world/australia/two-filipino-workers-at-a-sydney-restaurant-were-underpaid-nearly-a98000-while-working-shifts-that-sometimes-exceeded-12-hours-a-court-has-now-imposed-a328710-in-penalties-on-the-business-and-its-director/articleshow/136731515.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/world/australia/two-filipino-workers-at-a-sydney-restaurant-were-underpaid-nearly-a98000-while-working-shifts-that-sometimes-exceeded-12-hours-a-court-has-now-imposed-a328710-in-penalties-on-the-business-and-its-director/articleshow/136731515.cms",
+      "title": "Sydney restaurant underpaid 2 Filipino workers; court imposes A$328,710 penalty",
+      "date": "Wed, 16 Dec 2026 01:50:00 +0530",
+      "author": "TIMESOFINDIA.COM",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": " ToI community guidelines are a form of community service. The community service is a form for the community of people who volunteer for the service.",
+      "retrieved_at": "2026-12-15T20:50:55.959524+00:00"
+    },
+    "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-woman-kept-83-pigs-and-32-cats-on-her-property-after-neighbours-complained-of-rats-she-now-faces-18-felony-animal-cruelty-charges-while-40-pigs-have-died/articleshow/136758021.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-woman-kept-83-pigs-and-32-cats-on-her-property-after-neighbours-complained-of-rats-she-now-faces-18-felony-animal-cruelty-charges-while-40-pigs-have-died/articleshow/136758021.cms",
+      "title": "Pennsylvania woman kept 83 pigs and 32 cats; faces 18 animal cruelty charges",
+      "date": "Wed, 16 Dec 2026 01:45:00 +0530",
+      "author": "TOI WORLD DESK",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": " ToI community guidelines are a form of community service. The community service is a form for the community of people who volunteer for the service.",
+      "retrieved_at": "2026-12-15T20:51:00.354314+00:00"
+    },
+    "https://timesofindia.indiatimes.com/city/kolkata/job-loss-fears-grip-asansol-mining-zone-after-work-pause-in-collieries/articleshow/136768078.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/city/kolkata/job-loss-fears-grip-asansol-mining-zone-after-work-pause-in-collieries/articleshow/136768078.cms",
+      "title": "Job-loss fears grip Asansol mining zone after work pause in collieries",
+      "date": "Wed, 16 Dec 2026 01:17:00 +0530",
+      "author": "ZEESHAN JAWED AND SUBHAJOY ROY",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T20:51:13.536502+00:00"
+    },
+    "https://www.scmp.com/news/world/united-states-canada/article/3378228/pet-raccoon-kills-baby-girl-us-day-care": {
+      "source": "South China Morning Post",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378228/pet-raccoon-kills-baby-girl-us-day-care",
+      "title": "‘Pet’ raccoon kills baby girl in US day care",
+      "date": "Tue, 15 Dec 2026 20:47:36 +0000",
+      "author": "Agence France-Presse",
+      "text": "The wild animal was allowed to roam freely around more than a dozen children at the unlicensed Florida facility\n\nA baby girl has died after being attacked by a raccoon that was allowed to roam freely at an unlicensed Florida day care, US police say.\n\nThe tot was one of more than a dozen children, all under the age of four, who had been left in the care of 43-year-old Cynthia Roe at her home in Avon Park, 60 miles (100km) southeast of Tampa.\n\nHighlands County Sheriff Paul Blackman said the baby had been on her own when she was set upon by the 20-pound (9kg) raccoon, which had been allowed to wander freely around the house.\n\nBlackman said his deputies had been alerted by staff at a nearby hospital after the badly injured child arrived at the accident and emergency on Monday.\n\nDespite the best efforts of doctors, the four-month-old died a short time later.\n\n“The raccoon … may have been treated like a pet, but there is no world where any rational person would think it is OK to allow a wild animal to have unrestricted access to their children, let alone someone else’s newborn child,” Blackman said.\n\nRoe has been charged with aggravated manslaughter of a child, a first-degree felony, and child neglect with great bodily harm or disfigurement, a second-degree felony.\n\nHer husband, Robert Roe, 42, a Highlands County Sheriff’s Office detention deputy who was on duty at the time of the incident, has been arrested on the same charges.\n\nHe has been placed on administrative leave without pay.\n\n“I ask everyone to please pray for not only this little girl’s family, but also for the deputies, investigators and medical personnel who this horrific incident has impacted,” Blackman said in a video posted to the department’s website.\n\n“I have been in law enforcement for well over 30 years, and I can tell you that no amount of training or experience can prepare you for a tragedy like this.”\n\nRaccoons, which have a distinctive facial mask and a ringed tail, are nocturnal omnivores that can grow up to 70cm (28 inches) in length and weigh as much as 26kg.\n\nDespite their noted intelligence, they are not recommended as pets because of their unpredictable and sometimes aggressive behaviour.\n\nHowever, former US president Calvin Coolidge kept one named Rebecca in the White House between 1926 and 1929 after rescuing it from becoming Thanksgiving dinner.",
+      "summary": " The baby girl was one of more than a dozen children left in the care of Cynthia Roe, 43. The raccoon was allowed to roam freely around the house at the unlicensed facility. The baby was set upon by the 20-pound (9kg) raccoon, which had been allowed to wander freely.",
+      "retrieved_at": "2026-12-15T20:51:52.801985+00:00"
+    },
+    "https://www.scmp.com/news/china/diplomacy/article/3378227/xi-jinping-and-japans-takaichi-speak-90-seconds-rare-encounter-g20-summit": {
+      "source": "South China Morning Post",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3378227/xi-jinping-and-japans-takaichi-speak-90-seconds-rare-encounter-g20-summit",
+      "title": "Xi Jinping and Japan’s Takaichi speak for 90 seconds in rare encounter at G20 summit",
+      "date": "Tue, 15 Dec 2026 20:40:05 +0000",
+      "author": "Alyssa Chen",
+      "text": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+      "summary": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. This website uses the security service for security purposes.",
+      "retrieved_at": "2026-12-15T20:51:58.351082+00:00"
     }
   }
 }
