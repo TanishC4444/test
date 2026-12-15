@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "count": 8192,
+  "count": 8224,
   "articles": {
     "http://money.cnn.com/2017/02/13/news/economy/mexico-trump-us-corn/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -10,7 +10,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:03:59.571964+00:00"
+      "retrieved_at": "2026-12-15T22:26:39.723992+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/apple-wireless-charging/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -20,7 +20,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:04:04.177085+00:00"
+      "retrieved_at": "2026-12-15T22:26:44.227079+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/india-h1b-visa-trump-nandan-nilekani/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -30,7 +30,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:04:08.500368+00:00"
+      "retrieved_at": "2026-12-15T22:26:48.529657+00:00"
     },
     "http://money.cnn.com/2017/02/13/pf/taxes/switzerland-tax-referendum-vote/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -40,7 +40,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:04:12.758174+00:00"
+      "retrieved_at": "2026-12-15T22:26:52.867498+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/stocks-all-time-highs-donald-trump-janet-yellen-fed/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -50,7 +50,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:04:17.123417+00:00"
+      "retrieved_at": "2026-12-15T22:26:57.107510+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/apple-stock-record/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -60,7 +60,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:04:21.371551+00:00"
+      "retrieved_at": "2026-12-15T22:27:01.408142+00:00"
     },
     "http://money.cnn.com/2017/02/13/news/economy/nafta-canada-trudeau-trump-mexico/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -70,7 +70,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:04:25.593336+00:00"
+      "retrieved_at": "2026-12-15T22:27:05.696819+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/verizon-stock-unlimited-data-plan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -80,7 +80,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:04:29.900056+00:00"
+      "retrieved_at": "2026-12-15T22:27:09.939937+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/oil-prices-opec-deal/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -90,7 +90,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:04:34.104498+00:00"
+      "retrieved_at": "2026-12-15T22:27:14.202538+00:00"
     },
     "http://money.cnn.com/2017/02/13/investing/tesla-uae-elon-musk/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -100,7 +100,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:04:38.312259+00:00"
+      "retrieved_at": "2026-12-15T22:27:18.449543+00:00"
     },
     "http://money.cnn.com/2017/02/13/technology/uber-ola-india-pranay-jivrajka/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -110,7 +110,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:04:42.618115+00:00"
+      "retrieved_at": "2026-12-15T22:27:22.706085+00:00"
     },
     "http://money.cnn.com/2017/02/11/media/fake-news-apple-ceo-tim-cook/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -120,7 +120,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:04:46.970161+00:00"
+      "retrieved_at": "2026-12-15T22:27:26.979300+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/companies/trump-brand-sears-kmart/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -130,7 +130,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:04:51.202591+00:00"
+      "retrieved_at": "2026-12-15T22:27:31.218271+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/thailand-bamboo-cassava-packaging-universal-biopack/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -140,7 +140,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:04:55.531757+00:00"
+      "retrieved_at": "2026-12-15T22:27:35.450663+00:00"
     },
     "http://money.cnn.com/2017/02/12/news/companies/nike-equality-lebron-serena/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -150,7 +150,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:04:59.809357+00:00"
+      "retrieved_at": "2026-12-15T22:27:39.674654+00:00"
     },
     "http://money.cnn.com/2017/02/12/media/lego-batman-movie-steven-mnuchin/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -160,7 +160,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:05:04.149713+00:00"
+      "retrieved_at": "2026-12-15T22:27:43.930582+00:00"
     },
     "http://money.cnn.com/2017/02/08/news/economy/greece-imf-bailout-eurozone/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -170,7 +170,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:05:08.512681+00:00"
+      "retrieved_at": "2026-12-15T22:27:48.250515+00:00"
     },
     "http://money.cnn.com/2017/02/12/technology/verizon-unlimited-data-plan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -180,7 +180,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:05:12.812006+00:00"
+      "retrieved_at": "2026-12-15T22:27:52.539529+00:00"
     },
     "http://money.cnn.com/2017/02/10/news/economy/visa-ban-rural-doctor-shortage/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -190,7 +190,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:05:16.994191+00:00"
+      "retrieved_at": "2026-12-15T22:27:56.795149+00:00"
     },
     "http://money.cnn.com/2017/02/10/investing/stocks-united-states-trump-europe-china-japan/index.html?section=money_news_international": {
       "source": "CNN Business",
@@ -200,7 +200,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:05:21.302451+00:00"
+      "retrieved_at": "2026-12-15T22:28:00.987005+00:00"
     },
     "http://edition.cnn.com/2008/TECH/space/12/02/planetsalign.irpt/index.html?eref=edition_space": {
       "source": "CNN Space",
@@ -210,7 +210,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:05:26.108768+00:00"
+      "retrieved_at": "2026-12-15T22:28:05.731517+00:00"
     },
     "https://www.cnn.com/collections/intl-trump-040223/": {
       "source": "CNN World",
@@ -220,7 +220,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:03:48.087519+00:00"
+      "retrieved_at": "2026-12-15T22:26:28.135494+00:00"
     },
     "https://www.cnn.com/collections/intl-ukraine-030423/": {
       "source": "CNN World",
@@ -230,7 +230,7 @@
       "author": "",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:03:53.511962+00:00"
+      "retrieved_at": "2026-12-15T22:26:33.498040+00:00"
     },
     "https://www.washingtonpost.com/politics/interactive/2025/trump-appointee-tracker/": {
       "source": "WashPost Politics",
@@ -12970,7 +12970,7 @@
       "author": "Craft Prospect",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:11:11.632628+00:00"
+      "retrieved_at": "2026-12-15T22:33:37.890049+00:00"
     },
     "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/": {
       "source": "Space News",
@@ -12980,7 +12980,7 @@
       "author": "AdaCore",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:11:15.768889+00:00"
+      "retrieved_at": "2026-12-15T22:33:42.082253+00:00"
     },
     "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/": {
       "source": "Space News",
@@ -12990,7 +12990,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:11:19.905370+00:00"
+      "retrieved_at": "2026-12-15T22:33:46.355465+00:00"
     },
     "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/": {
       "source": "Space News",
@@ -28170,7 +28170,7 @@
       "author": "Amy Harmon",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:02:38.085348+00:00"
+      "retrieved_at": "2026-12-15T22:25:16.619200+00:00"
     },
     "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html": {
       "source": "NYT Business",
@@ -31250,7 +31250,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:11:03.156994+00:00"
+      "retrieved_at": "2026-12-15T22:33:29.449366+00:00"
     },
     "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/": {
       "source": "Space News",
@@ -31260,7 +31260,7 @@
       "author": "AnySignal",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:11:07.388816+00:00"
+      "retrieved_at": "2026-12-15T22:33:33.690200+00:00"
     },
     "https://www.space.com/entertainment/space-movies-shows/spacegodzilla-strikes-earth-in-bombastic-first-trailer-for-godzilla-x-kong-supernova-video": {
       "source": "Space.com",
@@ -44720,7 +44720,7 @@
       "author": "Colby Smith",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:03:13.839796+00:00"
+      "retrieved_at": "2026-12-15T22:25:52.474501+00:00"
     },
     "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman": {
       "source": "NPR News",
@@ -49530,7 +49530,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:10:50.249522+00:00"
+      "retrieved_at": "2026-12-15T22:33:16.643952+00:00"
     },
     "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/": {
       "source": "Space News",
@@ -49540,7 +49540,7 @@
       "author": "Sandra Erwin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:10:54.753616+00:00"
+      "retrieved_at": "2026-12-15T22:33:21.060341+00:00"
     },
     "https://spacenews.com/a-new-test-for-space-force-acquisition/": {
       "source": "Space News",
@@ -49550,7 +49550,7 @@
       "author": "SpaceNews Editor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:10:59.014596+00:00"
+      "retrieved_at": "2026-12-15T22:33:25.257915+00:00"
     },
     "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14": {
       "source": "Space.com",
@@ -56880,7 +56880,7 @@
       "author": "Dan Merica",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:08:01.818422+00:00"
+      "retrieved_at": "2026-12-15T22:30:35.985927+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/13/jd-vance-tells-business-leaders-era-globalism-is-over/": {
       "source": "WashPost Politics",
@@ -56890,7 +56890,7 @@
       "author": "Victoria Bisset",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:08:03.955037+00:00"
+      "retrieved_at": "2026-12-15T22:30:38.250698+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/13/trumps-state-union-that-pelosi-famously-tore-up-will-be-her-new-institute/": {
       "source": "WashPost Politics",
@@ -62800,7 +62800,7 @@
       "author": "Michael Anthony Adams, Alessandro Pavone, Ahmed Baider, Mark Boyer and Jon Hazell",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:00:36.369449+00:00"
+      "retrieved_at": "2026-12-15T22:22:39.545354+00:00"
     },
     "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html": {
       "source": "NYT World",
@@ -64290,7 +64290,7 @@
       "author": "John Otis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:43.507202+00:00"
+      "retrieved_at": "2026-12-15T22:32:21.653452+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/pilot-who-dropped-pro-democracy-leaflets-over-cuba-arrested-while-walking-dog/": {
       "source": "WashPost National",
@@ -64300,7 +64300,7 @@
       "author": "Terrence McCoy",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:45.694218+00:00"
+      "retrieved_at": "2026-12-15T22:32:23.961968+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/": {
       "source": "WashPost World",
@@ -64310,7 +64310,7 @@
       "author": "Lior Soroka",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:05:59.786387+00:00"
+      "retrieved_at": "2026-12-15T22:28:37.306082+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/14/blast-serbian-tnt-plant-feeds-europes-fears-russian-attacks/": {
       "source": "WashPost World",
@@ -64320,7 +64320,7 @@
       "author": "Steve Hendrix, Greg Miller",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:02.026305+00:00"
+      "retrieved_at": "2026-12-15T22:28:39.593387+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/14/uk-lawmakers-urge-review-prince-harrys-security-british-media-report/": {
       "source": "WashPost World",
@@ -64330,7 +64330,7 @@
       "author": "Victoria Bisset",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:04.353181+00:00"
+      "retrieved_at": "2026-12-15T22:28:41.881353+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/14/microsoft-outage-affects-flights-india/": {
       "source": "WashPost Business",
@@ -64340,7 +64340,7 @@
       "author": "Victoria Bisset",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:08:36.937711+00:00"
+      "retrieved_at": "2026-12-15T22:31:11.553414+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/": {
       "source": "WashPost World",
@@ -64350,7 +64350,7 @@
       "author": "Suzan Haidamous, Mohamad  El Chamaa",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:08.737716+00:00"
+      "retrieved_at": "2026-12-15T22:28:46.457854+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/14/deadly-earthquake-kills-least-61-northwest-china/": {
       "source": "WashPost World",
@@ -64360,7 +64360,7 @@
       "author": "Joshua Yang, Rudy Lu, Huiyee Chiew",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:11.022172+00:00"
+      "retrieved_at": "2026-12-15T22:28:48.659122+00:00"
     },
     "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/": {
       "source": "WashPost Politics",
@@ -64370,7 +64370,7 @@
       "author": "Perry Stein",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:18.500477+00:00"
+      "retrieved_at": "2026-12-15T22:29:53.427595+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/g-20-opening-marked-by-disagreements-over-ukraine-russia/": {
       "source": "WashPost Politics",
@@ -64380,7 +64380,7 @@
       "author": "Michael Birnbaum, Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:20.795462+00:00"
+      "retrieved_at": "2026-12-15T22:29:55.634074+00:00"
     },
     "https://www.washingtonpost.com/politics/interactive/2026/11/30/supreme-courts-biggest-cases-2026-2027-term/": {
       "source": "WashPost National",
@@ -64390,7 +64390,7 @@
       "author": "Justin Jouvenal, Julian  Mark, Aadit Tambe, Eric Lau",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:36.520564+00:00"
+      "retrieved_at": "2026-12-15T22:32:14.809368+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/": {
       "source": "WashPost National",
@@ -64400,7 +64400,7 @@
       "author": "Katie Mettler, Hannah Knowles",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:34.249654+00:00"
+      "retrieved_at": "2026-12-15T22:32:12.521926+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/trump-signs-trade-deal-with-vietnam/": {
       "source": "WashPost Politics",
@@ -64410,7 +64410,7 @@
       "author": "Riley Beggin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:25.116764+00:00"
+      "retrieved_at": "2026-12-15T22:30:00.105803+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/speaker-johnson-says-hes-weighing-impact-he-could-have-outside-congress/": {
       "source": "WashPost National",
@@ -64420,7 +64420,7 @@
       "author": "Mariana Alfaro",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:47.873024+00:00"
+      "retrieved_at": "2026-12-15T22:32:26.250849+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/supreme-court-declines-challenge-ten-commandments-classrooms/": {
       "source": "WashPost National",
@@ -64430,7 +64430,7 @@
       "author": "Justin Jouvenal, Michelle Boorstein, Julian  Mark",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:50.165240+00:00"
+      "retrieved_at": "2026-12-15T22:32:28.538549+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/trump-keeps-getting-accused-breaking-law-his-construction-projects/": {
       "source": "WashPost Politics",
@@ -64440,7 +64440,7 @@
       "author": "Amber Phillips",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:32.146709+00:00"
+      "retrieved_at": "2026-12-15T22:30:06.881311+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/us-canada-unfinished-trade-deal-highlights-lack-g-20-agreements/": {
       "source": "WashPost Politics",
@@ -64450,7 +64450,7 @@
       "author": "Michael Birnbaum",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:34.375475+00:00"
+      "retrieved_at": "2026-12-15T22:30:09.049968+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/white-house-ballroom-donors-pressed-allegations-favorable-treatment/": {
       "source": "WashPost Politics",
@@ -64460,7 +64460,7 @@
       "author": "Jonathan O'Connell",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:36.680012+00:00"
+      "retrieved_at": "2026-12-15T22:30:11.233966+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/trump-gets-an-arch-florida-if-not-washington/": {
       "source": "WashPost Politics",
@@ -64470,7 +64470,7 @@
       "author": "Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:39.066203+00:00"
+      "retrieved_at": "2026-12-15T22:30:13.521453+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/ron-desantis-rules-out-senate-run-amid-speculation-over-white-house-bid/": {
       "source": "WashPost Politics",
@@ -64480,7 +64480,7 @@
       "author": "Cate Cadell",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:41.379388+00:00"
+      "retrieved_at": "2026-12-15T22:30:15.711241+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/washington-post-wants-hear-people-who-bought-trump-crypto-coins/": {
       "source": "WashPost Politics",
@@ -64490,7 +64490,7 @@
       "author": "Meryl Kornfield",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:43.625038+00:00"
+      "retrieved_at": "2026-12-15T22:30:17.994339+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/trump-suggests-ivanka-or-melania-un-ambassador-ivanka-rules-herself-out/": {
       "source": "WashPost Politics",
@@ -64500,7 +64500,7 @@
       "author": "Taz Ali",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:45.771064+00:00"
+      "retrieved_at": "2026-12-15T22:30:20.385559+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/whos-coming-g-20-summit-whos-missing/": {
       "source": "WashPost Politics",
@@ -64510,7 +64510,7 @@
       "author": "Taz Ali",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:48.216368+00:00"
+      "retrieved_at": "2026-12-15T22:30:22.569747+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/2028-presidential-primary-is-looking-very-male/": {
       "source": "WashPost Politics",
@@ -64520,7 +64520,7 @@
       "author": "Dan Merica",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:50.482455+00:00"
+      "retrieved_at": "2026-12-15T22:30:24.754776+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/inside-trump-schumer-relationship/": {
       "source": "WashPost Politics",
@@ -64530,7 +64530,7 @@
       "author": "Mica Soellner",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:52.782761+00:00"
+      "retrieved_at": "2026-12-15T22:30:27.020377+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/trump-hosts-world-leaders-his-resorts-enriching-family-business/": {
       "source": "WashPost Politics",
@@ -64540,7 +64540,7 @@
       "author": "Dan Diamond, Michael Birnbaum",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:55.184933+00:00"
+      "retrieved_at": "2026-12-15T22:30:29.329589+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/democrats-fear-high-profile-losses-have-entrenched-presidential-gender-barrier/": {
       "source": "WashPost Politics",
@@ -64550,7 +64550,7 @@
       "author": "Dan Merica, Liz Goodwin, Mariana Alfaro",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:59.536886+00:00"
+      "retrieved_at": "2026-12-15T22:30:33.801293+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/he-was-key-houses-epstein-investigation-now-he-has-his-sights-set-trump/": {
       "source": "WashPost Politics",
@@ -64560,7 +64560,7 @@
       "author": "Mariana Alfaro",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:57.323746+00:00"
+      "retrieved_at": "2026-12-15T22:30:31.575370+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/14/max-out-your-hsa-triple-tax-perks/": {
       "source": "WashPost Business",
@@ -64570,7 +64570,7 @@
       "author": "Maurie Backman",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:08:30.299211+00:00"
+      "retrieved_at": "2026-12-15T22:31:04.689764+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/14/jobless-benefit-offices-additional-states-go-dark/": {
       "source": "WashPost National",
@@ -64580,7 +64580,7 @@
       "author": "Lauren Kaori Gurley",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:38.838262+00:00"
+      "retrieved_at": "2026-12-15T22:32:17.098450+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/14/whats-warren-buffetts-will/": {
       "source": "WashPost Business",
@@ -64590,7 +64590,7 @@
       "author": "Miriam Waldvogel",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:08:34.698978+00:00"
+      "retrieved_at": "2026-12-15T22:31:09.265852+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/14/trump-drops-jamie-dimon-jpmorgan-lawsuit-over-post-jan-6-debanking/": {
       "source": "WashPost National",
@@ -64600,7 +64600,7 @@
       "author": "Steve Thompson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:59.175372+00:00"
+      "retrieved_at": "2026-12-15T22:32:37.690548+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/14/gift-card-deals-holiday-season-smart-buy-or-spending-trap/": {
       "source": "WashPost Business",
@@ -64610,7 +64610,7 @@
       "author": "Natasha Etzel",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:08:41.458129+00:00"
+      "retrieved_at": "2026-12-15T22:31:18.210288+00:00"
     },
     "https://www.washingtonpost.com/technology/2026/12/14/americas-newest-elites-promised-give-away-billions-who-deserves-it-most/": {
       "source": "WashPost Business",
@@ -64620,7 +64620,7 @@
       "author": "Nitasha Tiku",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:08:43.791219+00:00"
+      "retrieved_at": "2026-12-15T22:31:15.922282+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/14/lisa-cook-criminal-investigation-not-active-white-house-panel-says/": {
       "source": "WashPost Business",
@@ -64630,7 +64630,7 @@
       "author": "Steve Thompson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:08:46.061021+00:00"
+      "retrieved_at": "2026-12-15T22:31:20.474332+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/14/im-retail-expert-heres-why-returning-clothes-is-getting-harder/": {
       "source": "WashPost Business",
@@ -64640,7 +64640,7 @@
       "author": "Lauren Beitelspacher | The Conversation",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:08:48.361411+00:00"
+      "retrieved_at": "2026-12-15T22:31:22.682585+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/naizaya-gaddist-teen-accused-liang-subway-death-case-faces-adult-court/": {
       "source": "WashPost National",
@@ -64650,7 +64650,7 @@
       "author": "Amy B Wang",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:41.086229+00:00"
+      "retrieved_at": "2026-12-15T22:32:19.386289+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/oklahoma-towns-police-force-quits-after-officer-used-taser-70-year-old/": {
       "source": "WashPost National",
@@ -64660,7 +64660,7 @@
       "author": "Taz Ali",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:52.347057+00:00"
+      "retrieved_at": "2026-12-15T22:32:30.826468+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/merriam-webster-reveals-its-2026-word-year-agency/": {
       "source": "WashPost National",
@@ -64670,7 +64670,7 @@
       "author": "Violet Jira",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:54.554437+00:00"
+      "retrieved_at": "2026-12-15T22:32:33.114319+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/azealia-banks-show-canceled-after-racist-comments-about-chef-killed-new-york/": {
       "source": "WashPost National",
@@ -64680,7 +64680,7 @@
       "author": "Victoria Bisset",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:56.921142+00:00"
+      "retrieved_at": "2026-12-15T22:32:35.483597+00:00"
     },
     "https://www.washingtonpost.com/education/2026/12/14/college-students-are-home-holidays-many-wont-ever-go-back/": {
       "source": "WashPost National",
@@ -64690,7 +64690,7 @@
       "author": "Jon Marcus",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:10:01.359249+00:00"
+      "retrieved_at": "2026-12-15T22:32:39.978695+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/how-14-year-old-is-finding-ways-connect-without-social-media/": {
       "source": "WashPost National",
@@ -64700,7 +64700,7 @@
       "author": "Casey Parks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:10:03.544854+00:00"
+      "retrieved_at": "2026-12-15T22:32:42.267953+00:00"
     },
     "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/": {
       "source": "TechCrunch",
@@ -69430,7 +69430,7 @@
       "author": "Dan Lamothe, Noah Robertson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:16.289194+00:00"
+      "retrieved_at": "2026-12-15T22:29:51.140451+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/14/trump-holds-g-20-dinner-mar-a-lago-snarling-florida-traffic/": {
       "source": "WashPost Politics",
@@ -69440,7 +69440,7 @@
       "author": "Dan Diamond, Michael Birnbaum",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:11.787096+00:00"
+      "retrieved_at": "2026-12-15T22:29:46.690456+00:00"
     },
     "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/": {
       "source": "TechCrunch",
@@ -69940,7 +69940,7 @@
       "author": "Dan Diamond, Jake Spring",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:14.139329+00:00"
+      "retrieved_at": "2026-12-15T22:29:48.884772+00:00"
     },
     "https://www.bloomberg.com/news/articles/2026-12-15/colombian-government-pledges-to-cut-budget-by-900-million": {
       "source": "Bloomberg Markets",
@@ -70640,7 +70640,7 @@
       "author": "Samantha Schmidt, Anthony Faiola, Helena Carpio",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:05:52.928508+00:00"
+      "retrieved_at": "2026-12-15T22:28:30.545211+00:00"
     },
     "https://www.ft.com/content/f8742877-de1a-4b1b-a0e3-11a919e729c4?syn-25a6b1a6=1": {
       "source": "Financial Times",
@@ -72035,12 +72035,12 @@
     "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit": {
       "source": "NYT World",
       "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-      "title": "G20 Live Updates: Trump to Answer Questions After Summit Ends",
-      "date": "Tue, 15 Dec 2026 21:53:45 +0000",
+      "title": "G20 Live Updates: Trump Answering Questions After Summit Ends",
+      "date": "Tue, 15 Dec 2026 22:19:11 +0000",
       "author": "The New York Times",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:00:06.528851+00:00"
+      "retrieved_at": "2026-12-15T22:22:05.630770+00:00"
     },
     "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html": {
       "source": "NYT World",
@@ -72120,7 +72120,7 @@
       "author": "Jack Nicas, Alex Pena, Ben Laffin, Ed Augustin, Diana Karla Hernández and Dariel Pradas",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:00:32.024901+00:00"
+      "retrieved_at": "2026-12-15T22:22:35.340415+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html": {
       "source": "NYT Politics",
@@ -72130,7 +72130,7 @@
       "author": "Dustin Volz and Sheera Frenkel",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:02:06.392261+00:00"
+      "retrieved_at": "2026-12-15T22:24:44.770621+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-doral-resort-leaders-stay.html": {
       "source": "NYT US",
@@ -72230,7 +72230,7 @@
       "author": "Aruni Soni",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:02:55.745256+00:00"
+      "retrieved_at": "2026-12-15T22:25:34.377446+00:00"
     },
     "https://www.nytimes.com/2026/12/15/science/mink-farm-bird-flu-outbreak.html": {
       "source": "NYT Science",
@@ -72240,7 +72240,7 @@
       "author": "David Quammen",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:02:20.613671+00:00"
+      "retrieved_at": "2026-12-15T22:24:58.978026+00:00"
     },
     "https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html": {
       "source": "NYT Science",
@@ -72270,7 +72270,7 @@
       "author": "Evan Gorelick",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:03:00.047966+00:00"
+      "retrieved_at": "2026-12-15T22:25:38.585541+00:00"
     },
     "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html": {
       "source": "NYT Business",
@@ -72350,7 +72350,7 @@
       "author": "Maya Salam",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:03:04.818989+00:00"
+      "retrieved_at": "2026-12-15T22:25:43.359332+00:00"
     },
     "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways": {
       "source": "NPR News",
@@ -73390,7 +73390,7 @@
       "author": "Taz Ali",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:05:46.061168+00:00"
+      "retrieved_at": "2026-12-15T22:28:23.786647+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/15/nigeria-has-most-conflict-deaths-world-after-ukraine-says-report/": {
       "source": "WashPost World",
@@ -73400,7 +73400,7 @@
       "author": "Rael Ombuor",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:05:48.457389+00:00"
+      "retrieved_at": "2026-12-15T22:28:26.053104+00:00"
     },
     "https://www.washingtonpost.com/world/2026/12/15/planned-military-base-near-hiroshima-city-peace-has-some-uneasy/": {
       "source": "WashPost World",
@@ -73410,7 +73410,7 @@
       "author": "Joshua Yang, Chie Tanaka",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:05:50.747482+00:00"
+      "retrieved_at": "2026-12-15T22:28:28.317208+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/armenian-leader-documents-g20-social-media/": {
       "source": "WashPost Politics",
@@ -73420,7 +73420,7 @@
       "author": "Michael Birnbaum",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:46.977179+00:00"
+      "retrieved_at": "2026-12-15T22:29:22.335406+00:00"
     },
     "https://www.washingtonpost.com/politics/interactive/2026/09/29/how-trumps-sweeping-changes-are-remaking-washington/": {
       "source": "WashPost Politics",
@@ -73430,7 +73430,7 @@
       "author": "Aaron Steckelberg, Leslie Shapiro, Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:49.270964+00:00"
+      "retrieved_at": "2026-12-15T22:29:24.524703+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/gop-senate-margin-narrows-first-incoming-democrat-joins-chamber/": {
       "source": "WashPost Politics",
@@ -73440,7 +73440,7 @@
       "author": "Matthew Choi",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:51.520127+00:00"
+      "retrieved_at": "2026-12-15T22:29:26.721700+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/republican-urges-caution-against-gop-attacks-aoc/": {
       "source": "WashPost Politics",
@@ -73450,7 +73450,7 @@
       "author": "Mica Soellner",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:53.849385+00:00"
+      "retrieved_at": "2026-12-15T22:29:28.905628+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/justice-dept-asks-appeals-court-allow-trumps-arch-citing-risks-harm-death/": {
       "source": "WashPost Politics",
@@ -73460,7 +73460,7 @@
       "author": "Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:56.034006+00:00"
+      "retrieved_at": "2026-12-15T22:29:31.193864+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/trump-tells-world-leaders-he-doesnt-like-or-respect-some-them/": {
       "source": "WashPost Politics",
@@ -73470,7 +73470,7 @@
       "author": "Victoria Bisset",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:58.285943+00:00"
+      "retrieved_at": "2026-12-15T22:29:33.377082+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/talarico-faces-gop-criticism-saying-jesus-would-have-been-detained-by-ice/": {
       "source": "WashPost Politics",
@@ -73480,7 +73480,7 @@
       "author": "Taz Ali",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:00.609147+00:00"
+      "retrieved_at": "2026-12-15T22:29:35.645422+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/most-democratic-voters-say-kamala-harris-shouldnt-run-2028-poll-finds/": {
       "source": "WashPost Politics",
@@ -73490,7 +73490,7 @@
       "author": "Karen Tumulty, Scott Clement",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:02.792748+00:00"
+      "retrieved_at": "2026-12-15T22:29:37.935149+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/democrats-look-inroads-with-maha-supporters/": {
       "source": "WashPost Politics",
@@ -73500,7 +73500,7 @@
       "author": "Dan Merica",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:04.922943+00:00"
+      "retrieved_at": "2026-12-15T22:29:40.137595+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/what-alexandria-ocasio-cortez-learned-about-decision-making-her-ex-life-coach/": {
       "source": "WashPost Politics",
@@ -73510,7 +73510,7 @@
       "author": "Liz Goodwin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:07:07.264991+00:00"
+      "retrieved_at": "2026-12-15T22:29:42.321936+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/15/new-york-times-signs-deal-let-google-use-its-content-ai-products/": {
       "source": "WashPost Business",
@@ -73520,7 +73520,7 @@
       "author": "Scott Nover",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:08:23.585573+00:00"
+      "retrieved_at": "2026-12-15T22:30:57.912174+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/15/principal-financial-restores-some-account-access-after-extended-outage/": {
       "source": "WashPost Business",
@@ -73530,7 +73530,7 @@
       "author": "Mark Dent",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:08:25.920213+00:00"
+      "retrieved_at": "2026-12-15T22:31:00.114124+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/15/home-sellers-some-markets-are-offering-buyers-something-extra/": {
       "source": "WashPost Business",
@@ -73540,7 +73540,7 @@
       "author": "John Csiszar",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:08:19.035163+00:00"
+      "retrieved_at": "2026-12-15T22:30:53.353594+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/15/climate-economist-guide-lowering-home-energy-costs/": {
       "source": "WashPost Business",
@@ -73550,7 +73550,7 @@
       "author": "Michelle Singletary",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:08:28.049472+00:00"
+      "retrieved_at": "2026-12-15T22:31:02.401879+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/15/victim-milwaukee-mosque-shooting-be-laid-rest/": {
       "source": "WashPost National",
@@ -73560,7 +73560,7 @@
       "author": "Brady Dennis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:16.471906+00:00"
+      "retrieved_at": "2026-12-15T22:31:54.300381+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/15/faa-probes-ground-collision-between-passenger-jets-new-york-airport/": {
       "source": "WashPost National",
@@ -73570,7 +73570,7 @@
       "author": "Taz Ali",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:18.624371+00:00"
+      "retrieved_at": "2026-12-15T22:31:56.610916+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/15/minnesota-blasts-trump-administration-pausing-disaster-aid/": {
       "source": "WashPost National",
@@ -73580,7 +73580,7 @@
       "author": "Brianna Sacks",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:20.807868+00:00"
+      "retrieved_at": "2026-12-15T22:31:58.899336+00:00"
     },
     "https://www.washingtonpost.com/education/2026/12/15/they-can-finally-separate-their-student-debt-forgiveness-is-another-matter/": {
       "source": "WashPost National",
@@ -73590,7 +73590,7 @@
       "author": "Danielle Douglas-Gabriel",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:23.122454+00:00"
+      "retrieved_at": "2026-12-15T22:32:01.187556+00:00"
     },
     "https://www.washingtonpost.com/religion/2026/12/10/josh-hawley-wants-americans-pray-fast-what-is-he-asking-god/": {
       "source": "WashPost National",
@@ -73600,7 +73600,7 @@
       "author": "Michelle Boorstein",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:25.305559+00:00"
+      "retrieved_at": "2026-12-15T22:32:03.452813+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/15/democratic-senate-report-alleges-improper-meddling-by-doj-immigration-courts/": {
       "source": "WashPost National",
@@ -73610,7 +73610,7 @@
       "author": "John Woodrow Cox",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:27.559227+00:00"
+      "retrieved_at": "2026-12-15T22:32:05.657601+00:00"
     },
     "https://www.washingtonpost.com/nation/2026/12/14/first-flock-drew-ire-now-cities-are-rethinking-all-license-plate-readers/": {
       "source": "WashPost National",
@@ -73620,7 +73620,7 @@
       "author": "Annie Gowen",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:29.881417+00:00"
+      "retrieved_at": "2026-12-15T22:32:07.946096+00:00"
     },
     "https://www.washingtonpost.com/weather/2026/12/15/this-year-winter-florida-wont-be-same/": {
       "source": "WashPost National",
@@ -73630,7 +73630,7 @@
       "author": "Ben Noll",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:32.066348+00:00"
+      "retrieved_at": "2026-12-15T22:32:10.234097+00:00"
     },
     "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/": {
       "source": "TechCrunch",
@@ -76305,12 +76305,12 @@
     "https://thehill.com/homenews/administration/6280536-live-updates-trump-g20-house-senate/": {
       "source": "The Hill",
       "link": "https://thehill.com/homenews/administration/6280536-live-updates-trump-g20-house-senate/",
-      "title": "Live updates: House pulls FISA vote; Trump wraps G20 with press conference",
-      "date": "Tue, 15 Dec 2026 21:53:29 +0000",
+      "title": "Live updates: Trump wraps G20 with press conference; House pulls FISA vote, advances college sports bill, tanks NDAA",
+      "date": "Tue, 15 Dec 2026 22:22:12 +0000",
       "author": "The Hill staff",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:12:38.231446+00:00"
+      "retrieved_at": "2026-12-15T22:34:47.600297+00:00"
     },
     "https://thehill.com/policy/technology/6281931-states-sue-trump-cftc-rule/": {
       "source": "The Hill",
@@ -76930,7 +76930,7 @@
       "author": "TNN",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:13:48.574050+00:00"
+      "retrieved_at": "2026-12-15T22:36:12.442095+00:00"
     },
     "https://timesofindia.indiatimes.com/city/mumbai/mumbais-winter-pollution-surged-47-1-during-2022-23-la-nia-despite-no-comparable-rise-in-emissions-study-finds-changing-wind-patterns-carried-pollutants-from-north-india/articleshow/136765943.cms": {
       "source": "Times of India",
@@ -76940,7 +76940,7 @@
       "author": "CHITTARANJAN TEMBHEKAR",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:13:53.049054+00:00"
+      "retrieved_at": "2026-12-15T22:36:16.808991+00:00"
     },
     "https://timesofindia.indiatimes.com/world/uk/two-british-brothers-inherited-a-247-acre-farm-their-family-had-owned-since-1888-a-judge-has-ruled-that-a-promise-made-at-their-mothers-funeral-in-1997-binds-one-brother-to-leave-his-share-to-the-others-children/articleshow/136763773.cms": {
       "source": "Times of India",
@@ -77080,7 +77080,7 @@
       "author": "AYUSH PANDEY",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:14:01.779379+00:00"
+      "retrieved_at": "2026-12-15T22:36:25.612665+00:00"
     },
     "https://timesofindia.indiatimes.com/city/kochi/kerala-woman-moved-to-uk-for-higher-studies-began-living-with-a-man-hc-urges-her-to-contact-parents-worried-about-her-safety-and-visit-them-occasionally/articleshow/136755714.cms": {
       "source": "Times of India",
@@ -77090,7 +77090,7 @@
       "author": "TOI CITY DESK",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:14:06.103832+00:00"
+      "retrieved_at": "2026-12-15T22:36:30.012757+00:00"
     },
     "https://timesofindia.indiatimes.com/india/chhattisgarh-assembly-protest-what-is-sarva-adivasi-samaj-why-thousands-of-tribal-protesters-storm-the-house/articleshow/136758263.cms": {
       "source": "Times of India",
@@ -77120,7 +77120,7 @@
       "author": "LAIRENLAKPAM WARLI",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:14:10.536999+00:00"
+      "retrieved_at": "2026-12-15T22:36:34.423641+00:00"
     },
     "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ind-vs-sl-2nd-odi-will-mohammed-siraj-get-a-go-at-familiar-chinnaswamy/articleshow/136761388.cms": {
       "source": "Times of India",
@@ -77190,7 +77190,7 @@
       "author": "AYUSH PANDEY",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:14:14.989966+00:00"
+      "retrieved_at": "2026-12-15T22:36:38.720515+00:00"
     },
     "https://timesofindia.indiatimes.com/india/tvs-smashed-offices-ransacked-protesters-run-riot-inside-chhattisgarh-assembly-videos-capture-chaos/articleshow/136758414.cms": {
       "source": "Times of India",
@@ -77210,7 +77210,7 @@
       "author": "TIMESOFINDIA.COM",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:14:19.239935+00:00"
+      "retrieved_at": "2026-12-15T22:36:43.008780+00:00"
     },
     "https://timesofindia.indiatimes.com/city/chandigarh/home-to-malana-manali-kullu-sees-5x-rise-in-built-up-area-in-30-years/articleshow/136738829.cms": {
       "source": "Times of India",
@@ -77220,7 +77220,7 @@
       "author": "ROHIT MULLICK",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:14:23.681402+00:00"
+      "retrieved_at": "2026-12-15T22:36:47.337021+00:00"
     },
     "https://timesofindia.indiatimes.com/sports/cricket/news/now-new-zealand-all-rounder-signs-pakistan-super-league-deal-despite-being-listed-for-ipl-2027-auction/articleshow/136758291.cms": {
       "source": "Times of India",
@@ -78240,7 +78240,7 @@
       "author": "Siobhán O’Grady",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:00:11.002486+00:00"
+      "retrieved_at": "2026-12-15T22:22:10.034300+00:00"
     },
     "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html": {
       "source": "NYT Politics",
@@ -78250,7 +78250,7 @@
       "author": "Michael D. Shear",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:01:57.865191+00:00"
+      "retrieved_at": "2026-12-15T22:24:36.232056+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html": {
       "source": "NYT Politics",
@@ -78260,7 +78260,7 @@
       "author": "Edward Wong",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:02:02.113828+00:00"
+      "retrieved_at": "2026-12-15T22:24:40.561698+00:00"
     },
     "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit/a-un-panel-accuses-putin-of-directing-the-indoctrination-of-ukrainians-in-occupied-areas": {
       "source": "NYT US",
@@ -78270,7 +78270,7 @@
       "author": "Nick Cumming-Bruce",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:01:18.979673+00:00"
+      "retrieved_at": "2026-12-15T22:23:44.034077+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/ken-paff-dead.html": {
       "source": "NYT US",
@@ -78280,7 +78280,7 @@
       "author": "Noam Scheiber",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:01:23.241873+00:00"
+      "retrieved_at": "2026-12-15T22:23:48.398978+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/karen-read-police-lawsuit-settlement.html": {
       "source": "NYT US",
@@ -78290,7 +78290,7 @@
       "author": "Jenna Russell",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:01:27.533234+00:00"
+      "retrieved_at": "2026-12-15T22:23:52.579360+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/pennsylvania-trump-national-federal-scholarship-program.html": {
       "source": "NYT US",
@@ -78300,7 +78300,7 @@
       "author": "Dana Goldstein",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:01:31.710454+00:00"
+      "retrieved_at": "2026-12-15T22:23:56.897499+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-scandal.html": {
       "source": "NYT US",
@@ -78310,7 +78310,7 @@
       "author": "Alan Blinder",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:01:35.979446+00:00"
+      "retrieved_at": "2026-12-15T22:24:01.269541+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html": {
       "source": "NYT US",
@@ -78320,7 +78320,7 @@
       "author": "David Ovalle",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:01:40.301202+00:00"
+      "retrieved_at": "2026-12-15T22:24:05.481864+00:00"
     },
     "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird": {
       "source": "Guardian World",
@@ -78530,7 +78530,7 @@
       "author": "Cate Cadell",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:05:43.874012+00:00"
+      "retrieved_at": "2026-12-15T22:28:21.498907+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/nextgen-america-youth-voter-pac-founded-by-tom-steyer-close-lack-funding/": {
       "source": "WashPost Politics",
@@ -78540,7 +78540,7 @@
       "author": "Amy B Wang",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:35.610784+00:00"
+      "retrieved_at": "2026-12-15T22:29:11.122066+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/g-20-meeting-trump-has-final-years-his-presidency-mind/": {
       "source": "WashPost Politics",
@@ -78550,7 +78550,7 @@
       "author": "Michael Birnbaum, Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:37.938464+00:00"
+      "retrieved_at": "2026-12-15T22:29:13.392940+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/mike-johnson-says-goodbye-house-speakership-farewell-speech/": {
       "source": "WashPost Politics",
@@ -78560,7 +78560,7 @@
       "author": "Mariana Alfaro",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:40.220920+00:00"
+      "retrieved_at": "2026-12-15T22:29:15.593561+00:00"
     },
     "https://www.washingtonpost.com/politics/2026/12/15/incoming-progressive-house-freshmen-say-they-now-back-jeffries-speaker/": {
       "source": "WashPost Politics",
@@ -78570,7 +78570,7 @@
       "author": "Mariana Alfaro",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:42.478694+00:00"
+      "retrieved_at": "2026-12-15T22:29:17.778495+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/15/trump-sit-deposition-bbc-defamation-case-january/": {
       "source": "WashPost Business",
@@ -78580,17 +78580,17 @@
       "author": "Scott Nover",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:08:21.353365+00:00"
+      "retrieved_at": "2026-12-15T22:30:55.641283+00:00"
     },
     "https://www.washingtonpost.com/health/2026/12/15/fda-approves-galleri-blood-test-dozens-cancers/": {
       "source": "WashPost National",
       "link": "https://www.washingtonpost.com/health/2026/12/15/fda-approves-galleri-blood-test-dozens-cancers/",
-      "title": "FDA approves first blood test that can screen for dozens of cancers",
-      "date": "Tue, 15 Dec 2026 17:58:03 +0000",
+      "title": "FDA approved a blood test that screens for several cancers. Should you get it?",
+      "date": "Tue, 15 Dec 2026 22:26:33 +0000",
       "author": "Daniel Wu",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:14.216576+00:00"
+      "retrieved_at": "2026-12-15T22:31:42.730912+00:00"
     },
     "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/": {
       "source": "TechCrunch",
@@ -79540,7 +79540,7 @@
       "author": "Gina Kolata and Rebecca Robbins",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:02:51.486229+00:00"
+      "retrieved_at": "2026-12-15T22:25:30.065934+00:00"
     },
     "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html": {
       "source": "NYT Business",
@@ -79550,7 +79550,7 @@
       "author": "Reed Abelson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:02:47.182826+00:00"
+      "retrieved_at": "2026-12-15T22:25:25.841518+00:00"
     },
     "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro": {
       "source": "NPR News",
@@ -79610,7 +79610,7 @@
       "author": "Amber Phillips",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:33.346048+00:00"
+      "retrieved_at": "2026-12-15T22:29:08.835400+00:00"
     },
     "https://www.washingtonpost.com/business/2026/12/15/have-you-done-spending-audit-lately-it-may-be-time/": {
       "source": "WashPost Business",
@@ -79620,7 +79620,7 @@
       "author": "Maurie Backman",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:08:16.605087+00:00"
+      "retrieved_at": "2026-12-15T22:30:51.054612+00:00"
     },
     "https://www.theverge.com/tech/1056900/bluesky-post-edit-button": {
       "source": "The Verge",
@@ -80020,17 +80020,17 @@
       "author": "Ernesto Londoño",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:01:10.545866+00:00"
+      "retrieved_at": "2026-12-15T22:23:35.497457+00:00"
     },
     "https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice/heres-the-latest": {
       "source": "NYT US",
       "link": "https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice/heres-the-latest",
       "title": "Here’s the latest.",
-      "date": "Tue, 15 Dec 2026 21:53:29 +0000",
-      "author": "Ernesto Londoño and Mitch Smith",
+      "date": "Tue, 15 Dec 2026 22:12:32 +0000",
+      "author": "Ernesto Londoño, Mitch Smith and Pooja Salhotra",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:01:14.814175+00:00"
+      "retrieved_at": "2026-12-15T22:23:39.705292+00:00"
     },
     "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html": {
       "source": "NYT Business",
@@ -80040,7 +80040,7 @@
       "author": "Benjamin Mullin and Michael M. Grynbaum",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:02:42.784308+00:00"
+      "retrieved_at": "2026-12-15T22:25:21.481924+00:00"
     },
     "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html": {
       "source": "NYT Climate",
@@ -80050,7 +80050,7 @@
       "author": "Claire Brown",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:03:09.091434+00:00"
+      "retrieved_at": "2026-12-15T22:25:47.777204+00:00"
     },
     "https://www.theguardian.com/us-news/2026/dec/15/san-francisco-cbp-shooting-educator-killed": {
       "source": "Guardian US",
@@ -80350,7 +80350,7 @@
       "author": "PRIYANKA JAISWAL",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:13:44.172157+00:00"
+      "retrieved_at": "2026-12-15T22:36:03.467617+00:00"
     },
     "https://www.scmp.com/news/world/united-states-canada/article/3378225/immigration-officer-charged-killing-us-citizen-alex-pretti-during-trump-crackdown": {
       "source": "South China Morning Post",
@@ -80390,7 +80390,7 @@
       "author": "Mitch Smith",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:00:53.742713+00:00"
+      "retrieved_at": "2026-12-15T22:23:18.273337+00:00"
     },
     "https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice/alex-pretti-was-a-nurse-and-legal-gun-owner-who-had-protested-ice": {
       "source": "NYT US",
@@ -80410,7 +80410,7 @@
       "author": "Elizabeth Yuan, Shreeya Sinha and Ama Sarpomaa",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:01:02.225501+00:00"
+      "retrieved_at": "2026-12-15T22:23:26.875088+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/agents-raymundo-gutierrez-alex-pretti.html": {
       "source": "NYT US",
@@ -80420,7 +80420,7 @@
       "author": "Ernesto Londoño",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:01:06.379900+00:00"
+      "retrieved_at": "2026-12-15T22:23:31.185973+00:00"
     },
     "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder": {
       "source": "Guardian World",
@@ -80450,7 +80450,7 @@
       "author": "Cate Cadell",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:31.044674+00:00"
+      "retrieved_at": "2026-12-15T22:29:06.545704+00:00"
     },
     "https://phys.org/news/2026-12-indigenous-stewardship-wildfire-emissions-funding.html": {
       "source": "Phys.org",
@@ -80610,7 +80610,7 @@
       "author": "Katrin Bennhold",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:00:19.303168+00:00"
+      "retrieved_at": "2026-12-15T22:22:22.721125+00:00"
     },
     "https://www.nytimes.com/2026/12/15/us/alex-pretti-family-minnesota.html": {
       "source": "NYT US",
@@ -80620,7 +80620,7 @@
       "author": "Jack Healy",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:00:49.565447+00:00"
+      "retrieved_at": "2026-12-15T22:23:14.012010+00:00"
     },
     "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss": {
       "source": "Al Jazeera",
@@ -80640,7 +80640,7 @@
       "author": "Noah Robertson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:28.648443+00:00"
+      "retrieved_at": "2026-12-15T22:29:04.148631+00:00"
     },
     "https://www.washingtonpost.com/immigration/2026/12/15/border-patrol-agent-charged-with-second-degree-murder-alex-pretti-shooting/": {
       "source": "WashPost National",
@@ -80650,7 +80650,7 @@
       "author": "David Nakamura, Silvia Foster-Frau",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:09.794673+00:00"
+      "retrieved_at": "2026-12-15T22:31:49.746435+00:00"
     },
     "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/": {
       "source": "TechCrunch",
@@ -80870,7 +80870,7 @@
       "author": "ZEESHAN JAWED AND SUBHAJOY ROY",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:13:57.353801+00:00"
+      "retrieved_at": "2026-12-15T22:36:21.173622+00:00"
     },
     "https://www.scmp.com/news/world/united-states-canada/article/3378228/pet-raccoon-kills-baby-girl-us-day-care": {
       "source": "South China Morning Post",
@@ -80900,7 +80900,7 @@
       "author": "Audra D. S. Burch",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:00:45.314675+00:00"
+      "retrieved_at": "2026-12-15T22:23:09.801307+00:00"
     },
     "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries": {
       "source": "Guardian World",
@@ -80930,7 +80930,7 @@
       "author": "Dan Diamond",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:26.444080+00:00"
+      "retrieved_at": "2026-12-15T22:29:01.865343+00:00"
     },
     "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/": {
       "source": "TechCrunch",
@@ -81070,7 +81070,7 @@
       "author": "Mitch Smith and Edgar Sandoval",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:00:40.953883+00:00"
+      "retrieved_at": "2026-12-15T22:23:05.482305+00:00"
     },
     "https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html": {
       "source": "NYT Science",
@@ -81080,7 +81080,7 @@
       "author": "Michael Paulson",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:02:24.810941+00:00"
+      "retrieved_at": "2026-12-15T22:25:03.251181+00:00"
     },
     "https://www.aljazeera.com/video/newsfeed/2026/12/15/cctv-footage-of-teen-suspects-on-subway-before-fatal-attack-on-chinese-immi?traffic_source=rss": {
       "source": "Al Jazeera",
@@ -81100,7 +81100,7 @@
       "author": "Violet Jira",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:12.085455+00:00"
+      "retrieved_at": "2026-12-15T22:31:52.034649+00:00"
     },
     "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal": {
       "source": "The Verge",
@@ -81240,7 +81240,7 @@
       "author": "Rachel Frazin",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:13:00.503936+00:00"
+      "retrieved_at": "2026-12-15T22:35:32.404292+00:00"
     },
     "https://thehill.com/policy/defense/6283013-us-soldier-polymarket-maduro-bets/": {
       "source": "The Hill",
@@ -81250,7 +81250,7 @@
       "author": "Ellen Mitchell",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:13:04.929019+00:00"
+      "retrieved_at": "2026-12-15T22:35:36.784283+00:00"
     },
     "https://thehill.com/media/6282755-piers-morgan-milwaukee-shooting/": {
       "source": "The Hill",
@@ -81450,7 +81450,7 @@
       "author": "Hannah Knowles",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:09:07.373542+00:00"
+      "retrieved_at": "2026-12-15T22:31:47.457398+00:00"
     },
     "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/": {
       "source": "TechCrunch",
@@ -81570,7 +81570,7 @@
       "author": "Ford McCracken",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:12:42.704027+00:00"
+      "retrieved_at": "2026-12-15T22:35:14.409152+00:00"
     },
     "https://thehill.com/homenews/senate/6283128-advocates-urge-senate-health-bill/": {
       "source": "The Hill",
@@ -81580,7 +81580,7 @@
       "author": "Sarah Davis",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:12:47.165059+00:00"
+      "retrieved_at": "2026-12-15T22:35:18.880409+00:00"
     },
     "https://thehill.com/policy/technology/6283041-florida-subpoenas-meta-ai-agent/": {
       "source": "The Hill",
@@ -81590,7 +81590,7 @@
       "author": "Suryatapa Chakraborty",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:12:51.694188+00:00"
+      "retrieved_at": "2026-12-15T22:35:23.344541+00:00"
     },
     "https://thehill.com/homenews/state-watch/6283029-reuters-ipsos-poll-divided-america/": {
       "source": "The Hill",
@@ -81600,7 +81600,7 @@
       "author": "Mira Bhakta",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:12:56.143495+00:00"
+      "retrieved_at": "2026-12-15T22:35:27.835590+00:00"
     },
     "https://timesofindia.indiatimes.com/india/seafears-safety-nuclear-power-more-pm-modis-big-push-for-global-cooperation-at-g20-summit/articleshow/136771036.cms": {
       "source": "Times of India",
@@ -81620,7 +81620,7 @@
       "author": "Mitch Smith",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:00:57.931103+00:00"
+      "retrieved_at": "2026-12-15T22:23:22.607789+00:00"
     },
     "https://www.theguardian.com/australia-news/2026/dec/16/australias-most-complained-about-commercials-revealed": {
       "source": "Guardian World",
@@ -81680,7 +81680,7 @@
       "author": "Dan Merica, Maegan Vazquez",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:06:24.041106+00:00"
+      "retrieved_at": "2026-12-15T22:28:59.531879+00:00"
     },
     "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/": {
       "source": "ZDNet",
@@ -81820,7 +81820,7 @@
       "author": "Ford McCracken",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:12:20.264288+00:00"
+      "retrieved_at": "2026-12-15T22:34:56.480605+00:00"
     },
     "https://thehill.com/homenews/senate/6283221-democrats-unveil-ai-data-center-tax/": {
       "source": "The Hill",
@@ -81830,7 +81830,7 @@
       "author": "Mira Bhakta",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:12:24.858091+00:00"
+      "retrieved_at": "2026-12-15T22:35:00.921209+00:00"
     },
     "https://thehill.com/homenews/house/6282801-conservatives-block-ndaa-progress/": {
       "source": "The Hill",
@@ -81840,7 +81840,7 @@
       "author": "Filip Timotija",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:12:29.330128+00:00"
+      "retrieved_at": "2026-12-15T22:35:05.521687+00:00"
     },
     "https://thehill.com/policy/energy-environment/6283218-chipotle-nonstick-grill-surfaces-pfas-forever-chemicals/": {
       "source": "The Hill",
@@ -81850,7 +81850,7 @@
       "author": "Steph Whiteside",
       "text": "",
       "summary": null,
-      "retrieved_at": "2026-12-15T22:12:33.712077+00:00"
+      "retrieved_at": "2026-12-15T22:35:09.993841+00:00"
     },
     "https://www.abc.net.au/news/2026-12-16/ndis-pricing-model-shock-unregistered-disability-providers-wa/107502048": {
       "source": "ABC Australia",
@@ -81921,6 +81921,326 @@
       "text": "Questions on identity, migration and democratic values have turned into major talking points in Germany, as the stellar rise of the Alternative for Germany (AfD) party upends values previously thought to be unshakable.\n\nMany regard recent events as a tipping point in German politics since Ulrich Siegmund from the Alternative for Germany (AfD) party became the first far-right politician to lead a German state government since World War II.\n\nAfter winning a relative majortity with nearly 44% of the state vote in Saxony-Anhalt in September, Siegmund was elected the state's premier last week.\n\nGermany's internal intelligence agency (Bundesverfassungsschutz) however classifies branches of the populist party as a threat to democracy — a designation the party rejects.\n\nSupporters meanwhile appear to agree with the AfD's own view that the party couldn't be further away from being labeled as an extremist organization.\n\nThis disparity has sparked an intensifying public debate on identity, democracy, and history, not only among Germans but also among all who call the country home.\n\nThe questions are far more immediate for some residents of Saxony-Anhalt — and indeed of the country, in particular those with an immigrant background:\n\nAmidou Traore, an integration adviser who originally came to Germany from Cote däIvoire, says that the overall \"feeling is not a good one.\"\n\n\"At the beginning I was a little bit upset. It is a new situation for us, for me black person,\" he told DW, stressing the importance of fighting for democratic values: \"Democracy must be [about] responding to people's concern without sacrificing human dignity, equality and fundamental rights.\"\n\nHayan, a Syrian war refugee, meanwhile told Reuters that he now feels like there's \"a bit of pressure [on] your life,\" in particular due to the fact that he lives in Magdeburg, the state capital of Saxony-Anhalt.\n\nHayan stressed that he now worries every day about his future:\n\n\"[A]lmost half of the people vote[d] for the AfD. And if they are all agreeing with their mindset and their background, then that means that they are most likely against refugees, most likely against immigrants,\" he explained, adding that as a foreign national member of LGBTQ community, he felt particularly ostracized.\n\nTo view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video\n\nFor advocates of the AfD, immigration is only one of several issues they voted for on the ballot, though it is one that permeates multiple dimensions:\n\nOne AfD-supporter in Saxony-Anhalt named Silvio Beck told DW that he feels unhappy about billions of euros being spent by the government on Ukraine's defense in the war against Russia — a conflict, which has resulted in hundreds of thousands of Ukrainians seeking safety in Germany, also at a considerable fiscal cost.\n\nThose billions should rather be invested into improving living standards in Germany, he stressed, adding that sanctions against Russian leaders are \"only hurting us financially,\" as energy costs remain high due to Germany's refusal to buy natrual gas from Russia as the war rages on.\n\nBeck adds that he feels disillusioned about the performance of the federal government under the leadership of German Chancellor Friedrich Merz, without specifying why he responded by voting for the AfD at the state-level.\n\nInstead, he emphasizes his personal view that there are no sinister tendencies in the party: \"The AfD politicians I met, they're all democrats.\"\n\nThere's indeed broad resentment against Merz across Germany, which has repeatedly put his governing coalition under strain. However, Merz meanwhile remains steadfast in the view that voting for the AfD is in no way a proportionate response to this notion of discontent:\n\n\"Many people are worried today. Some are afraid. And I can understand these worries and fears,\" he said in response to Siegmund's victory as state premier last week.\n\nIn his view, the consequences of the state election mark a \"profound turning point\" for the country, stressing however that Germany's democratic institutions and fundamental freedoms were strong enough to protect citizens' rights.\n\nTo view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video\n\nIn Zambia, Fritz Kopsieker, a resident representative of Friedrich-Ebert-Stiftung — one of the biggest German political foundations — agrees that there is a sense of frustration with established politics in Germany, highlighting that this should not be a reason to turn to the AfD:\n\nHe told DW that \"it is a misconception to think that existing frustrations in democracy or with democracy and the situation in the country will be changed by voting\" for what he referred to as a \"right-wing extremist party.\"\n\nThe long-standing member of the Social Democratic Party (SPD) also criticized the prospect of mass deportations of migrants — one of the AfD's cornerstone policies in its manifesto.\n\n\"Widespread deportation of foreigners in a country ... where qualified labor is scarce is not the right approach,\" he said.\n\nOther AfD policy plans have also raised concerns in Saxony-Anhalt, especially in areas where the party has wide-ranging freedoms as part of Germany's federal structure — including cultural and education issues; voices on the ground also paint a picture of doubt about the future.\n\nTeacher Barbara Montag saya she no longer feels \"secure in my freedom, in my fundamental rights, and certainly not in what I do,\" following AfD announcements to change the state school curriculum.\n\nLocal resident, Jurgen Sperlich meanwhile reflects on the past rather than looking into the future:\n\n\"What we've learned from history is that we haven't learned anything,\" he lamented, referring to Germany's totalitarian dictatorship under Adolf Hitler and his Nazi regime, which resulted directly in the atrocities of World War II and in the industrialized mass murder of over six million Jews in the Holocaust.\n\nHistorian and director of the Buchenwald Memorial Foundation Jens-Christian Wagner agrees, stressing that \"Germany will carry forever a very special responsibility for this very, very dark period in history.\"\n\nIn regards to AfD overtures to move the Holocaust and Germany's culture of remembrance away from the spotlight, he told DW that Germany cannot lose sight of its past: \"Things that were previously unmentionable have become acceptable to say.\"",
       "summary": " The Alternative for Germany (AfD) party upends values previously thought to be unshakable. The party is the first far-right politician to lead a German state government since World War II.",
       "retrieved_at": "2026-12-15T22:14:45.986599+00:00"
+    },
+    "https://www.bbc.co.uk/news/articles/cw7v2pe0yyrpo?at_medium=RSS&at_campaign=rss": {
+      "source": "BBC Health",
+      "link": "https://www.bbc.co.uk/news/articles/cw7v2pe0yyrpo?at_medium=RSS&at_campaign=rss",
+      "title": "Woman fears contraceptive jab could have caused her brain tumours",
+      "date": "Tue, 15 Dec 2026 22:07:22 GMT",
+      "author": "",
+      "text": "Warning: This article contains graphic imagery\n\nA woman diagnosed with four brain tumours believes they have been caused by a contraceptive injection that she took for more than 20 years.\n\nMichelle Barrass is one of hundreds of women joining the early stages of legal action against the Depo-Provera jabs' manufacturer Pfizer.\n\nA study published by the British Medical Journal in 2024 found women who used it for at least 12 months were 5.6 times more likely to develop meningioma brain tumours.\n\nPfizer said patient safety was its top priority and it conducted \"rigorous and continuous monitoring all our medicines\". It added a review found the absolute risk associated with the drug was \"very small\".\n\nThe 47-year-old from Ebbw Vale said the first time she realised something might not be right was when she had a seizure in work in November 2024 which left her eye protruding from its socket.\n\nAfter multiple referrals from the GP to the optician and hospital she was diagnosed with a meningioma – a non-cancerous brain tumour.\n\n\"I didn't really understand what it was, I had to come home and Google it... the symptoms just progressed from there. I was having seizures, dizziness, blurred vision, a lot of different things, vomiting,\" she said.\n\nMichelle said the initial surgery to decompress the optic nerve failed, so she had to have a craniotomy in September to remove as much of the tumour as possible.\n\n\"I've got three titanium plates in my head, I still have a numb feeling on the top of my head, and I've lost my hearing since surgery in my right ear,\" she said\n\nMichelle said she has been left with only a little vision in her right eye.\n\n\"I'm very independent. I always have been... but now someone's got to be with me, I don't feel confident anymore, and I just want to stay in the house all the time,\" she added.\n\nMichelle, a mother of three, said despite the diagnosis in late 2024, she was unaware of any potential link between meningiomas and the Depo-Provera jab until April this year when her daughter spotted a support group online.\n\n\"I'm very annoyed, very angry, very frustrated,\" she added.\n\nDepo-Provera is the brand name for medroxyprogesterone acetate, a progestogen hormone drug which is more than 99% effective as a contraceptive.\n\nIn 2024, a patient information leaflet about Depo-Provera was updated by the UK medicines regulator and Pfizer to warn about brain tumours.\n\nNichola Smith, who was diagnosed with meningioma in 2024, said she never saw any warnings when getting her injection at her doctor's surgery.\n\n\"It makes me feel really angry, really angry,\" she said.\n\n\"I was never told about it, never handed a leaflet and said 'oh, this may happen, do you still want it?'\"\n\nThe 49-year-old, from Neath, has had three operations and said complications from the surgery meant she had to have part of her skull removed and wear a helmet for six months, before a plate was put into her head.\n\nNichola, a mother of two, said she still has seizures, has lost her driving licence and grieves the active and fulfilling life she had before.\n\n\"To now have to be driven everywhere, to have to be accompanied everywhere. I can't be left on my own,\" she said.\n\n\"I'm scared to shower and wash my hair. I'm scared to have a haircut.\"\n\nLisa Lunt, from Fletchers Solicitors, says the firm is dealing with \"hundreds of cases\" alongside other firms across the UK.\n\n\"Women are presenting with eyesight problems... cognitive issues, seizures, dizziness, all these awful symptoms that you know are debilitating, but also life changing as well,\" she said.\n\nLunt, who specialises in medical product liability cases, said while they remain in the early stages of any legal action, she felt a duty to raise awareness.\n\nShe said: \"We have found, unfortunately, in a lot of cases, that women have remained on the contraceptive injection after having a craniotomy and having the meningioma removed, and it's developed again.\"\n\nPfizer said it had participated fully in a review of the data that concluded \"although the relative risk of meningioma is significantly increased with the use of high-dose medroxyprogesterone acetate, the absolute risk is very small\".\n\nThe spokesperson added that working with regulatory agencies, product information and the patient information leaflet were updated to reflect this potential risk, and a direct healthcare professional communication was issued in 2024 to ensure professionals were informed.\n\n\"We would encourage people to speak to their doctor, pharmacist or nurse if they have any concerns or experience any side effects,\" they said.\n\nThe Medicines and Healthcare products Regulatory Agency (MHRA) has recently reissued a drug safety update for progestogen-containing medicines.\n\nIt said: \"Following our review of the latest evidence, we are reminding patients and healthcare professionals of existing advice about the small increased risk of meningioma associated with certain progestogen-containing medicines.\n\n\"We have also issued new advice for medicines containing desogestrel or etonogestrel. For these medicines, the additional risk is extremely low: the chance of developing meningioma is only slightly higher than the already low risk in the general population.\"\n\nChief safety officer Dr Alison Cave added: \"The overall chance of developing meningioma remains very low.\n\n\"However, it is important that patients and healthcare professionals have clear information about the risk so they can make informed decisions.\"\n\nShe said the MHRA would continue to monitor the evidence.\n\nThe Welsh government added that \"women using injectable contraception should be advised of the increased risk before it is prescribed... and should speak to their prescriber if they have concerns\".",
+      "summary": " Women who used Depo-Provera for at least 12 months were 5.6 times more likely to develop meningioma brain tumours. Pfizer says patient safety was its top priority and it conducted \"rigorous and continuous monitoring\" of all our",
+      "retrieved_at": "2026-12-15T22:21:59.562597+00:00"
+    },
+    "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html": {
+      "source": "NYT World",
+      "link": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
+      "title": "When the Nazis Stole Our Photo Trove",
+      "date": "Tue, 15 Dec 2026 22:16:13 +0000",
+      "author": "Anika Burgess",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T22:22:18.498070+00:00"
+    },
+    "https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html": {
+      "source": "NYT Politics",
+      "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html",
+      "title": "Trump Ally Tries to Advance Lincoln Memorial Promenade Before Democrats Take Power",
+      "date": "Tue, 15 Dec 2026 22:14:18 +0000",
+      "author": "Luke Broadwater",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T22:24:18.861643+00:00"
+    },
+    "https://www.nytimes.com/2026/12/15/us/renee-good-shooting-charges.html": {
+      "source": "NYT US",
+      "link": "https://www.nytimes.com/2026/12/15/us/renee-good-shooting-charges.html",
+      "title": "Why Haven’t There Been Charges in the Shooting of Renee Good?",
+      "date": "Tue, 15 Dec 2026 22:13:43 +0000",
+      "author": "Shaila Dewan and Jonah E. Bromwich",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T22:22:48.596128+00:00"
+    },
+    "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html": {
+      "source": "NYT Politics",
+      "link": "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html",
+      "title": "Before a Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey",
+      "date": "Tue, 15 Dec 2026 22:19:29 +0000",
+      "author": "Alan Feuer and Adam Sella",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T22:24:23.290009+00:00"
+    },
+    "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html": {
+      "source": "NYT Politics",
+      "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html",
+      "title": "Rubio and Witkoff Appear Split on Russia’s Intentions for Ukraine",
+      "date": "Tue, 15 Dec 2026 22:11:20 +0000",
+      "author": "Michael Crowley",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T22:24:27.614089+00:00"
+    },
+    "https://www.nytimes.com/2026/12/15/us/im-going-to-kill-you-dashcam-video-recorded-slain-drivers-rage.html": {
+      "source": "NYT US",
+      "link": "https://www.nytimes.com/2026/12/15/us/im-going-to-kill-you-dashcam-video-recorded-slain-drivers-rage.html",
+      "title": "Dashcam Video Recorded Slain Driver Olivia Kim Quinn’s Rage",
+      "date": "Tue, 15 Dec 2026 22:01:34 +0000",
+      "author": "Heather Knight and Madison Malone Kircher",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T22:23:01.243170+00:00"
+    },
+    "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability": {
+      "source": "NPR Politics",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+      "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
+      "date": "Tue, 15 Dec 2026 17:06:56 -0500",
+      "author": "Kirk Siegler",
+      "text": "The U.S. House has passed a bi-partisan Farm Bill that will fund everything from crop insurance to range conservation. But its fate in the Senate before the lame duck Congress adjourns is uncertain\n\nNPR does not offer or accept money for coverage or interviews.\nAnyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+      "summary": " The House has passed a bi-partisan Farm Bill that will fund everything from crop insurance to conservation. But its fate in the Senate before the lame duck Congress adjourns is uncertain. NPR does not offer or accept money for coverage or interviews.",
+      "retrieved_at": "2026-12-15T22:25:57.464877+00:00"
+    },
+    "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang": {
+      "source": "Guardian World",
+      "link": "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang",
+      "title": "New York governor pledges $350m for subway gates after Jacky Jie Cai Liang killing",
+      "date": "Tue, 15 Dec 2026 21:58:49 GMT",
+      "author": "Maya Yang",
+      "text": "Kathy Hochul announces investment in additional gates, after three teenagers entered subway illegally before attack\n\nKathy Hochul has pledged $350m towards additional fare gates across New York City’s subway stations amid growing public safety concerns following last month’s brutal killing of Jacky Jie Cai Liang, a Brooklyn chef who was attacked on the subway while returning home.\n\nOn Tuesday, the New York governor made the announcement alongside officials from the Metropolitan Transportation Authority at Manhattan’s Broadway-Lafayette Street station, saying: “I’m announcing $350m for these gates in the MTA plan. This will bring these modern gates to yet another 50 stations. That means by just a couple of short years, and we’re speeding it up, 200 stations will have these modern gates serving more than 80% of our riders.”\n\nShe added: “A year ago, we rolled out a pilot program installing these fare gates at 20 stations systemwide. The results have been … very clear success across those stations. Fare evasion has gone down 35%, and in some cases down as much as 72%. So we’re already planning on rolling out those new gates at 150 stations, but today I’m announcing we’re doing even more – we’re leaning into this.”\n\nHochul’s announcement follows public outrage about the killing of Liang, 42, who was brutally attacked by teenagers – including one who was 12 years old at the time – on a northbound D train on Thanksgiving eve.\n\nSurveillance footage reviewed by multiple outlets showed the three teenagers entering the Coney Island-Stillwell Avenue station in Brooklyn around 9pm on 25 November, with a 15-year-old girl appearing to duck under a turnstile as the then-12-year-old boy and a 17-year-old boy walked through an emergency exit door.\n\nShortly after, surveillance footage from the train car, as well as subsequent cellphone video, captured the teenagers physically harassing Liang before Liang ran out of the train car at the Fort Hamilton Parkway station. The two boys proceeded to follow him and repeatedly attack him, including stomping on Liang’s face and neck, as he lay unconscious on the subway platform.\n\nLiang died from his injuries on 4 December. A fundraising campaign for his family became GoFundMe’s most-donated campaign of 2026, reflecting the widespread sympathy and outrage the case generated.\n\nThe 17-year-old has since been charged with second-degree murder, first-degree manslaughter, second-degree attempted murder and first-degree assault. Meanwhile, the 13-year-old boy has been charged with two counts of second-degree murder and first-degree manslaughter. The 15-year-old girl was also arrested in connection with the crime and charged with attempted assault, theft of services and menacing.\n\nMTA statistics show a correlation between fare evasion and subway crime, with the MTA noting: “The statistical significance of these incidents should not be overstated, but neither should they be ignored … In 2022, approximately 2,100 subway fare evasion stops resulted in escalation … meaning there were 2,100 instances in which the NYPD found cause for escalation such as an open warrant for serious offenses or I-card, a weapon, or substantial fare evasion recidivism.”\n\nSpeaking on Tuesday, Hochul said: “We have made our subways safer, but the horrific murder of Jacky Liang shows we still have work to do. Jacky should still be alive today, and I join in the outrage of New Yorkers over this senseless, senseless murder, and we must take action with everything under our control.”\n\nShe added that officials are expanding the national guard presence to 35 stations, bringing the total to 200 stations.\n\nIn recent years, New York officials have expanded the number of police and national guard troops present in the city’s subway system, even as the city is on track to have its lowest yearly murder total since the second world war.\n\nYet, despite record low murder rates, felony assaults across the city’s subway system have increased by 88% since 2019.\n\n“Of the 815 people arrested for major felonies this year, 69.9%, or 513 individuals, have been arrested at least three times before. Of them, 293 have been arrested three or more times in 2026 alone,” an NYPD spokesperson previously told the Guardian.",
+      "summary": " Kathy Hochul announced investment in additional gates after three teenagers entered subway illegally before attack. The three teenagers were caught on camera entering the Coney Island-Stillwell Avenue station in Brooklyn around 9pm on November 25. The 13-year-old boy has been charged with two counts of second-degree murder and first-degree",
+      "retrieved_at": "2026-12-15T22:26:06.248439+00:00"
+    },
+    "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss": {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
+      "title": "US immigration agent who shot Alex Pretti charged with second-degree murder",
+      "date": "Tue, 15 Dec 2026 22:03:24 +0000",
+      "author": "Al Jazeera Staff",
+      "text": "A United States Customs and Border Protection (CBP) agent has been charged with two counts of second-degree murder in the fatal shooting of Alex Pretti, an intensive care nurse killed during an immigration crackdown in Minnesota in January.\n\nJesus Ochoa, 44, was charged in Hennepin County on Tuesday, nearly 11 months after Pretti was fatally shot by federal agents in Minneapolis.\n\nThe charges include one count of intentional and one count of unintentional second-degree murder. A nationwide arrest warrant has been issued for Ochoa.\n\nPretti was killed during an incident on January 24, when protesters confronted immigration agents in a Minneapolis neighbourhood.\n\nThe nurse was recording the immigration agents with his phone when one of the officials pushed a fellow observer into a snowbank.\n\nPretti appeared to intervene at that point, putting himself between the agent and the woman. Agents then sprayed his face with a chemical and pushed him to the ground.\n\nAccording to the criminal complaint, Pretti had already been disarmed and restrained when Ochoa opened fire. Pretti was holding his mobile phone in one hand and his glasses in the other.\n\nThe complaint says Ochoa fired eight shots. Another agent, Raymundo Gutierrez, is alleged to have fired two shots but has not been charged. Prosecutors say the investigation into his actions is ongoing.\n\nThe charges draw on previously undisclosed interviews with federal agents, some of whom told investigators they did not consider Pretti an immediate threat.\n\nFederal law enforcement trainers also questioned whether the circumstances justified deadly force.\n\nPretti’s killing was one of two incidents in which US citizens were killed in public during Operation Metro Surge, the name for the Minnesota crackdown.\n\nRenee Good, a 37-year-old poet and mother, was killed earlier that same month, on January 7.\n\nTheir deaths, which were both captured on camera, prompted widespread protests and intensified scrutiny of President Donald Trump’s immigration enforcement operations.\n\nIn a separate incident during Operation Metro Surge, immigration agent Christian Castro was accused of making false statements about the non-fatal shooting of Venezuelan immigrant Julio Cesar Sosa-Celis.\n\nHe faces state charges of assault and falsely reporting a crime, as well as federal charges of lying to the FBI about the shooting.",
+      "summary": " Jesus Ochoa, 44, charged with two counts of second-degree murder in the death of Alex Pretti, an intensive care nurse killed during an immigration crackdown in Minnesota in January. Pretti was killed during the incident on January 24, when protesters confronted immigration agents in a Minneapolis neighbourhood. The nurse was recording the immigration agents with",
+      "retrieved_at": "2026-12-15T22:26:12.431169+00:00"
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss": {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+      "title": "Residents return to wrecked homes after deadly Serbia factory blast",
+      "date": "Tue, 15 Dec 2026 22:00:42 +0000",
+      "author": "",
+      "text": "Residents return to wrecked homes after deadly Serbia factory blast\n\nResidents of Baric, Serbia returned to homes with shattered windows, blown-out doors, and destroyed roofs after a factory explosion killed at least 14 people and injured more than 1,700. Nearly 6,000 residents were evacuated and were escorted back to retrieve belongings.\n\nFollow Al Jazeera English:\n\nYour browser does not support the audio element.",
+      "summary": "Residents return to wrecked homes after deadly Serbia factory blast. At least 14 people killed and more than 1,700 injured in factory explosion. Nearly 6,000 residents evacuated and were escorted back to retrieve belongings.",
+      "retrieved_at": "2026-12-15T22:26:17.705066+00:00"
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss": {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
+      "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
+      "date": "Tue, 15 Dec 2026 21:45:45 +0000",
+      "author": "",
+      "text": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks\n\nGerman Chancellor Friedrich Merz sharply criticised Russian President Vladimir Putin at the G20 summit in Miami, vowing to maintain pressure on Moscow to bring it to the negotiating table and end its nearly five-year war on Ukraine.\n\nFollow Al Jazeera English:\n\nYour browser does not support the audio element.",
+      "summary": "Merz: EU to keep 'pressure' on Russia in Ukraine peace talks. German Chancellor Friedrich Merz sharply criticised Russian President Vladimir Putin at G20 summit.",
+      "retrieved_at": "2026-12-15T22:26:22.505893+00:00"
+    },
+    "https://www.washingtonpost.com/nation/2026/12/15/rep-ilhan-omar-says-she-received-death-threats-milwaukee-mosque-shooter/": {
+      "source": "WashPost National",
+      "link": "https://www.washingtonpost.com/nation/2026/12/15/rep-ilhan-omar-says-she-received-death-threats-milwaukee-mosque-shooter/",
+      "title": "Rep. Ilhan Omar says she received death threats from Milwaukee mosque shooter",
+      "date": "Tue, 15 Dec 2026 22:24:33 +0000",
+      "author": "Michelle Boorstein",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T22:31:45.170373+00:00"
+    },
+    "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain": {
+      "source": "Dark Reading",
+      "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+      "date": "Tue, 15 Dec 2026 22:06:45 GMT",
+      "author": "Jai Vijayan",
+      "text": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.\n\nAttackers used an agentic AI framework to compromise the software update channel of a German industrial engine manufacturer, distributing rapidly evolving credential-stealing malware to more than 1,000 devices across hundreds of organizations.\n\nMicrosoft investigated the incident following an initial report by Field Effect, and found evidence suggesting an evolution in how threat actors are using agentic AI to enable large-scale credential theft, in this case, through a single well-placed supply chain compromise.\n\nThe incident involved German manufacturer DEUTZ AG; DEUTZ engines are used to power construction equipment, agricultural tractors, forklifts, power generators, and commercial, rail, and marine vehicles; the accompanying SerDia Windows-based diagnostic software is used for repairs and maintenance.\n\nAttackers used an agentic offensive framework (AOF), potentially derived from Artex, to breach a third-party service hosting SerDia's update channel. From there, they used the update channel to push out what Microsoft described as a \"rapidly adaptive series of malicious updates\" to diagnostic endpoints at hundreds of organizations. Microsoft researchers said the attackers likely compromised the update script to make it download and execute their malicious payloads, but they were unable to confirm that as fact.\n\nRelated:Sharing Isn't Caring: Break One System, Chill a Whole Industry\n\nEven so, \"this campaign marks a notable progression in agentic attacks, with threat actors using an AOF to turn the breach of a single software update channel into large-scale credential theft using iteratively authored and executed scripts,\" Microsoft researchers Suriyaraj Natarajan, Geoff McDonald, and Caroline Royster wrote in a blog post this week.\n\nThe malware established persistence by placing files in Windows Startup locations, allowing them to execute whenever users signed in. It then searched infected devices for a wide range of sensitive information, including passwords, browser cookies, encryption keys, SSH keys, cloud credentials, developer secrets, VPN configurations, and remote-access credentials. The malware staged the stolen information in local folders, and contained routines for exfiltrating it to infrastructure hosted on the compromised update domain.\n\nWhat made the attack particularly noteworthy, according to Microsoft, was how frequently the attackers revised and redistributed their credential harvesting script.\n\n\"Microsoft analysis shows the collection script being revised and redelivered seven times in under two hours,\" the researchers said. \"Each revision was pushed through the planted updater backdoor and executed again on the victim devices, so the operator could change collection logic and re-run it at scale without any new intrusion step.\"\n\nRelated:How Frontier Models Change Everything & Nothing About Cybersecurity\n\nThe pace of the revisions increased over time, to where the last three versions of the malware arrived withing nine minutes of each other, the researchers said.\n\nMicrosoft interpreted the speed at which the threat actors were able to revise their malware as an indication they used agentic AI in carrying out the attacks. The company pointed to other indicators of AI as well, including the use of sequential version numbers, and file and folder names with identifiers and task descriptions similar to what Microsoft has seen in other Artex incidents.\n\n\"We assess that this supply chain attack was conducted using an AOF, potentially Artex-derived, though we have lower confidence in attributing the activity to a specific framework,\" the company said.\n\nAgentic AI gives attackers the ability to adapt their tools in response to failures rather than simply repeat a predetermined sequence of actions, points out Yasir Zahid, founding member at Secure.com. The credential collection script that the attackers delivered through the SerDia update mechanism changed seven times in less than two hours.\n\nRelated:A Security Skeptic's Guide to Frontier Model Speculation\n\n\"Stop betting on matching known bad files, because the file changes every few minutes,\" Zahid advises. \"Watch behavior instead: new scripts in startup folders, tools reading saved passwords, and odd uploads to outside servers. Act on those in minutes.\"\n\nJohn Strand, owner of Black Hills Information Security, says the incident illustrates how agentic offensive frameworks are not limited to deploying existing malware. While many AOFs can retrieve malware for specific tasks, some can also develop it from scratch or substantially tweak existing samples to suit their objectives.\n\n\"The fact that these frameworks are dynamically modifying malware to achieve their objectives represents an interesting shift in offensive capabilities,\" he tells Dark Reading. \"It's going to make detection far more difficult moving forward.”\n\nOne of the key advantages that AI has over conventional attack automation is persistence and thoroughness, Strand adds. Agentic systems can repeatedly probe applications, analyze APIs, and adjust their approaches without tiring or abandoning a task. It allows attackers to execute familiar attack methods at much greater speed and with a level of consistency and persistence that would be difficult for human operators to sustain.\n\n\"When you look at these agentic frameworks, I'm reminded of that quote from The Terminator,\" Strand says. \"It doesn't get tired, doesn't feel remorse, and doesn't give up.\"\n\nMicrosoft listed several measures organizations can take to mitigate impact from similar attacks, including strengthening endpoint and network defenses, and implementing tamper protection, network protection, and EDR blocking. It also advised monitoring software updaters for suspicious activity, avoiding browser-stored passwords on shared or specialized workstations, and using phishing-resistant multifactor authentication to reduce the risk from stolen credentials. In addition, the company advocated the use of AI-driven security agents that can work in sync to investigate threats, assess an organization's exposure, and guide remediation.\n\nIllinois-based Jai Vijayan is a veteran, award-winning technology journalist with more than 25 years of experience covering cybersecurity. His information security reporting has explored everything from ransomware, nation-state threats, and identity security to AI risk, critical infrastructure protection, software supply chain security, cloud security and emerging enterprise technologies.\n\nOver the course of his career, Jai has written news stories, feature articles, survey reports, white papers, and e-books for enterprise and technology audiences. He has also moderated panel discussions and executive roundtables featuring CISOs, security researchers, and industry leaders.\n\nJai previously served as senior editor at Computerworld, where he covered information security and data-privacy issues. His work has also appeared in CSO Online, InformationWeek, The Christian Science Monitor Passcode, The Economic Times, and other publications.\n\nHis work has earned multiple industry honors, including a Joint ASBPE Excellence Award for Best Coverage of Government IT, and a Joint Jesse H. Neal Award for wireless LAN security coverage. Jai holds a Master’s degree in statistics from Bangalore University, and studied broadcasting and electronic communication at Marquette University in Milwaukee.\n\nAgentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain\n\n'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365\n\nSelf-Spreading NemesIIS Worm Targeting Vulnerable Servers\n\nKai's Mike Brown on autonomous remediation for security teams\n\nAgentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain\n\n'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365\n\nSelf-Spreading NemesIIS Worm Targeting Vulnerable Servers\n\nKai's Mike Brown on autonomous remediation for security teams\n\nCheck out the Black Hat USA 2026 Conference Guide for coverage and intel from — and about — the show!\n\nBLACK HAT ASIA | MARINA BAY SANDS, SINGAPORE\n\n31 MAY – 2 JUNE 2027 | SAUDI ARABIA\n\nWant more Dark Reading stories in your Google search results?\n\nCouldn’t make it to Las Vegas for Black Hat USA? We tracked the developments that matter most.\n\nCopyright © 2026 TechTarget, Inc. d/b/a Informa TechTarget. This website is owned and operated by Informa TechTarget, part of a global network that informs, influences and connects the world’s technology buyers and sellers. All copyright resides with them. Informa PLC’s registered office is 5 Howick Place, London SW1P 1WG. Registered in England and Wales. TechTarget, Inc.’s registered office is 275 Grove St. Newton, MA 02466.",
+      "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours. The malware established persistence by placing files in Windows Startup locations.",
+      "retrieved_at": "2026-12-15T22:32:57.970695+00:00"
+    },
+    "https://phys.org/news/2026-12-wording-online.html": {
+      "source": "Phys.org",
+      "link": "https://phys.org/news/2026-12-wording-online.html",
+      "title": "Why the wording of your online review matters",
+      "date": "Tue, 15 Dec 2026 17:20:03 EST",
+      "author": "",
+      "text": "We’re checking your connection to prevent automated abuse",
+      "summary": "We're checking your connection to prevent automated abuse. We're checking to prevent automatic abuse. The latest link is being used to prevent abuse by automated phone calls.",
+      "retrieved_at": "2026-12-15T22:33:06.500637+00:00"
+    },
+    "https://phys.org/news/2026-12-underground-scans-pompeii-excavated-villa.html": {
+      "source": "Phys.org",
+      "link": "https://phys.org/news/2026-12-underground-scans-pompeii-excavated-villa.html",
+      "title": "Underground scans suggest Pompeii's first excavated villa is larger than previously thought",
+      "date": "Tue, 15 Dec 2026 17:20:01 EST",
+      "author": "",
+      "text": "We’re checking your connection to prevent automated abuse",
+      "summary": "We're checking your connection to prevent automated abuse. We're checking to prevent automatic abuse. The latest link is being used to prevent abuse by automated phone calls.",
+      "retrieved_at": "2026-12-15T22:33:11.074686+00:00"
+    },
+    "https://www.bloomberg.com/news/videos/2026-12-15/absci-ceo-on-latest-hair-loss-drug-trial-and-road-ahead-video": {
+      "source": "Bloomberg Markets",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-15/absci-ceo-on-latest-hair-loss-drug-trial-and-road-ahead-video",
+      "title": "Absci CEO on Latest Hair-Loss Drug Trial and Road Ahead",
+      "date": "Tue, 15 Dec 2026 22:27:28 GMT",
+      "author": "",
+      "text": "To continue, please click the box below to let us know you're not a robot.\n\nPlease make sure your browser supports JavaScript and cookies and that you are not blocking them from loading. For more information you can review our Terms of Service and Cookie Policy.\n\nFor inquiries related to this message please contact our support team and provide the reference ID below.\n\nGet the most important global markets news at your fingertips with a Bloomberg.com subscription.",
+      "summary": " The Daily Discussion is a weekly, weekly look at the most important global markets news. Use the Daily Discussion to help you understand today's featured news stories.",
+      "retrieved_at": "2026-12-15T22:33:56.267561+00:00"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates": {
+      "source": "Bloomberg Markets",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+      "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap",
+      "date": "Tue, 15 Dec 2026 22:06:31 GMT",
+      "author": "Toby Alder",
+      "text": "To continue, please click the box below to let us know you're not a robot.\n\nPlease make sure your browser supports JavaScript and cookies and that you are not blocking them from loading. For more information you can review our Terms of Service and Cookie Policy.\n\nFor inquiries related to this message please contact our support team and provide the reference ID below.\n\nGet the most important global markets news at your fingertips with a Bloomberg.com subscription.",
+      "summary": " The Daily Discussion is a weekly, weekly look at the most important global markets news. Use the Daily Discussion to help you understand today's featured news stories.",
+      "retrieved_at": "2026-12-15T22:34:00.745420+00:00"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-15/lula-seeks-deeper-ties-with-xi-in-critical-minerals-ai-at-g20": {
+      "source": "Bloomberg Markets",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/lula-seeks-deeper-ties-with-xi-in-critical-minerals-ai-at-g20",
+      "title": "Lula Seeks Deeper Ties With Xi in Critical Minerals, AI at G20",
+      "date": "Tue, 15 Dec 2026 21:48:45 GMT",
+      "author": "Augusta Saraiva and Rebecca Choong Wilkins",
+      "text": "To continue, please click the box below to let us know you're not a robot.\n\nPlease make sure your browser supports JavaScript and cookies and that you are not blocking them from loading. For more information you can review our Terms of Service and Cookie Policy.\n\nFor inquiries related to this message please contact our support team and provide the reference ID below.\n\nGet the most important global markets news at your fingertips with a Bloomberg.com subscription.",
+      "summary": " The Daily Discussion is a weekly, weekly look at the most important global markets news. Use the Daily Discussion to help you understand today's featured news stories.",
+      "retrieved_at": "2026-12-15T22:34:05.010411+00:00"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-15/bond-traders-bet-big-on-december-rally-slashing-10-year-yields": {
+      "source": "Bloomberg Markets",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/bond-traders-bet-big-on-december-rally-slashing-10-year-yields",
+      "title": "Bond Traders Bet Big on December Rally Slashing 10-Year Yields",
+      "date": "Tue, 15 Dec 2026 21:30:18 GMT",
+      "author": "Edward Bolingbroke",
+      "text": "To continue, please click the box below to let us know you're not a robot.\n\nPlease make sure your browser supports JavaScript and cookies and that you are not blocking them from loading. For more information you can review our Terms of Service and Cookie Policy.\n\nFor inquiries related to this message please contact our support team and provide the reference ID below.\n\nGet the most important global markets news at your fingertips with a Bloomberg.com subscription.",
+      "summary": " The Daily Discussion is a weekly, weekly look at the most important global markets news. Use the Daily Discussion to help you understand today's featured news stories.",
+      "retrieved_at": "2026-12-15T22:34:09.361329+00:00"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-15/us-computer-exports-to-southeast-asia-surged-before-latest-curbs": {
+      "source": "Bloomberg Tech",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/us-computer-exports-to-southeast-asia-surged-before-latest-curbs",
+      "title": "US Computer Exports to Southeast Asia Surged Before Latest Curbs",
+      "date": "Tue, 15 Dec 2026 22:23:10 GMT",
+      "author": "Matthew Boesler",
+      "text": "To continue, please click the box below to let us know you're not a robot.\n\nPlease make sure your browser supports JavaScript and cookies and that you are not blocking them from loading. For more information you can review our Terms of Service and Cookie Policy.\n\nFor inquiries related to this message please contact our support team and provide the reference ID below.\n\nGet the most important global markets news at your fingertips with a Bloomberg.com subscription.",
+      "summary": " The Daily Discussion is a weekly, weekly look at the most important global markets news. Use the Daily Discussion to help you understand today's featured news stories.",
+      "retrieved_at": "2026-12-15T22:34:14.338481+00:00"
+    },
+    "https://www.bloomberg.com/news/videos/2026-12-15/lseg-ceo-on-ai-strategy-octus-and-reflexivity-deals-video": {
+      "source": "Bloomberg Tech",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-15/lseg-ceo-on-ai-strategy-octus-and-reflexivity-deals-video",
+      "title": "LSEG CEO on AI Strategy, Octus and Reflexivity Deals",
+      "date": "Tue, 15 Dec 2026 22:10:54 GMT",
+      "author": "",
+      "text": "To continue, please click the box below to let us know you're not a robot.\n\nPlease make sure your browser supports JavaScript and cookies and that you are not blocking them from loading. For more information you can review our Terms of Service and Cookie Policy.\n\nFor inquiries related to this message please contact our support team and provide the reference ID below.\n\nGet the most important global markets news at your fingertips with a Bloomberg.com subscription.",
+      "summary": " The Daily Discussion is a weekly, weekly look at the most important global markets news. Use the Daily Discussion to help you understand today's featured news stories.",
+      "retrieved_at": "2026-12-15T22:34:18.785208+00:00"
+    },
+    "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html": {
+      "source": "CNBC Top News",
+      "link": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
+      "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+      "date": "Tue, 15 Dec 2026 22:25:03 GMT",
+      "author": "Ananya Chetia",
+      "text": "Kalshi asked the Supreme Court on Tuesday to let the 9th and 6th U.S. Circuit Court of Appeals reconsider their rulings from earlier this year that asserted sports contracts should not be federally regulated.\n\nKalshi’s briefs are the latest in an escalating regulatory battle between states and the Commodity Futures Trading Commission, the federal agency overseeing derivatives.\n\nThe CFTC asserts it has exclusive jurisdiction over prediction markets because their contracts are “swaps,” a type of derivative. States claim prediction markets’ sports contracts should follow statewide gambling laws instead.\n\nKalshi asked the Supreme Court on Tuesday to let federal appeals courts reconsider their rulings from earlier this year after the Commodity Futures Trading Commission’s finalized ruling on prediction markets earlier this month.\n\nThe filings come eight days after the platform asked the high court to wait before hearing New Jersey’s petition over who has authority to regulate sports contracts.\n\n“As we told the Supreme Court last week in opposing New Jersey’s petition, we believe the Supreme Court would be best served by allowing the lower courts to account for the implications of the new and forthcoming regulations before weighing in more broadly,” Kalshi general counsel Yaakov Roth said in a statement.\n\nKalshi’s briefs are the latest step in an escalating regulatory battle between states and the CFTC, the federal agency that oversees derivatives. The CFTC asserts it has exclusive jurisdiction over prediction markets because their contracts are “swaps,” a type of derivative. States claim prediction markets’ sports contracts should follow statewide gambling laws instead.\n\nRulings earlier this year by the 9th and 6th U.S. Circuit Court of Appeals sided with the states. In September, three judges from the 6th circuit unanimously ruled Ohio and Tennessee can apply state gambling laws on Kalshi’s sports contracts. In August, the 9th U.S. Circuit Court of Appeals decided event contracts tied to sports are not “swaps,” and therefore cannot be regulated by the CFTC.\n\nKalshi believes recently issued CFTC final rules should push appeals courts to reconsider their earlier rulings. Two weeks ago, the federal agency established a framework to help regulators decide if any event contracts could involve gaming, war, terrorism or assassination that would be contrary to the public interest. In October, a CFTC interim final rule said wagers on sportsbooks are not swaps and are not akin to prediction markets’ sports contracts.\n\nAs Kalshi ramps up its regulatory push, so have the states.\n\nOn Monday, a bipartisan coalition of 24 attorneys general sued the CFTC for its finalized rules, arguing they give federal regulators authority to oversee gambling where states have traditionally had jurisdiction.\n\nDisclosure: CNBC and Kalshi have a commercial relationship that includes customer acquisition and a minority investment.",
+      "summary": " Kalshi asked the Supreme Court on Tuesday to let the 9th and 6th U.S. Circuit Court of Appeals reconsider their rulings that asserted sports contracts should not be federally regulated. The CFTC asserts it has exclusive jurisdiction over prediction markets because their contracts are “swaps,” a type of derivative.",
+      "retrieved_at": "2026-12-15T22:34:25.888784+00:00"
+    },
+    "https://thehill.com/newsletters/business-economy/6283346-trump-touts-trade-deals-with-india-vietnam/": {
+      "source": "The Hill",
+      "link": "https://thehill.com/newsletters/business-economy/6283346-trump-touts-trade-deals-with-india-vietnam/",
+      "title": "Trump touts trade deals with India, Vietnam",
+      "date": "Tue, 15 Dec 2026 22:27:59 +0000",
+      "author": "Max Rego",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T22:34:34.284475+00:00"
+    },
+    "https://thehill.com/business/6283278-americans-skip-holiday-travel/": {
+      "source": "The Hill",
+      "link": "https://thehill.com/business/6283278-americans-skip-holiday-travel/",
+      "title": "Many Americans staying home for holidays due to high costs: Survey",
+      "date": "Tue, 15 Dec 2026 22:26:23 +0000",
+      "author": "Suryatapa Chakraborty",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T22:34:38.719459+00:00"
+    },
+    "https://thehill.com/policy/healthcare/6283271-zach-lahn-maha-action-leader/": {
+      "source": "The Hill",
+      "link": "https://thehill.com/policy/healthcare/6283271-zach-lahn-maha-action-leader/",
+      "title": "Former Iowa GOP governor candidate to lead RFK Jr.-aligned group",
+      "date": "Tue, 15 Dec 2026 22:23:38 +0000",
+      "author": "Nathaniel Weixel",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T22:34:43.154283+00:00"
+    },
+    "https://thehill.com/homenews/house/6283316-house-passes-pcsa-procedural-rule/": {
+      "source": "The Hill",
+      "link": "https://thehill.com/homenews/house/6283316-house-passes-pcsa-procedural-rule/",
+      "title": "College sports bill narrowly clears key House hurdle",
+      "date": "Tue, 15 Dec 2026 22:21:45 +0000",
+      "author": "Dominick Mastrangelo",
+      "text": "",
+      "summary": null,
+      "retrieved_at": "2026-12-15T22:34:52.017020+00:00"
+    },
+    "https://www.france24.com/en/tv-shows/business/20261215-tesla-s-self-driving-system-wins-eu-wide-approval": {
+      "source": "France 24",
+      "link": "https://www.france24.com/en/tv-shows/business/20261215-tesla-s-self-driving-system-wins-eu-wide-approval",
+      "title": "Tesla's self-driving system wins EU-wide approval",
+      "date": "Tue, 15 Dec 2026 22:18:38 GMT",
+      "author": "Yuka ROYER",
+      "text": "Your personal data, your options, our responsibility\nWe and our partners use cookies or similar technologies to access and store non-sensitive information such as your IP address.\nThe processing of your personal data allows us, for example, to improve your user experience, monitor audience ratings, offer social networks features, or display personalized advertisements.\nBy clicking \"Accept\", you consent to the use of cookies or similar technologies by France Médias Monde and its partners.\nYou can change your choice or withdraw your consent anytime by clicking \"Customize\" below or the \"Manage my privacy settings\" link available in the menu.\nSee our 229 partners\nWe and our partners do the following data processing based on your consent:store and/or access information on a device, personalised advertising and content, advertising and content measurement, audience research and services development\n\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\n\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\n\nIssued on: 15/12/2026 - 23:18\n\nA qualified majority of EU member states voted to approve Tesla's self-driving system, paving the way for the automaker to expand its deployment across Europe. Tesla had changed the name of the software from \"Full Self-Driving\" to \"Assisted Driving\" to avoid making drivers overly complacent. Also in the segment, Warren Buffett's will reveals the late billionaire had set aside millions for long-time employees and friends as well as family members, while leaving the bulk of his wealth to charity.\n\n🔴Live: President Trump give press conference to conclude G20 summit",
+      "summary": " France Médias Monde uses cookies or similar technologies to access and store non-sensitive information. You can change your choice or withdraw your consent anytime by clicking \"Customize\" below or the \"Manage my privacy settings\" link.",
+      "retrieved_at": "2026-12-15T22:35:42.815820+00:00"
+    },
+    "https://www.abc.net.au/news/2026-12-16/planes-clip-tails-new-york-jfk-airport-on-ground/107504658": {
+      "source": "ABC Australia",
+      "link": "https://www.abc.net.au/news/2026-12-16/planes-clip-tails-new-york-jfk-airport-on-ground/107504658",
+      "title": "Two planes clip tails on the ground at New York Airport",
+      "date": "Tue, 15 Dec 2026 22:25:41 +0000",
+      "author": "",
+      "text": "BERITA BAHASA INDONESIA\n\nPlane tails brush on tarmac at New York airport.\n\nA plane has clipped the tail of a smaller jet parked behind it at JFK Airport in New York.\n\nThe contact happened just after midnight when a jet operated by Israel's El Al Airlines was being pushed back from its gate by a tow tractor.\n\nThree people have been injured and authorities are investigating the cause.\n\nThree people have sustained minor injuries after a plane being pushed back from a gate at New York's John F Kennedy International Airport clipped the tail of a smaller jet stopped behind it.\n\nThe pilot of the smaller plane reported a \"large jolt\" to the air traffic control tower.\n\nThe contact happened just after midnight, local time, when a jet operated by Israel's El Al Airlines was being pushed back from its gate by a tow tractor and struck the tail of a jet operated by Endeavor Air, a subsidiary of Delta Air Lines, the Federal Aviation Administration said in a statement.\n\nIt happened in a \"non-movement\" area where aircraft were not under air traffic control, the agency added, saying it would investigate.\n\n\"You know if anything hit us from behind?\" the pilot says to the control tower in audio provided by LiveATC.net, which streams recorded audio from airports.\n\nThe controller asked, \"You got hit from behind?\"\n\n\"Our aircraft violently shook forward with our parking brake set. We're not sure what the cause was,\" the Delta pilot says.\n\nThe controller says there was an El Al plane nearby. \"Did that El Al collide with our aircraft?\" the Delta pilot asks.\n\n\"We're trying to find that out right now. Hold position,\" the controller says.\n\nThe controller asks the pilot of the El Al flight twice if the plane hit the Delta plane. The pilot answers, \"We are checking it out. Stand by.\"\n\nEl Al later said in a statement that its aircraft \"came into contact with another airline's aircraft during pushback in preparation for departure. At no point was the safety of passengers or crew compromised\".\n\nThe Endeavor plane was scheduled to depart for Buffalo, New York, according to the flight-tracking site FlightAware.\n\nThe El Al flight was scheduled to travel to Tel Aviv, Israel.\n\n\"As safety comes before all else, Endeavor Air and Delta will fully cooperate with authorities as they review what occurred and why,\" an emailed statement from a Delta spokesperson said.\n\n\"Our initial indication is the situation occurred during taxi-out while another aircraft was being towed.\"\n\nThe planes were carrying a total of 310 passengers, the New York City Fire Department said.\n\nThe three people who were injured declined medical attention, the department said.\n\n\"Passengers were disembarked and bused back to the terminal. The airport is operating normally,\" the Port Authority said.\n\nIt is not known if weather was a factor.\n\nMinutes before the planes came into contact, there were misty conditions with a light drizzle and 20 mph (32 kph) winds, according to the National Weather Service.\n\nVisibility was about 6 kilometres.\n\nSee more ABC coverage in your search results\n\nTopic:\nCyber Security\n\nTopic:\nProperty Prices\n\nTopic:\nFederal Government\n\nTopic:\nAir Transport Industry\n\nTopic:\nAir Transport Industry\n\nTopic:\nCyber Security\n\nTopic:\nProperty Prices\n\nTopic:\nFederal Government\n\nTopic:\nProtests and Demonstrations\n\nTopic:\nDisability Access\n\nYour home of Australian stories, conversations and events that shape our nation.\n\nThis service may include material from Agence France-Presse (AFP), APTN, Reuters, AAP, CNN and the BBC World Service which is copyright and cannot be reproduced.\n\nGet the latest ABC News delivered to your email inbox\n\nThis site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\n\nStay informed and connected with the ABC. Covering a wide range of topics and brands including News, iview, listen, and more.",
+      "summary": " Three people injured after plane clipped tail of smaller jet parked behind it at JFK Airport. Jet operated by Israel's El Al Airlines was being pushed back from gate by tow tractor. Jet was being driven back from the gate by Delta Air Lines subsidiary Endeavor Air.",
+      "retrieved_at": "2026-12-15T22:35:49.100674+00:00"
+    },
+    "https://www.abc.net.au/news/2026-12-16/vic-protesters-block-west-gate-bridge/107504968": {
+      "source": "ABC Australia",
+      "link": "https://www.abc.net.au/news/2026-12-16/vic-protesters-block-west-gate-bridge/107504968",
+      "title": "Pro-Palestinian protesters block exit ramp of Melbourne's West Gate",
+      "date": "Tue, 15 Dec 2026 22:13:23 +0000",
+      "author": "",
+      "text": "BERITA BAHASA INDONESIA\n\nTopic:\nProtests and Demonstrations\n\nA Budget rental truck parked on an exit from the West Gate freeway. (Supplied)\n\nPro-Palestinian activists have blocked an inbound exit ramp off Melbourne's West Gate Freeway, leading to traffic delays and diversions.\n\nThe group parked a truck across the Montague Street exit of the bridge and said a person glued themselves to the roof of the vehicle.\n\nVictoria Police officers are at the scene directing traffic and speaking with the protesters.\n\nA Budget rental truck stopped on a road in Melbourne as part of a pro-Palestine protest. (ABC News)\n\nMotorists have been warned to expect delays.\n\nOne of the protesters, who identifies themselves as Bree, shared a video in which they criticised the Australian government.\n\n\"I'm here today because I cannot be silent whilst our government continues to be complicit in genocide,\" they said.\n\nSee the next steps the ABC will take covering this breaking news\n\nAn ABC journalist is gathering and checking more details on this unfolding story for you.\n\nThey will publish an update shortly.\n\nSee more ABC coverage in your search results\n\nTopic:\nCyber Security\n\nTopic:\nProperty Prices\n\nTopic:\nFederal Government\n\nAnalysis by Casey Briggs\n\nProtests and Demonstrations\n\nTopic:\nCyber Security\n\nTopic:\nProperty Prices\n\nTopic:\nFederal Government\n\nTopic:\nProtests and Demonstrations\n\nTopic:\nDisability Access\n\nYour home of Australian stories, conversations and events that shape our nation.\n\nThis service may include material from Agence France-Presse (AFP), APTN, Reuters, AAP, CNN and the BBC World Service which is copyright and cannot be reproduced.\n\nGet the latest ABC News delivered to your email inbox\n\nThis site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\n\nStay informed and connected with the ABC. Covering a wide range of topics and brands including News, iview, listen, and more.",
+      "summary": " Pro-Palestinian activists block inbound exit ramp off West Gate Freeway in Melbourne. Budget rental truck stopped on a road in Melbourne as part of a pro-Palestine protest. Motorists warned to expect delays and diversions.",
+      "retrieved_at": "2026-12-15T22:35:53.893025+00:00"
+    },
+    "https://www.abc.net.au/news/2026-12-16/ice-officer-charged-with-murder-in-the-death-of-alex-pretti/107504848": {
+      "source": "ABC Australia",
+      "link": "https://www.abc.net.au/news/2026-12-16/ice-officer-charged-with-murder-in-the-death-of-alex-pretti/107504848",
+      "title": "ICE officer charged with second-degree murder over death of Alex Pretti",
+      "date": "Tue, 15 Dec 2026 22:12:55 +0000",
+      "author": "",
+      "text": "BERITA BAHASA INDONESIA\n\nAlex Pretti was shot by a federal officer in Minneapolis in January this year. (AP: Michael Pretti)\n\nA Minnesota prosecutor has charged a federal officer with second-degree murder in the January shooting of Alex Pretti.\n\nProsecutors allege the officer shot Mr Pretty eight times in a five-second span while he was restrained by at least two other officers.\n\nThe shooting magnified growing national concerns the US government's immigration crackdown had gone too far.\n\nA Minnesota prosecutor has charged a federal officer with second-degree murder in the January shooting of Alex Pretti.\n\nJesus Ochoa, 44, was charged in Hennepin County over what was the second fatal shooting of a US citizen by federal authorities in Minneapolis in less than three weeks during a chaotic White House-ordered immigration crackdown.\n\nThe prosecutor alleged Mr Ochoa shot Mr Pretty eight times in a five-second span while the intensive care nurse was restrained by at least two other officers.\n\nThe criminal complaint said another federal officer also shot Mr Pretti, though it was not immediately clear whether that person was also charged.\n\nBystander videos show Mr Pretti, 37, filming protesters who were confronting immigration officers outside a Minneapolis doughnut shop on the morning of January 24, then stepping between a protester and an officer who had shoved her.\n\nOfficers then rushed at Mr Pretti, wrestling him to the ground.\n\nThe complaint says another officer disarmed Mr Pretti of a holstered gun, which he had a permit to carry.\n\nThe Trump administration is trying to manage a national uproar over Alex Pretti's killing and officials' subsequent comments about the 37-year-old nurse, who they accused of \"domestic terrorism\".\n\nMr Pretti's death magnified growing national concerns the government's heavy-handed crackdown, which shook Minneapolis and sparked daily protests, had gone too far.\n\nA voicemail seeking comment at a phone number listed for Mr Ochoa did not receive an immediate response.\n\nIt was not immediately clear if he was being represented by an attorney who could comment.\n\nThe Department of Homeland Security and US Customs and Border Protection, which employs Mr Ochoa, did not immediately respond to an email message seeking comment.\n\n\"The path to justice for Alex has been tortuous and cruel for our family,\" said Mr Pretti's parents, Michael and Susan Pretti.\n\nRelatives said Alex Pretti joined protests after an ICE officer killed Renee Good on January 7. (Reuters: Tim Evans)\n\nRelatives said Mr Pretti was upset by the surge of federal officers into Minneapolis and had joined protests after an Immigration and Customs Enforcement officer killed Renee Good on January 7.\n\nWithin weeks of Mr Pretti's death, the surge of forces into Minneapolis had ended, and soon after, some top US immigration officials had been forced out.\n\nWhile immigration arrests dropped for a time across the country after the Minneapolis killings, they increased sharply as federal forces shifted to lower-profile tactics, reaching record levels.\n\nWhen Mr Ochoa opened fire, Mr Pretti \"was on his knees, holding his phone in one hand and his glasses in the other\", the complaint said.\n\nIt said at least two other officers restrained Mr Pretti's upper body.\n\nMr Ochoa shot Mr Pretti in the back at \"near-contact range\", it alleges.\n\nThe complaint says Jesus Ochoa repeatedly described the protesters as \"agitators\". (ABC News: Rachel Clayton)\n\nA Border Patrol officer identified in the documents only as WY told investigators that he reached into what he called a \"dog pile\" of officers when he saw Mr Pretti's pistol in its holster.\n\nHe grabbed the pistol \"to take it out of the equation\" and called out that there was a gun.\n\nIn an interview with federal investigators, Mr Ochoa said he was \"operating on limited and imperfect information\" because there were so many people in the scrum that he did not have a clear view of Pretti's hands.\n\nThe complaint says Mr Ochoa told investigators he never saw Mr Pretti's gun and did not see him disarmed but that he decided to shoot after seeing Pretti \"make a reaching motion in the direction of his waistband.\"\n\nThe complaint says Mr Ochoa repeatedly described the protesters as \"agitators\" in his statement to federal investigators.\n\nMs Good was one of two people shot dead by ICE agents during a mass immigration sweep in the US city of Minneapolis, that intensified opposition to Donald Trump's migration policies.\n\nWithin hours of Mr Pretti's death, Trump administration officials sought to portray him as a domestic terrorist.\n\nHis family and neighbours said Mr Pretti, who worked at a Veterans Affairs hospital, was an avid outdoorsman and known for his kindness.\n\nA nationwide warrant has been issued for Mr Ochoa's arrest, with his whereabouts unknown, according to the criminal complaint.\n\nMinnesota officials said they needed to probe both Mr Pretti's death and Renee Good's killing because they did not trust the federal government to investigate itself.\n\nThe Trump administration has suggested that state prosecutors do not have jurisdiction to investigate federal officers.\n\nThe Justice Department opened a civil rights investigation into Mr Pretti's death but said a similar probe was not warranted in Ms Good's killing.\n\nIt is unclear where that investigation stands.\n\nSee more ABC coverage in your search results\n\nTopic:\nCyber Security\n\nTopic:\nProperty Prices\n\nTopic:\nFederal Government\n\nAnalysis by Casey Briggs\n\nLaw, Crime and Justice\n\nTopic:\nCyber Security\n\nTopic:\nProperty Prices\n\nTopic:\nFederal Government\n\nTopic:\nProtests and Demonstrations\n\nTopic:\nDisability Access\n\nYour home of Australian stories, conversations and events that shape our nation.\n\nThis service may include material from Agence France-Presse (AFP), APTN, Reuters, AAP, CNN and the BBC World Service which is copyright and cannot be reproduced.\n\nGet the latest ABC News delivered to your email inbox\n\nThis site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\n\nStay informed and connected with the ABC. Covering a wide range of topics and brands including News, iview, listen, and more.",
+      "summary": "Alex Pretti was shot eight times in five-second span, prosecutors allege. He was restrained by at least two other officers, prosecutors say. Jesus Ochoa, 44, charged in Hennepin County over what was the second fatal shooting of a US citizen by federal authorities in less than three weeks.",
+      "retrieved_at": "2026-12-15T22:35:58.329094+00:00"
+    },
+    "https://timesofindia.indiatimes.com/india/how-india-held-its-nerve-in-talks-bargained-hard/articleshow/136773494.cms": {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/india/how-india-held-its-nerve-in-talks-bargained-hard/articleshow/136773494.cms",
+      "title": "How India held its nerve in talks, bargained hard",
+      "date": "Wed, 16 Dec 2026 03:49:09 +0530",
+      "author": "TNN",
+      "text": "Share your thoughts in the comments\n\nBe respectful · TOI community guidelines",
+      "summary": " ToI community guidelines are a form of community service. The community service is a form for the community of people who volunteer for the service.",
+      "retrieved_at": "2026-12-15T22:36:07.993909+00:00"
     }
   }
 }
